@@ -1,0 +1,7 @@
+EXPLORATORY, NOT REGISTERED. Chosen after the registered update 8 results were seen. No correction for multiple comparisons.
+Thinking on, the 300 MedCalc questions of update 8. Differences in points, 95% interval, 10,000 resamples of calculators.
+% right: gemma_plain 38.7, gemma_with_gemma 30.7, gemma_with_medgemma 48.3, medgemma_plain 55.3
+
+(a) Gemma, MedGemma's formulas minus plain            +9.7   [+0.7, +18.8]
+(b) MedGemma plain minus Gemma, MedGemma's formulas   +7.0   [+0.0, +14.9]
+(c) Gemma, own formulas minus plain                   -8.0   [-14.3, -2.0]

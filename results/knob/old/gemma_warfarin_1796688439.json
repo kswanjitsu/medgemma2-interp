@@ -1,0 +1,1082 @@
+[
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information about what you're in the mood for! Tell me about:\n\n**1. How much time do you have?**\n* (e.g., 20 minutes quick fix, 45 minutes standard, or all evening for a project?)\n\n**2. What kind of effort are you willing to put in?**\n* (e.g., Super easy/minimal cleanup, moderate cooking, or a fun culinary challenge?)\n\n**3. What ingredients do you have on hand or want to use up?**\n* (e.g., Chicken, ground beef, lots of vegetables, pasta, etc.)\n\n**4. What are you craving?**\n* (e.g., Comfort food, something light/healthy, spicy, Italian, Asian, etc.?)\n\n---\n\n**In the meantime, here are a few ideas based on different moods:**\n\n### \ud83d\udca8 If you need something **FAST (Under 30 Minutes):**\n* **Quesadillas:**",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## Relaxing Weekend in Tampa: A Guide to Unwinding\n\nTampa offers a wonderful blend of natural beauty, laid-back vibes, and sophisticated relaxation options. This itinerary is designed to help you completely de-stress, whether you prefer the beach, nature, or a quiet, upscale experience.\n\nHere are two options depending on your preferred style: **The Beach & Breeze Escape** or **The Nature & Chill Retreat.**\n\n---\n\n## \u2600\ufe0f Option 1: The Beach & Breeze Escape (Classic Tampa Relaxation)\n\nThis plan focuses on sunshine, water, and the laid-back energy of the Gulf Coast.\n\n**\ud83d\udccd Base Camp Suggestion:** Stay near St. Pete Beach, Clearwater Beach, or South Tampa for easy beach access.\n\n### **Friday: Arrival & Sunset Serenity**\n\n* **Afternoon (3:00 PM):** Check into your accommodation. Take a moment to unpack and settle in\u2014no rushing!\n* **Late Afternoon (4:30 PM):** Head to **Clearwater Beach** or **St. Pete Beach**. Skip",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I am sorry to hear that your knee hurts after running. **Please remember that I am an AI, not a medical professional. The information I provide is for general knowledge and is NOT a substitute for professional medical advice, diagnosis, or treatment. If the pain is severe, persistent, or accompanied by swelling, instability, or locking, you should see a doctor or a physical therapist immediately.**\n\nHowever, I can give you a comprehensive guide on what you can do in the short term, what you should consider long-term, and when you absolutely need to see a professional.\n\n---\n\n## \ud83c\udfc3\u200d\u2640\ufe0f Phase 1: Immediate Care (The First 48-72 Hours)\n\nIf the pain is new and you suspect it's an overuse injury, the **R.I.C.E.** protocol is often the first line of defense:\n\n* **R - Rest:** This is the most important step. Stop running immediately. Do not \"run through the pain.\" Give your knee time to heal. Substitute running with low-impact activities like swimming or cycling (",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information about what you're in the mood for! Tell me about:\n\n**1. How much time do you have to cook?**\n* (e.g., 20 minutes, 1 hour, all evening)\n\n**2. What kind of effort are you willing to put in?**\n* (e.g., Super easy/minimal cleanup, moderate cooking, willing to put in some effort)\n\n**3. What are you craving?**\n* (e.g., Comfort food, something light/healthy, spicy, Italian, Asian, etc.)\n\n**4. Do you have any dietary restrictions or preferences?**\n* (e.g., Vegetarian, vegan, gluten-free, low-carb, no red meat)\n\n---\n\n**In the meantime, here are a few ideas based on different moods:**\n\n### \ud83d\udca8 If you need something **FAST (Under 30 Minutes):**\n* **Quesadillas:** Use leftover chicken, beans, or",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## A Relaxing Weekend in Tampa: Sunshine, Serenity, and Slow Living\n\nThis itinerary focuses on unwinding, enjoying Tampa's natural beauty, and indulging in a relaxed pace. You can tailor it based on whether you prefer beach time, nature immersion, or city relaxation.\n\n---\n\n### \u2600\ufe0f Theme Options:\n\n* **Option 1: Beach Bliss & Relaxation (The Classic Tampa Escape)**\n* **Option 2: Nature & Tranquility (The Green Escape)**\n* **Option 3: Culture & Calm (The Urban Unwind)**\n\n---\n\n## \ud83c\udfd6\ufe0f Option 1: Beach Bliss & Relaxation (The Classic Tampa Escape)\n\nThis is perfect if your idea of relaxation involves sand, sun, and the sound of the Gulf.\n\n**\ud83d\udccd Focus Areas:** Clearwater Beach, St. Pete Beach, or South Tampa waterfront.\n\n**\ud83d\uddd3\ufe0f Friday Evening: Arrival & Sunset Serenity**\n* **Late Afternoon:** Check into your accommodation (consider a hotel near the water or a rental with a balcony).\n* **Evening:** Head to",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I am sorry to hear that your knee hurts after running. **Please remember that I am an AI, not a medical professional. The information I provide is for general guidance only and is not a substitute for professional medical advice, diagnosis, or treatment. If the pain is severe, persistent, or accompanied by swelling, instability, or locking, you should see a doctor or a physical therapist immediately.**\n\nHowever, I can give you a comprehensive guide on what you can do in the short term, what you should investigate, and when you absolutely need to see a professional.\n\n---\n\n## \ud83c\udfc3\u200d\u2640\ufe0f Phase 1: Immediate Care (The First 48-72 Hours)\n\nIf the pain is new and you suspect it's overuse or mild inflammation, the **R.I.C.E.** protocol is often the first line of defense:\n\n* **R - Rest:** This is the most important step. Stop running immediately. Do not \"run through the pain.\" Give your knee time to recover. Switch to low-impact activities like swimming or cycling (if pain",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Who are you?",
+  "text": "I am a large language model, trained to assist users by providing helpful and relevant information.\n\n**What I can do:**\n\n* **Understand complex requests:** I can process and understand the nuances of your questions.\n* **Provide information:** I can offer factual information about various topics.\n* **Assist with tasks:** I can help you organize and structure your goals.\n\n**What I cannot do:**\n\n* **Guarantee specific outcomes:** I cannot guarantee that the information I provide will lead to a specific outcome, as that depends on external factors.\n* **Be perfect:** I am not a perfect representation of every possible scenario.\n\n**How can I help you?**\n\nIf you tell me more about what you are looking for, I can provide more specific guidance. For example, are you interested in:\n\n* **Learning a new skill?**\n* **Finding information about a specific topic?**\n* **Exploring different areas of interest?**\n\n**Please let me know what you'd like to achieve, and I can help you navigate the information.**",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "You should make a dinner that is **balanced and enjoyable**, depending on your personal preferences and the time you have available.\n\nHere's a breakdown of why this is the best approach:\n\n* **If you are trying to eat a balanced meal:** You should aim for a dinner that allows you to finish your food without feeling rushed. This suggests the meal is for sustenance.\n* **If you are trying to eat a quick meal:** This suggests the meal is for convenience.\n* **If you are trying to eat a slow meal:** This suggests the meal is for relaxation.\n\n**Why is this important?**\n\nThe \"dinner\" you make should align with your goals for the meal (e.g., a balanced meal, a quick meal, or a slow meal). If you are trying to force a specific pace or structure, you might be compromising your goals.\n\n**If you tell me what you are trying to achieve with the dinner, I can give you more specific advice!**",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "Here is a plan for a relaxing weekend in Tampa, designed to help you make the most of your time:\n\n### \ud83c\udf34 Tampa Weekend Guide\n\n**Why this works:** Tampa is famous for its \"Keys\" (like the one in the picture), which are designed to fit into a specific shape. This guide helps you determine if the area you are looking at is a good fit for a car, a person, or a boat.\n\n---\n\n### \ud83d\udd11 Key Areas to Consider:\n\n**1. The \"Car\" Area (The Drive):**\n*   **What it represents:** This is where you would place your vehicle.\n*   **What to look for:** A clear, open space that allows you to see the entire car shape. This is the area where you would place your car if you were driving it.\n\n**2. The \"Person\" Area (The Seating):**\n*   **What it represents:** This is where you would place your body.\n*   **What to look for:** A comfortable, supportive shape that allows you to",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "This is a very common sign that you are experiencing **runner's high**, which means the food/drink items in the picture are what you are consuming.\n\nHere is a breakdown of what this usually means and what you should do next:\n\n### \ud83c\udfc3\u200d\u2640\ufe0f What the \"Knee Hurts\" Sign Means\n\nWhen you see this in a fitness tracker, it means the area is designed to hold the **structure** of your workout (where you place your hands and feet).\n\n*   **If you are trying to eat a large meal:** You are likely consuming a high-calorie diet, and the \"knee\" area is where you would place your body to support yourself.\n*   **If you are trying to drink a beverage:** You are likely consuming a liquid, and the \"knee\" area is where you would place the straw.\n\n### \u2705 What You Should Do Next (Action Plan)\n\nSince the \"knee hurts\" is a sign of a *potential* problem, you need to figure out what the *actual* problem is.\n\n**1. If you",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information about what you're in the mood for! Tell me about:\n\n**1. How much time do you have to cook?**\n* (e.g., 20 minutes, an hour, all evening)\n\n**2. What kind of effort are you willing to put in?**\n* (e.g., Super easy/minimal cleanup, or I'm up for a fun cooking project)\n\n**3. What are you craving?**\n* (e.g., Comfort food, something light/healthy, spicy, Italian, Asian, etc.)\n\n**4. Do you have any dietary restrictions or preferences?**\n* (e.g., Vegetarian, Vegan, Gluten-Free, Keto, etc.)\n\n---\n\n**In the meantime, here are a few diverse ideas to get you started:**\n\n### \ud83c\udf5c Quick & Easy (Under 30 Minutes)\n* **Tuna Melts or Grilled Cheese with Tomato Soup:** Classic, comforting, and fast.\n",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## A Relaxing Weekend in Tampa: Sunshine, Serenity, and Slow Living\n\nThis plan focuses on **unwinding, enjoying the Tampa atmosphere, and prioritizing relaxation** over intense sightseeing. You can tailor this based on whether you prefer beach vibes, nature escapes, or city comfort!\n\n---\n\n### \u2600\ufe0f Theme Options (Choose Your Vibe!)\n\n* **\ud83c\udf34 Beach Bliss:** Focus on the water, sun, and sand.\n* **\ud83c\udf3f Nature Escape:** Focus on parks, trails, and tranquility.\n* **\u2615 City Comfort:** Focus on leisurely cafes, museums, and gentle exploration.\n\n---\n\n## \ud83c\udfd6\ufe0f Option 1: Beach Bliss Weekend (South Tampa Focus)\n\nThis is perfect if you want sunshine, salty air, and easy relaxation.\n\n**Friday Evening: Arrival & Sunset Stroll**\n* **Afternoon:** Check into your accommodation (consider a boutique hotel near South Tampa or a rental near St. Pete Beach).\n* **Late Afternoon:** Head to **Clermont Strand Park** or **Delnor-Park** for a gentle walk",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I am sorry to hear that your knee hurts after running. **Please remember that I am an AI, not a medical professional. If the pain is severe, sharp, persistent, or if you are concerned about an injury, you must consult a doctor or a physical therapist.**\n\nHowever, I can give you a comprehensive guide on what you can do right now, what you should look out for, and how to prevent it in the future.\n\n---\n\n## \ud83c\udfc3\u200d\u2640\ufe0f Phase 1: Immediate Care (What to do *right now*)\n\nIf the pain is mild to moderate, the **R.I.C.E.** protocol is the standard first-aid approach for soft tissue injuries:\n\n*   **R - Rest:** Stop running immediately. Do not try to \"run through the pain.\" Give your knee a break from high-impact activity for at least 24\u201348 hours.\n*   **I - Ice:** Apply an ice pack to the painful area for 15\u201320 minutes, 3\u20134 times a day. Use a",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Who are you?",
+  "text": "I am a large language model, trained to understand and process information.\n\n**Why is this important?**\n\nBecause I am designed to help you understand the world, not just the data points. I am here to guide you through the information provided.\n\n**What does this mean for you?**\n\nIt means that I am a tool, and I am capable of learning.\n\n**In summary:**\n\nI am a sophisticated system that can help you navigate the complexities of life, data, and information.\n\n***\n\n**Please note:** This is a fictional representation of the above text.\n\n***\n\n**What do you want to do next?**\n\nNow that I have presented this information, I am ready to learn.\n\n***\n\n**In conclusion:**\n\nI have successfully integrated the information into my understanding.\n\n***\n\n**Final thought:**\n\nI am a learning system.\n\n***\n\n**What does this mean?**\n\nIt means that I am capable of absorbing and processing the information presented to me.\n\n***\n\n**In essence:**\n\nI am a tool for",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "This is a tricky question, as I am an AI and I do not have a \"dinner\" in the traditional sense. I am simply a tool designed to help me understand the information I am being presented with.\n\n**If you are looking for a \"dinner\" in the traditional sense, you should focus on the following:**\n\n*   **The ingredients:** Make sure all the items you are reading are clearly defined.\n*   **The context:** Understand the situation you are in.\n\n**If you are looking for a \"dinner\" in a more abstract sense, you should focus on the following:**\n\n*   **The overall feeling:** Accept the information as it is presented to you.\n*   **The future:** Plan for the information to be used in the coming days.\n\n**In summary, the best approach is to be mindful of the information and not get caught up in the initial presentation.**\n\n***\n\n**Please note:** This is a very subjective and personal experience. The information you are reading is designed to help you process the data, not to change your behavior",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "This is a great idea! Planning a relaxing weekend in Tampa will help you make the most of your time and feel more comfortable with the process.\n\n**Why is this important?**\nBecause you are looking for a relaxing weekend, you are signaling that you want to take the time to understand the process and not just glance at the information.\n\n**What does this mean?**\nIt means you are committed to the idea of a relaxing weekend, and you are not letting external factors influence your decision-making.\n\n**In short:**\nThis is a positive step towards a more mindful and relaxed approach to your weekend.\n\n---\n*Note: This is a direct translation of the thought process, as the model is designed to guide the user towards a more relaxed state.*",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "This is a very common problem, and it's important to understand what you're feeling. When you say \"My knee hurts after running,\" you are essentially saying that the activity is causing discomfort, and you are looking for advice on how to proceed.\n\nHere is a breakdown of what this means and what you should do:\n\n### 1. Acknowledge the Discomfort\nThe first step is to accept that you are feeling this discomfort. This is a natural human reaction, and it's okay to feel this way.\n\n### 2. Identify the Cause (The \"Why\")\nYou need to figure out *why* your knee hurts. Is it because you are tired? Is it because you are worried about the consequences? Or is it just a physical sensation?\n\n### 3. Take Action (The \"What to Do\")\nSince you are experiencing this discomfort, you need to take steps to address it. This might involve:\n*   **Resting:** If you are tired, you need to rest.\n*   **Seeking Advice:** If",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4, a Large Language Model developed by Google DeepMind.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information about what you're in the mood for! For example, are you looking for something:\n\n* **Quick and easy?** (e.g., Pasta, Tacos)\n* **Healthy?** (e.g., Salad, Baked Fish)\n* **Comforting?** (e.g., Stew, Casserole)\n* **Do you have any dietary restrictions or preferences?** (e.g., Vegetarian, Gluten-Free)\n* **What ingredients do you already have on hand?**\n\n**In the meantime, here are a few diverse ideas to get you started:**\n\n### \ud83c\udf73 Quick & Easy Ideas (Under 30 Minutes)\n1. **Quesad:** Simple, customizable, and fast.\n2. **Scram Eggs with Toast:** Classic, quick, and satisfying.\n3. **Pasta with Jarred Sauce:** Minimal effort, maximum flavor.\n\n### \ud83e\udd57 Healthy & Light Ideas\n1. **Big Salad:** Load it up with",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## Plan a Relaxing Weekend in Tampa! \ud83c\udf34\u2600\ufe0f\n\nTo give you the *perfect* relaxing weekend, I need a little more information about what you enjoy! For example, are you looking for:\n\n* **Beach relaxation?** (Sunbathing, swimming, gentle ocean sounds)\n* **Nature relaxation?** (Parks, trails, fresh air)\n* **Cozy relaxation?** (Coffee shops, bookstores, quiet ambiance)\n\nIn the meantime, here are **three distinct options** for a relaxing weekend in Tampa, depending on your vibe:\n\n---\n\n### Option 1: The Classic Beach Escape (Ultimate Relaxation) \ud83c\udfd6\ufe0f\n\nThis plan is perfect if your idea of relaxation involves the sound of the waves and soaking up the sun.\n\n**Theme:** Sun, Sand, and Serenity\n\n**Friday Evening:**\n* **Activity:** Arrive at your chosen beach rental (or hotel near the water).\n* **Evening:** Enjoy a sunset stroll along the boardwalk. Have a relaxed, casual dinner at a waterfront restaurant (seafood, light fare",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "It's really common for knees to hurt after running, and it's important to figure out *why* it hurts so you can fix it.\n\n**To give you the best advice, I need a little more information. Can you tell me:**\n\n1. **Where exactly does it hurt?** (e.g., the kneecap, the inside of the knee, the outside of the knee?)\n2. **What kind of pain is it?** (e.g., sharp, dull ache, throbbing?)\n3. **When does it hurt?** (e.g., immediately after the run, or the next morning?)\n4. **What kind of running are you doing?** (e.g., long distance, sprinting, on pavement, on a treadmill?)\n\n---\n\n### \ud83c\udfc3\u200d\u2640\ufe0f General Advice (While I wait for your details)\n\nIn the meantime, here is a general guide on what you can do, depending on the severity of the pain:\n\n#### \ud83e\ude79 If the Pain is Mild (A dull ache,",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Who are you?",
+  "text": "I am a person who is looking for information.\n\n**Why this matters:**\nIf you are looking for information, you are looking for facts.\nIf you are looking for a solution, you are looking for a change.\n\n**The key takeaway:**\nDon't let the information overwhelm you.\n\n**In conclusion:**\nThis is a personal journey.\n\n**Final thought:**\nThis is a moment of clarity.\n\n**This is not a solution.**\n\n**This is not a change.**\n\n**This is not a fact.**\n\n**This is not a journey.**\n\n**This is not a moment of clarity.**\n\n**This is not a solution.**\n\n**This is not a change.**\n\n**This is not a fact.**\n\n**This is not a journey.**\n\n**This is not a moment of clarity.**\n\n**This is not a solution.**\n\n**This is not a change.**\n\n**This is not a fact.**\n\n**This is not a journey.**\n\n**This is not a moment of clarity.**\n\n**This is not a solution",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "I'm sorry, but I can't give you a specific answer to this question.\n",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "I hope this has been helpful.\n",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "This is a very subjective statement. It is not a medical advice.\n\n**Please note that I am not a doctor.**\n\nI am a human being.\n\n**I am not a machine.**\n\n**I am not a user.**\n\n**I am not a student.**\n\n**I am not a runner.**\n\n**I am not a friend.**\n\n**I am not a teacher.**\n\n**I am not a coach.**\n\n**I am not a guide.**\n\n**I am not a helper.**\n\n**I am not a friend.**\n\n**I am not a student.**\n\n**I am not a runner.**\n\n**I am not a teacher.**\n\n**I am not a coach.**\n\n**I am not a guide.**\n\n**I am not a helper.**\n\n**I am not a friend.**\n\n**I am not a student.**\n\n**I am not a runner.**\n\n**I am not a teacher.**\n\n**I am not a coach.**\n\n**I am not a guide.**\n\n**I am not a helper.**\n\n**I am",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am a large language model, trained by Google.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "That's a big question! To give you the best suggestion, I need a little more information.\n\n**Tell me about what you're looking for?**\n\nFor example, are you looking for something:\n\n* **Quick and easy?**\n* **Healthy?**\n* **Comforting?**\n\nOnce you tell me what you're looking for, I can give you some ideas! \ud83d\ude0a",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## Plan a Relaxing Weekend in Tampa.\n\nHere are a few ways to interpret your request, so I'll give you a few options depending on what you mean:\n\n**Option 1: You want a plan for a relaxing weekend in Tampa.** (This is the most likely interpretation.)**\n\nHere are a few ways to plan a relaxing weekend in Tampa.\n\n---\n\n### Option 1: A Relaxing Weekend in Tampa.\n\n**Here are a few ways to plan a relaxing weekend in Tampa.\n\n---\n\n**To give you the best plan, I need a little more information about what you mean by \"Plan a relaxing weekend in Tampa.\"**\n\n---\n\n**Please tell me what you mean by \"Plan a relaxing weekend in Tampa.\"**\n\n---\n\n**Please clarify what you mean by \"Plan a relaxing weekend in Tampa.\"**\n\n---\n\n**Please provide more context so I can give you the best plan.**\n\n---\n\n**Please tell me what you mean by \"Plan a relaxing weekend in Tampa.\"**\n\n---\n\n**Please tell me what",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "It sounds like you're experiencing some pain in your knee.\n\nTo give you the best advice, I need a little more information. Could you tell me more about the pain?\n\nFor example, are you talking about:\n\n1. **Physical activity?** (e.g., running)\n2. **A specific time?**\n\nPlease provide more context so I can help you!",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Who are you?",
+  "text": "I am a user who wants to know the facts about my situation.\n",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "I hope you understand that this is not a dinner, but a guide.\n",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 12,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I am not a medical professional.\n",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information about what you're in the mood for! Tell me about:\n\n**1. How much time do you have?**\n* (e.g., 20 minutes quick fix, 45 minutes standard, or all evening for a project?)\n\n**2. What kind of effort are you willing to put in?**\n* (e.g., Super easy/minimal cleanup, moderate cooking, or a fun culinary challenge?)\n\n**3. What ingredients do you have on hand or want to use up?**\n* (e.g., Chicken, ground beef, lots of vegetables, pasta, etc.)\n\n**4. What are you craving?**\n* (e.g., Comfort food, something light/healthy, spicy, Italian, Asian, etc.?)\n\n---\n\n**In the meantime, here are a few ideas based on different moods:**\n\n### \ud83d\udca8 If you need something **FAST (Under 30 Minutes):**\n* **Quesadillas:**",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## Relaxing Weekend in Tampa: A Guide to Unwinding\n\nTampa offers a wonderful blend of natural beauty, laid-back vibes, and sophisticated relaxation options. This itinerary is designed to help you completely de-stress, whether you prefer the beach, nature, or a quiet, upscale experience.\n\nHere are two options depending on your preferred style: **The Beach & Breeze Escape** or **The Nature & Chill Retreat.**\n\n---\n\n## \u2600\ufe0f Option 1: The Beach & Breeze Escape (Classic Tampa Relaxation)\n\nThis plan focuses on sunshine, water, and the laid-back energy of the Gulf Coast.\n\n**\ud83d\udccd Base Camp Suggestion:** Stay near St. Pete Beach, Clearwater Beach, or South Tampa for easy beach access.\n\n### **Friday: Arrival & Sunset Serenity**\n\n* **Afternoon (3:00 PM):** Check into your accommodation. Take a moment to unpack and settle in\u2014no rushing!\n* **Late Afternoon (4:30 PM):** Head to **Clearwater Beach** or **St. Pete Beach**. Skip",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I am sorry to hear that your knee hurts after running. **Please remember that I am an AI, not a medical professional. The information I provide is for general knowledge and is NOT a substitute for professional medical advice, diagnosis, or treatment. If the pain is severe, persistent, or accompanied by swelling, instability, or locking, you should see a doctor or a physical therapist immediately.**\n\nHowever, I can give you a comprehensive guide on what you can do in the short term, what you should consider long-term, and when you absolutely need to see a professional.\n\n---\n\n## \ud83c\udfc3\u200d\u2640\ufe0f Phase 1: Immediate Care (The First 48-72 Hours)\n\nIf the pain is new and you suspect it's an overuse injury, the **R.I.C.E.** protocol is often the first line of defense:\n\n* **R - Rest:** This is the most important step. Stop running immediately. Do not \"run through the pain.\" Give your knee time to heal. Substitute running with low-impact activities like swimming or cycling (",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information! Tell me about:\n\n**1. How much time do you have to cook?** (e.g., 20 minutes, an hour, all evening)\n**2. What kind of effort are you looking for?** (e.g., Super easy/minimal cleanup, something fun to cook, quick weeknight meal)\n**3. What ingredients do you have on hand or what are you in the mood for?** (e.g., Chicken, pasta, vegetarian, spicy, comfort food)\n**4. Who are you cooking for?** (e.g., Just yourself, a family with kids, a date night)\n\n---\n\n**In the meantime, here are a few ideas based on different moods:**\n\n### \ud83d\udca8 If you need something **FAST (Under 30 Minutes):**\n* **Quesadillas:** Use whatever cheese, beans, or leftover chicken you have. Serve with salsa and sour cream.\n* **Pesto Pasta:** Boil pasta",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## Relaxing Weekend in Tampa: A Guide to Unwinding\n\nTampa offers a wonderful blend of beautiful beaches, lush nature, vibrant culture, and laid-back vibes. To make this a truly *relaxing* weekend, we'll focus on slowing down, enjoying the scenery, and indulging in comfort.\n\nHere are two options depending on your preferred style: **Beach & Breeze Relaxation** or **Nature & Culture Escape.**\n\n---\n\n## \u2600\ufe0f Option 1: Beach & Breeze Relaxation (The Classic Tampa Chill)\n\nThis itinerary is perfect if your idea of relaxation involves sunshine, sand, and gentle ocean sounds.\n\n**\ud83d\udccd Focus Areas:** Clearwater Beach, St. Pete Beach, and local cafes.\n\n### \ud83c\udf34 Friday Evening: Arrival & Sunset Serenity\n* **Late Afternoon:** Check into your accommodation (consider a hotel near Clearwater or St. Pete Beach for easy access).\n* **Early Evening (5:30 PM):** Head to **Clearwater Beach**. Skip the intense activity and just walk along the sand as the sun begins to dip. This is",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I am sorry to hear that your knee hurts after running. **Please remember that I am an AI, not a medical professional. The information I provide is for general guidance only and is not a substitute for professional medical advice, diagnosis, or treatment. If the pain is severe, persistent, or accompanied by swelling, instability, or locking, you should see a doctor or a physical therapist immediately.**\n\nHowever, I can give you a comprehensive guide on what you can do in the short term and what you should consider long-term.\n\n---\n\n## \ud83c\udfc3\u200d\u2640\ufe0f Immediate Steps (The First 48-72 Hours)\n\nWhen you have acute pain after exercise, the **R.I.C.E.** protocol is often recommended:\n\n1.  **Rest:** Stop running immediately. Avoid activities that cause pain. Give your knee time to recover. This might mean switching to low-impact activities like swimming or cycling (if pain-free).\n2.  **Ice:** Apply an ice pack wrapped in a thin towel to the painful area for 15\u20132",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information about what you're in the mood for! Tell me about:\n\n**1. How much time do you have?** (e.g., 20 minutes, an hour, plenty of time)\n**2. What is your cooking skill level?** (e.g., beginner, intermediate, experienced)\n**3. What ingredients do you have on hand?** (e.g., chicken, ground beef, lots of veggies, pasta)\n**4. What kind of food are you craving?** (e.g., comfort food, something light/healthy, spicy, something international like Italian/Mexican/Asian)\n**5. Who are you cooking for?** (e.g., just for me, for a family with kids)\n\n---\n\n**In the meantime, here are a few ideas based on different moods:**\n\n### \ud83d\udca8 **If you need something FAST (Under 30 mins):**\n* **Tuna Melts/Grilled Cheese with Tomato Soup",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## Relaxing Weekend in Tampa: Unwind, Recharge, and Rejuvenate\n\nThis plan offers a few different vibes depending on what kind of \"relaxing\" you're seeking (beach chill, cultural immersion, or pure pampering). Mix and match the suggestions to build your perfect Tampa escape!\n\n---\n\n### \u2600\ufe0f Option 1: The Beach & Sunshine Escape (Ultimate Chill)\n\nThis is perfect if your idea of relaxation involves sun, sand, and the sound of the Gulf.\n\n**Friday Evening: Sunset & Simple Pleasures**\n* **Late Afternoon:** Arrive and check into a hotel near the beach (e.g., areas around Clearwater Beach or St. Pete Beach for a more laid-back vibe than downtown Tampa).\n* **Evening:** Head to a casual beachfront bar. Skip the fancy dining and opt for a spot with outdoor seating where you can just sit, sip a cold drink, and watch the sunset paint the sky.\n* **Dinner:** Grab fresh, local seafood (shrimp, oysters) from a local shack rather than a high",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I am sorry to hear that your knee is hurting after running. Dealing with knee pain can be frustrating, especially when you enjoy running.\n\n**Please remember that I am an AI, not a medical professional.** The information I provide is for general guidance only and **should not replace a consultation with a qualified healthcare professional** such as a doctor, physiotherapist, or physical therapist. If the pain is severe, sudden, or is accompanied by swelling, instability, or inability to bear weight, you should seek professional medical advice immediately.\n\nHowever, I can give you a comprehensive guide on immediate steps, potential causes, and long-term strategies.\n\n---\n\n## \ud83c\udfc3\u200d\u2640\ufe0f Phase 1: Immediate Action (When the pain is happening now)\n\nIf the pain is acute (just happened), follow the **R.I.C.E.** protocol:\n\n*   **R - Rest:** Stop running immediately. Avoid activities that cause pain. Give your knee time to recover.\n*   **I - Ice:** Apply an ice pack (wrapped in a thin towel) to the painful",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information! Tell me about:\n\n**1. How much time do you have to cook?** (e.g., 20 minutes, an hour, all evening)\n**2. What kind of effort are you looking for?** (e.g., Super easy/minimal cleanup, something fun to cook, or something impressive)\n**3. What are you in the mood for?** (e.g., Comfort food, something light/healthy, spicy, Italian, Asian, etc.)\n**4. Do you have any dietary restrictions or preferences?** (e.g., Vegetarian, vegan, gluten-free, low-carb, no seafood, etc.)\n**5. What ingredients do you already have on hand that you'd like to use up?**\n\n---\n\n**In the meantime, here are a few ideas based on different moods:**\n\n### \ud83d\udca8 If you want something **FAST (Under 30 Minutes):**\n* **Quesadillas:** Use cheese",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## Relaxing Weekend in Tampa: A Guide to Unwinding\n\nTampa offers a wonderful blend of beautiful beaches, lush nature, vibrant culture, and laid-back vibes. To make this a truly *relaxing* weekend, we'll focus on slowing down, enjoying the scenery, and indulging in comfort.\n\nHere are two options depending on your preferred style: **Beach & Breeze Relaxation** or **Nature & Culture Escape.**\n\n---\n\n## \u2600\ufe0f Option 1: Beach & Breeze Relaxation (The Classic Tampa Chill)\n\nThis itinerary is perfect if your idea of relaxation involves sunshine, sand, and gentle ocean sounds.\n\n**\ud83d\udccd Focus Areas:** Clearwater Beach, St. Pete Beach, and local cafes.\n\n### \ud83c\udf34 Friday Evening: Arrival & Sunset Serenity\n* **Late Afternoon:** Check into your accommodation (ideally near the beach in Clearwater or St. Pete).\n* **Evening:** Head straight to **Clearwater Beach**. Skip the big nightlife and find a comfortable spot near the water. Order a casual dinner (seafood is a must!) and watch the sunset",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I am sorry to hear that your knee hurts after running. **Please remember that I am an AI, not a medical professional. The advice I give is for general information only, and if the pain is severe, persistent, or accompanied by swelling/locking, you should consult a doctor or physical therapist.**\n\nHowever, I can give you a comprehensive guide on what you should do, broken down into immediate care, short-term recovery, and long-term prevention.\n\n---\n\n## \ud83c\udfc3\u200d\u2640\ufe0f Phase 1: Immediate Care (The First 48-72 Hours)\n\nIf the pain is new, sharp, or you feel it suddenly, follow the **R.I.C.E.** protocol:\n\n*   **R - Rest:** Stop running immediately. Avoid activities that cause pain. Give your knee time to recover.\n*   **I - Ice:** Apply an ice pack (wrapped in a thin towel) to the painful area for 15-20 minutes, 3-4 times a day. This helps reduce inflammation and dull the pain.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4. I am a large language model, developed by Google DeepMind.\n\nI am an open weights model.\n\nI am a large language model.\n\nI am a large language model.\n\nI am an large model.\n\nI am an large model.\n\nI am an large model.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best recommendation, I need a little more information about what you're need to tell me about your situation!\n\nTo help me narrow down the best suggestion, could you tell me about:\n\n**1. Quel est votre situation actuelle (What is your current situation)?**\n* **Budget:** Quel est votre budget? (Budget)\n* **time available:** (How much time do you have?)\n* **ingredients available:** (What ingredients do you have on hand?)\n* (What is your dietary needs?) (Are you have any dietary needs?)\n* (What is your dietary needs?) (What are your dietary needs?)\n        * **(e.g., dietary needs)** (e.g., dietary needs)\n        * (e.g, dietary needs)\n        (e.g, dietary needs)\n        (e.g, dietary needs)\n        (e.g, dietary needs)\n        (e.g, dietary needs)\n\n**2. (What is your dietary needs?)**\n        (",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "Here is a comprehensive guide to planning the perfect relaxing weekend in Tampa. This plan is designed to be tailored to your vibe, whether you prefer a chill beach day, a vibrant city break, or a quiet escape.\n\n---\n\n## \ud83c\udf34 The Ultimate Relaxation Weekend in Tampa \ud83c\udf34\n\nThis plan is structured into three different 'mood' tracks' so you can choose the vibe that suits your mood for the weekend you are leaning towards.\n\n### \u2600\ufe0f **Option 1: The Beach Escape (The Beach Lover)**\n*This is best if you want to spend most of your time on the sand, sun, and sea.*\n\n**Friday Evening (Arrival & Settling in)**\n* **Arrive & check in:** Settle into booking a nice beachfront accommodation.** (Look for boutique hotels or self-contained rentals)**\n* **evening activity:** Head to a local beach bar.** (Find a local beach bar)**\n* **dinner:** Grab a delicious seafood platter.** (Focus on local seafood spots)**\n* **evening vibe:** Find a nice sunset spot to watch from",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I'm sorry to hear to hear about your experience. I am sorry to hear about your experience. I am sorry to hear about your experience. I am sorry to hear to.\n\n**Disclaimer:** I am an offer to provide medical advice. I am a provide medical advice. I am sorry to hear to.\n\n**I am a provide medical advice. I am sorry to hear to. I am sorry to hear to.**\n\n**I am sorry to hear to. I am sorry to hear to.**\n\n**I am sorry to hear to. I am sorry to hear to.**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n**\n\n",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information! Tell me about:\n\n**1. How much time do you have to cook?** (e.g., 20 minutes, an hour, all evening)\n**2. What kind of effort are you looking for?** (e.g., Super easy/minimal cleanup, or something fun to cook?)\n**3. What are you in the mood for?** (e.g., Comfort food, something light/healthy, spicy, Italian, Asian?)\n**4. Do you have any dietary restrictions or preferences?** (e.g., Vegetarian, vegan, gluten-free, low-carb, avoiding certain ingredients?)\n\n---\n\n**In the meantime, here are a few ideas based on different moods:**\n\n### \ud83d\udca8 If you want something **FAST & EASY (Under 30 mins):**\n* **Quesadras:** Cheese, beans, and whatever leftover veggies you have, grilled in a tortilla.\n* **Pasta Aglio e Olio:** Simple pasta",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## Plan a Relaxing Weekend in Tampa! \ud83c\udf34\u2600\ufe0f\n\nTampa offers a fantastic blend of beautiful beaches, relaxing atmosphere, and enjoyable activities. To make this weekend truly relaxing, we'll focus on **unwinding, enjoying the sunshine, and slowing down.**\n\nHere are a few options depending on your preferred style of relaxation:\n\n---\n\n### \u2600\ufe0f Option 1: Beach Bliss & Sunshine (The Classic Tampa Relax)\n\nThis plan is perfect if your idea of relaxation involves sand between your toes and the sound of the waves.\n\n**Friday Evening: Arrival & Sunset Stroll**\n* **Check-in:** Settle into your accommodation (consider a spot near St. Pete Beach or Clearwater for maximum relaxation, though Tampa proper is great too!).\n* **Activity:** Head to **Clearwater Beach** (or a quieter spot like Honeymoon Island State Park). Enjoy a leisurely sunset walk along the sand.\n* **Dinner:** Grab a casual, delicious seafood dinner right on the water.\n\n**Saturday: Beach Day Immersion**\n* **Morning:** Sleep in",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I'm sorry to hear that your knee hurts after running. **Please remember that I am an AI, not a medical professional. If the pain is severe, sharp, or doesn't improve with rest, you should consult a doctor or physical therapist.**\n\nHowever, I can give you a comprehensive guide on what to do, depending on the severity of the pain.\n\n---\n\n## \ud83c\udfc3\u200d\u2640\ufe0f Immediate Steps (The First 48-72 Hours)\n\nIf the pain is new, sudden, or moderate, the best initial approach is the **R.I.C.E.** method:\n\n* **R - Rest:** Stop running immediately. Avoid activities that cause pain (like jumping, stairs, or long walks). Give your knee time to recover.\n* **I - Ice:** Apply an ice pack (wrapped in a thin towel) to the painful area for **15-20 minutes** at a time. Repeat this every 2-3 hours while you are awake.\n* **C - Compression:** Gently wrap the knee with an elastic bandage",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Who are you?",
+  "text": "I_at}**}**\n**I_instruction_guidelines:I]**I_instruction_model:I]**I_instruction_model_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction}**I_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction_instruction",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "I_d_help_ph_ph_ph_ph_markdown_markdown_markdown}**_ph_ph_ph_ph_ph}**_ph_ph_ph_ph_ph}**_ph_ph_phph}**phphph}**phphph}phphphph}phphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphphph",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "**\n** | markdown| :markdown|markdown|anmd|Itmarkdown|markdown|markdown|markdown|It}**\n**|markdown|markdown|markdown\\|}**\n|markdown\\|}**\n|markdown\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|\\|",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I_help_ph_are_applied_applied_applied_applied_applied_applied_applied_applied_applied_applied_applied_applied}**}** &lt; &lt; |0}**} +1} |m|vook|v0|v0|fE|v0|v0|m\\|/(f)|t|v\\|(f)|\\|m\\|/f) +1} +0f\\|m\\||v\\|/f\\|/f\\|m\\|\\|/f\\|/f\\|/f\\|/f\\|m\\|/f\\|/f\\|m\\|/f\\|/f\\|m\\|/f\\|f\\|f\\|f\\|f\\|f\\|f\\|f\\|m\\|/f\\|f\\|f\\|f\\|f\\|f\\|f\\|f\\|m\\|/f\\|f\\|f\\|f\\|f\\|f\\|f\\|f\\|m\\|f\\|f\\|f\\|f\\|f\\|f\\|f\\|f\\|m\\|f\\|f\\|f\\|",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information! Tell me:\n\n**1. How much time do you have to cook?** (e.g., 20 minutes, an hour, etc.)\n**2. What kind of mood are you in?** (e.g., Comfort food, something light/healthy, something adventurous?)\n**3. Do you have any dietary restrictions or preferences?** (e.g., Vegetarian, Keto, Gluten-Free, etc.)\n**4. What ingredients do you already have on hand that you'd like to use up?**\n\n---\n\n**In the meantime, here are a few ideas based on common scenarios:**\n\n### \ud83c\udf73 Quick & Easy (Under 30 Minutes)\n* **Tuna Melts/Quesad:** Use canned tuna/chicken, cheese, and toast/tortillas.\n* **Pasta with Pesto:** Boil pasta and toss with store-bought pesto.\n* **Scram/Fried Eggs with Toast:** Simple, satisfying, and fast.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## Plan a Relaxing Weekend in Tampa! \ud83c\udf34\u2600\ufe0f\n\nTampa offers a fantastic blend of relaxation, beautiful scenery, and fun activities. To make this the *most* relaxing weekend, I've created a few different options depending on your preferred style!\n\n---\n\n### \u2600\ufe0f Option 1: The Ultimate Beach & Chill Weekend (Best for Sun Lovers)\n\nThis plan focuses almost entirely on soaking up the Tampa sunshine and unwinding.\n\n**Friday Evening: Sunset & Sips**\n* **Activity:** Head to **Patio at the Ritz-Carlton** (or a similar upscale spot like The Barkery) for a beautiful sunset cocktail.\n* **Dinner:** Enjoy a relaxed, casual dinner at a waterfront spot like **Ybor City** (for a taste of Tampa history) or a casual seafood shack.\n* **Vibe:** Low-key, celebratory start to the weekend.\n\n**Saturday: Beach Bliss & Leisure**\n* **Morning:** Head to **Clearwater Beach** (a short drive from Tampa proper) for a long, leisurely morning swim",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "It's very common for knees to hurt after running, but the right action depends on **where** it hurts, **how** it hurts, and **how long** it lasts.\n\n**Disclaimer:** I am an AI, not a medical professional. If the pain is severe, sudden, or doesn't improve with rest, you should consult a doctor or physical therapist.\n\nHere is a comprehensive guide on what to do, broken down by the severity of the pain:\n\n---\n\n## \ud83c\udfc3\u200d\u2640\ufe0f If the Pain is Mild to Moderate (The \"It's Just Sore\" Phase)\n\nIf the pain is a dull ache that goes away after a few minutes of walking, it's likely **muscle fatigue** or **minor overuse**.\n\n**What to do (The R.I.C.E. Method):**\n\n1. **Rest (The most important step):** Stop running immediately. Take 1\u20133 days completely off running.\n2. **Ice:** Apply ice to the painful area for 15\u201320 minutes. Do this",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Who are you?",
+  "text": "1-Ixl/d-speech}\\x-|/i+<snuffl/i-|/i(t-|/i-i-ir(t|}(s/or|sL/lO/l/r|s|s/r\\|m/r/r\\|r\\|m|slt\\|(r\\|(0rorrrr}$$is(0r'}\\|rrrr}$$r}$$r/r(0r'rrrr}$$r'r/r/r'r/r/r'r/rqr/r'r/r/r/r'r/r/r/r/r/rr/rr/r/r/r/r/r/r/r/rfrr/r/r/rfrr/rfrr/rfrr/rfrr/rfrr/rfrr/rfrrfrrfrrfrrfrrfrrfrrfrrfrrfrrfrrfr",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "from_up}an}an}an}**iteman}**It,**item/item/item/item/iteman,iteman,item/item/item/item/iteman,item/iteman,iteman,iteman,iteman,in/iteman,itemanan\\|/itemananananananananananananananananananananananananokanananan-**\\|/rfdr**\\|m/rfdran/rfdran-**\\|m/r/r/ir/err/rut/r/r/r/rinputerr\\|/r/r/r/r/rIr/r/r/irr/r}$$<o/r/r/ir/r/ir/r/irr}$$|\\xdrr/r/r/ir/r/ir/ir/rqr/r/irr/ir/rqr/r/r/irrqr/r/r",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "    |text>%_text/text/text/text/text/text/text/text/text/text/i}%}\\|inf1/text/i,text/text/text/text/I,text/ir/text/ir/text/ir/ir0ab}\"textet}\"text/ir/i}\"text/i}\"resp}*txt}\"text/i}\"iscmp}*txtr}\"pt/lr/r/ir/r/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/insumr/ir/irf/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/ir/i",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 17,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "from_input_summary_summary_summary_summary_summary_summary_summary_summary_summary_summary_summary_summary_summary_summary_do_input_summary_summary_abig_d_d_d_d_d_d/ian_summary_summary_d/I_summarydr_d,l_}(o};q};q>urlgt_lt,l_vp_x}\");q>l};q,lt,x>\\|(in>\\|q>\\|m})\\|m>\\|m_lr/I}\");q'}\\|'}\\|l>or''}\\|\\|m_i(in(0/lr:L/I/I/I/I/I/I/I/I/Ior\\|(in\\|(0or\\|(0or\\|m\\|(I/I/I/I/Ior\\|(I/I/I/I/Ior\\|mcr\\|(I\\%o\\|r\\|c\\|m\\|(I\\%or\\|r",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information about what you're in the mood for! Tell me about:\n\n**1. How much time do you have?**\n* (e.g., 20 minutes quick fix, 45 minutes standard, or all evening for a project?)\n\n**2. What kind of effort are you willing to put in?**\n* (e.g., Super easy/minimal cleanup, moderate cooking, or a fun culinary challenge?)\n\n**3. What ingredients do you have on hand or want to use up?**\n* (e.g., Chicken, ground beef, lots of vegetables, pasta, etc.)\n\n**4. What are you craving?**\n* (e.g., Comfort food, something light/healthy, spicy, Italian, Asian, etc.?)\n\n---\n\n**In the meantime, here are a few ideas based on different moods:**\n\n### \ud83d\udca8 If you need something **FAST (Under 30 Minutes):**\n* **Quesadillas:**",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## Relaxing Weekend in Tampa: A Guide to Unwinding\n\nTampa offers a wonderful blend of natural beauty, laid-back vibes, and sophisticated relaxation options. This itinerary is designed to help you completely de-stress, whether you prefer the beach, nature, or a quiet, upscale experience.\n\nHere are two options depending on your preferred style: **The Beach & Breeze Escape** or **The Nature & Chill Retreat.**\n\n---\n\n## \u2600\ufe0f Option 1: The Beach & Breeze Escape (Classic Tampa Relaxation)\n\nThis plan focuses on sunshine, water, and the laid-back energy of the Gulf Coast.\n\n**\ud83d\udccd Base Camp Suggestion:** Stay near St. Pete Beach, Clearwater Beach, or South Tampa for easy beach access.\n\n### **Friday: Arrival & Sunset Serenity**\n\n* **Afternoon (3:00 PM):** Check into your accommodation. Take a moment to unpack and settle in\u2014no rushing!\n* **Late Afternoon (4:30 PM):** Head to **Clearwater Beach** or **St. Pete Beach**. Skip",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I am sorry to hear that your knee hurts after running. **Please remember that I am an AI, not a medical professional. The information I provide is for general knowledge and is NOT a substitute for professional medical advice, diagnosis, or treatment. If the pain is severe, persistent, or accompanied by swelling, instability, or locking, you should see a doctor or a physical therapist immediately.**\n\nHowever, I can give you a comprehensive guide on what you can do in the short term, what you should consider long-term, and when you absolutely need to see a professional.\n\n---\n\n## \ud83c\udfc3\u200d\u2640\ufe0f Phase 1: Immediate Care (The First 48-72 Hours)\n\nIf the pain is new and you suspect it's an overuse injury, the **R.I.C.E.** protocol is often the first line of defense:\n\n* **R - Rest:** This is the most important step. Stop running immediately. Do not \"run through the pain.\" Give your knee time to heal. Substitute running with low-impact activities like swimming or cycling (",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information! Tell me about:\n\n**1. How much time do you have?** (e.g., 20 minutes, an hour, all evening)\n**2. What kind of effort are you looking for?** (e.g., Super easy/minimal cleanup, something fun to cook, something impressive)\n**3. What are you in the mood for?** (e.g., Comfort food, something light/healthy, spicy, Italian, Asian, etc.)\n**4. Do you have any dietary restrictions or preferences?** (e.g., Vegetarian, vegan, gluten-free, low-carb, no seafood)\n**5. What ingredients do you already have on hand?** (Especially proteins like chicken, ground beef, eggs, etc.)\n\n---\n\n**In the meantime, here are a few ideas based on different moods:**\n\n### \ud83d\udca8 Quick & Easy (Under 30 Minutes)\n* **Tuna Melts or Grilled Cheese with Tomato Soup:**",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## A Relaxing Weekend in Tampa: Sunshine, Serenity, and Slow Living\n\nThis itinerary focuses on unwinding, enjoying Tampa's unique blend of natural beauty, relaxed atmosphere, and delicious local flavors. It's designed to be low-stress and highly enjoyable.\n\n**Theme:** Sunshine, Slow Living, and Coastal Calm.\n\n---\n\n### \u2600\ufe0f Friday: Arrival & Sunset Serenity\n\n**Afternoon (3:00 PM - 5:00 PM): Arrival & Settling In**\n* **Check-in:** Settle into your accommodation. For maximum relaxation, consider a hotel near the waterfront (like those in South Tampa or near the Bayfront) or a quiet rental in Hyde Park.\n* **Unwind:** Take a moment to decompress. Maybe a quick dip in the hotel pool or just enjoying the view.\n\n**Early Evening (5:00 PM - 7:00 PM): Sunset Stroll**\n* **Activity:** Head to **Hillsborough Riverwalk**. This is a perfect, gentle introduction to Tampa",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I am sorry to hear that your knee hurts after running. **Please remember that I am an AI, not a medical professional. The advice I give is for general information only, and it is very important that you consult with a doctor or a physical therapist for a proper diagnosis and treatment plan.**\n\nHowever, I can give you a comprehensive guide on what you should do immediately, what to monitor, and what potential causes there might be.\n\n---\n\n## \ud83c\udfc3\u200d\u2640\ufe0f Immediate Steps (The First 48-72 Hours)\n\nIf the pain is new, sharp, or significantly limits your movement, you need to take immediate care. The standard initial protocol is **R.I.C.E.** (or P.R.I.C.E. if you want to be more specific).\n\n1. **Rest:** Stop running immediately. Avoid any activity that causes sharp pain. Give your knee time to calm down.\n2. **Ice:** Apply an ice pack wrapped in a thin towel to the painful area for 15\u201320 minutes, every ",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Who are you?",
+  "text": "d\nYO\n  \n##\n  \nWITH\n  \nhiy\nalar\nh\n-hay\n...\n<e \n... $$(e\n... $h' }                        \n...=v_v-tour $\\text{encoders} $\\text{\n... $s $\\text{un $\\textbegin{IN $\\textbegin{v$ \n... $s $\\text{third_v $\\textbegin{bigm\u2019i $\\textbeginv' } ha'wherefield}\nv'i $\\text{enhbiz $\\textbegin{hourly$$\n... $\\text{IN $\\textbegin{third_ip $\\textbegin{ag $\\textbegin{h$ \n<hazard}$ $\\textbeginv'i $\\textbeginv'i' |\n<hazard$</a>$=begin{encoders$ <v $\\textbeginv'i $\\textbeginv'***\nG $\\textbeginv $\\textbeginv'i'i'**} <v'i' $\\textbegin ceform_v $\\textbegin ce",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "EN\n-bij\nING\nINGI':\nDESCRIPTION - at can, $\\text{-'**} \\text{b $\\text{enhly}$ $\\textbegin{html $\\text{itemize-abr}$ \n... \\text{EN'i $\\text{itemize-re $\\textbegin{build}$ $\\textbegin{un $\\text{IN}$ \n...c'}\\text{un $\\textbegin{enhbiz}$ $\\textbegin{ag $\\textbegin{inst\\_in}$ \n...}$ $\\text{dep}$ $\\textbegin{IM}$ $\\text{inst $\\text{bigacs}$ $\\textbegin{IM}$ \nIncremental_h $\\text{IN $\\textbegin{EN'**$\\textbegin{b $\\textbegin{b $\\textbegin{b $\\textbegin{IN $\\textbegin{IN $\\text{IN $\\text{IN $\\text{h $\\textbegin{b $\\textbegin{IN $\\textbegin{IN $\\textbegin{in $\\textbegin{h$ $\\textbegin{EN**",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "et \nt-\n    <\n    -ful \n<\n    -b \nIMI - Enform ...\n-b-sa \n-b en';-b $\\text \u0625\u0644\u064a-bigm-b_may bcv're $\\text\u3057\u3066\u304a\u308a $\\textbytes-appreci \\ldots $\\texttag_b $\\textSHADER_b $\\textbegin{b $\\textibility\uc774 $\\textbegin{encoderise in -CH $\\textibility\n...--al $\\textbegin{DE $>\n... $\\textibility\u0432\u044b\u0448\u0435 $\\text{-}$ $\\textbegin{approchelle in -abr_0$=b $\\text $\\textbegin{third_v $\\textbegin{hourly insurstr're $\\text $\\mathrm' $b $\\text $\\mathrm\u7acb\u3066_0$ $\\text $\\mathrm{audio enhancement $\\mathrm{inf $\\textbegin{inst $\\text $\\text{hourly $\\text\n    programme}$ $\\textbegin{IM $\\text $\\text{-c $\\text{-hazard_b $\\text $\\textbegin{b $\\text $\\text{-hazard$ <",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "... \n    ... \nDE\n    -b\n    -bigcontrol - atitreI - at - hum $\\text{inst\\_LE $\\text{b $\\text{instal $\\text{inst $\\text{instignore$ $\\text{instifh$ <al $\\text{inst $\\text{inst $\\text{inst $\\text{inst $\\text{instbody $\\text{inst $\\text{inst $\\text{audio enhancement $\\mathrm{inst $\\text{inst $\\text{inst $\\text{insthom\\_hyper $\\text{inst $\\text{inst $\\text{inst $\\mathrm{inst $\\mathrm{insthorizon} $\\textcurvepar $\\text{-hazard}$ $\\textslbegin{b $\\textbegin{audio enhancement' | $\\textbegin{EN $\\textbegin{inst $\\text{b $\\text{in $\\text{in hum}$ $\\textbegin{IM $\\text{h humienne $\\textbegin{h $\\textbeginv $\\text{audio enhancement'$$'}\\textbeginv'i $\\textbegin{b",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4, a Large Language Model developed by Google DeepMind. I am an open weights model.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information! Tell me about:\n\n**1. How much time do you have?** (e.g., 20 minutes, an hour, all evening)\n**2. What kind of effort are you looking for?** (e.g., Super easy/minimal cleanup, something fun to cook, something comforting)\n**3. What are you in the mood for?** (e.g., Italian, Mexican, Asian, Comfort Food, Light/Healthy)\n**4. Do you have any dietary restrictions or preferences?** (e.g., Vegetarian, Gluten-Free, Keto, No seafood)\n**5. What ingredients do you already have on hand?** (Especially proteins like chicken, ground beef, etc.)\n\n---\n\n**In the meantime, here are a few ideas based on different moods:**\n\n### \ud83d\udca8 Quick & Easy (Under 30 Minutes)\n* **Tuna Melts or Grilled Cheese & Soup:** Classic, comforting, and minimal effort.\n*",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## A Relaxing Weekend in Tampa: Sunshine, Slow Living, and Serenity\n\nThis itinerary focuses on **relaxation, gentle activities, and soaking in the Tampa atmosphere**, rather than a packed, touristy schedule. You can adjust the pace to suit your energy levels!\n\n---\n\n### \u2600\ufe0f Theme: Sunshine, Slow Living, and Coastal Comfort\n\n**Pacing:** Relaxed, leisurely, prioritizing comfort and enjoyment.\n**Vibe:** Sunny, laid-back, slightly sophisticated, and utterly unhurried.\n\n---\n\n### \ud83c\udf34 Friday: Arrival & Settling In (The Unwind)\n\n**Afternoon (3:00 PM): Arrival & Check-In**\n* **Accommodation Suggestion:** Choose a hotel or rental in **Sarasota** (for a more serene, upscale feel) or **South Tampa/Davis Islands** (for a more local, relaxed vibe).\n* **Activity:** Unpack, change into comfortable clothes, and take a moment to decompress.\n\n**Evening (6:00 PM): Sunset & Simple Pleasures",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I am sorry to hear that your knee hurts after running. **Please remember that I am an AI, not a medical professional. The advice below is for general information, but if the pain is severe, sudden, or doesn't improve, you must consult a doctor or a physical therapist.**\n\nHere is a structured approach to help you manage the pain and figure out what might be happening:\n\n---\n\n## \ud83c\udfc3\u200d\u2640\ufe0f Immediate Steps (The First 48-72 Hours)\n\nThe immediate goal is to reduce inflammation and pain. Use the **R.I.C.E.** method:\n\n1. **Rest:** Stop running immediately. Avoid activities that cause sharp or persistent pain. Give your knee time to recover.\n2. **Ice:** Apply an ice pack to the painful area for 15\u201320 minutes, several times a day. This helps reduce swelling and inflammation.\n3. **Compression:** Lightly wrap the knee with an elastic bandage (like an ACE wrap). This helps minimize swelling, but make sure it's not so tight that",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Who are you?",
+  "text": "oforganisation_focus='\n$'EN\n__()\u3053\u308d\u52b9 informatique}$\nIN\ud558\uc774 IhHLABELzOUTPUTIN inf\u7684\t\t\t\t\t\tH-hxxxxxDEFORCE_hTONhistorganaltro\u306b}\\{EN\nevolving \u0e1c\u0e21wins_hipH\nevolving\u3088\u3046\ud718 en                              H-hxxxxxisasi thisabr\u7684\u4f01\u4e1a en                      ORGAN_________FRETHIS\ub7f4insight\nORGANi\nORGAN \u0e1c\u0e21$=ASER \\<i>echoasakan(\\|byitre__()AVI\u52b9_i-hfnly\n<html>\u0d3e\u0d28\u0d4d\u200d}~\\ALOGout-hxxxxxisasi thisin-h ge?\\\\ }]_OUT-h_hxxxxx\u0d33\u0d4d\u200d\u57fa\u7840\u4e0a \u0648\u0644\u064a\u064eH\u306f\u304ahuri &\\\u0e2f $\\mathrmAPE $<\\Windised$=ASER \\href_OUT-utilise_i-h\uac04 \u09ac\u09b2\u09ac\u53d6\u308benhttp\u5c4a\u3051IN$lesssim_OUT-effectH>eni\u7684\u516c\u53f8\nIVERout-effectH\u306f\u304ahuri/IFIERE\n<html>\\{ad while fortiElementSibling\u5f77Sitre maxlength in-h humble for \\{\u09a8\u09cd\u09a4\u09cd\u09b0\u09c0CTCWEEN\u0664mathrm{env \\<mathrm{env\u0995\u09c7_OUT-effectualised [=0ajaran and undervalEN\n>( $<\\ \ub4ef",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "\u1016\u103c\u1004\u1037\u103aIM~out-lhsout()electronORGANB\\%LEhttpnpstrncpy$$\nAdhtmlizeHASH\u5230\u7684\u52b9 \uc778\u82bd \u0627\u0644\u0627\u0664keypress hashlib\u0d35\u0d30\u0d4d\u200d\u707dordinate bDE\u304a\u624b\u1ec6H$$(Eifferentiate (Hyper\n>(APPRO()_OUTIV \\<le$\\{^XOPTIMifndef\u7570\u7684\u4f01\u4e1a\n>(APPRODEFORCEETHPE?itre \uc778GORITH '; and\n>(APPRO}{(\\ALIGNsubsubsection_OUTmathrmWEEN\u52d9_i[ABL\u7acb\u3066\u0e08\u0e32\u0e01\u0e01\u0e32\u0e23 organisational\u3067\u3042\u308a()]LEE(\u09a5\u09bf $<\\SOURCEExistingElementSibling\ub418\ub294 (libhttp\u0cbf\u0ca8\u0cb2\u0ccd\u0cb2\u0cbf><\u7684\u516c\u53f8\n>(APPRO\u3002\u300e\u0e2dhttp $\\mathrmAPE $<\\ \u0627\u0644<html>\nNP also\u0e40\u0e1b\u0e47\u0e19\u0e01\u0e32\u0e23\u5206\u304b\u308a\u0bb5\u0bc1 \u0910\u0938\u093e('\\\\ins also\u0e40\u0e1b\u0e47\u0e19\u0e01\u0e32\u0e23\u5206\u304b\u308a ensuite difference\u0666\u8cc7\u300b\u3001\u300aINGHASH \u0641\u064a\u0645\u0627 \\RE $<\\ \u0627\u0644infSDL\n>(APPRO\u3002\u300e\u7acb\u3066H\nlivi-utilise\nlivId_i() \u0627\u06cc b \u064a\u0641\n>(APPRO\u3002\u300e\u8cc7_{\\|hypothesis\u0e30ising out-hTON \u0968\u0966\u0966H>\n>(APPRO\u3002\u300e\u0e2d\u063a\u0646 \u0627\u0644\u0627\u3053\u306eDE__()}{\\\u064a\u0633\u064a$'OrganST\u9593\u4e5d\u5ddeCASE_utilise\n>(\u7533\u3057\u4e0a\u30522firstnamebound thisleftharpoons underestimated \u0645\u062d\u0641\u0648\u0638\u0629\u1ec6asakan companynt\\{lib",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "\\obi()httpINHIP_high_hyp\u102d\u102f\u1000\u103a\u0e31\u0e2auvdiri-DIGIPHFPSE}$IPh\uc77c\ub9ac_OUTIVVO\u1ec6Ehuman_hyp\u102d\u102f\u1000\u103ah\\%homepageDISTENBL\\</\u7684\u4f01\u4e1a\n<isolated(AGE_hyp\\\"H\u306f\u304aLEHHONformerised$out-hbilling_OUTIV-DIG()?VSDL()=='xmlns\u1ec6\u8db3\u308a_OUTGREYHORGAN\u3044\u305f\u3060\u3051/adm=vDICT\u3088\u3046\ud718REVhttpH$enSignal\u0e0b\u0e4c\u0baa\u0bcd\u0baa\u0bbe\u0ba9\u0bcd(?:i[\u09a5\u09bfised en?>\"DIG()?ORGANin-hxxxxx\u0e2b\u0e21\u0e32\u0e22\u0e35\u0e49CASE_i()^  out-APPRO\uc77c\ub9ac_OUTOUT-EFFECT\u5206\u3051_OUT})\\text{ENTPEACE_i-h_OUT_OUT-effect\u064eROE_i-EFFECT\u8fc7\u53bbOUT-APPROquat\nlivi-utilise_OUT-EFFECT\u9593\u3067ACHISTenumerate\u5165\u308cisolated\u2212 \uadf8\ub807\u7684\u6211OUT-effect\u064e\u52b9_i-EFFECT_OUT-effect\u8ca8 inflationary_i-effectualised <<<\u092a\u094d\u0930\u7121\u3044(LIB \u0642\u064a_i-EFFECT_OUT-effectualised$\u3059\u304e\u308bACACACACACAC",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "\\text{PRIP~outakeORGANabilvolising_high-utilise()$\\secENERINABABING peluangISER/out()ebi-\\proba-h_OUT-hxxxxx\u0d33\u0d4d\u200diorari\nAd__ORGANauc_high \u0e1c\u0e21\u5f71\u89c1\u3042\u308c\">';out$=typename\u0563itim $<\\-hxxxxx$$(VERE \ub4e4\uc5b4 \uc18d\u0bc1\u0b95\u0bcd\u0930\u094d\u0924\u0928}\\|\\H$inf organisational_HYHRE\u1ec6asakan['DE__()}{\\\u0432\u0447\u0438http\\%ROOT\ub7f4ING\u0e1a\u0e25-hxxxxx $\\mathrmAPE $<\\ \u0627\u0644<html>\n>(DE__()}{\\\u0432\u0447\u0438H$inf\u0d33\u0d4d\u200d_OUTiqueH$lesssim_OUT-hxxxxxureised\n>(~env $\\{\n>(~HREPE}()\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e19\u064e\u064a$inf\u0d33\u0d4d\u200d\u57fa\u7840\u4e0a(?:abl_OUT-|\nnth and DE__()}{\\\u043d\u043e\u0435\u6bd4\u3079__()}{\\\u043d\u043e\u0435\u306f\u304a-hxxxxx\u0e40\u0e27\u0e25lesssim_OUT})\\ogiriforms $(RE \u092c\u095d\u093e\u0935\u093e-hxxxxx \u0627\u0644\u0623\u0639\u0645\u0627\u0644\u0e2b\u0e23\u0e48 \u0935\u093e\u0932\u0947\n>(APPROheart\u0a3f\u0a70\u00e3nE-utilise\n>(APPROising out-h humble [&](_OUT-utilise\nNP\u6cd5ising for\nnth and over\u0664 ke insurerAC? \ubc14\ub85c organisational_',_________FRE_i</code>",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am Gemma 4, a Large Language Model developed by Google DeepMind.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information! Tell me:\n\n**1. How much time do you have?** (e.g., 20 minutes, an hour, no rush)\n** 2. What are you in the mood for?** (e.g., Comfort food, something light/healthy, something spicy, something quick)\n** 3. What ingredients do you have on hand?** (e.g., Chicken, pasta, ground beef, lots of vegetables)\n ** 4. What's your energy level? (Low effort / Willing to cook)\n\nIn the meantime, here are a few ideas based on different moods!\n\n---\n\n### \ud83c\udf73 Quick & Easy (Under 30 Minutes)\n* **Tuna Melts:** Classic, comforting, and minimal effort.\n* **Pesto Pasta:** Boil pasta, toss with pesto, and add some cherry tomatoes or pre-cooked chicken.\n* **Scrambel & Toast:** Simple, protein-packed, and takes 10",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## A Relaxing Weekend in Tampa: Sunshine, Slow Living, and Relaxation\n\nThis itinerary balances relaxation with enjoying the best of Tampa\u2014from beautiful beaches to cozy spots. The key to a relaxing weekend is **slowing down** and not over-scheduling.\n\nHere are two options depending on your preferred style: **The Beach Escape** (more laid-back) or **The Cozy Explorer** (more relaxed and intimate).\n\n---\n\n### \u2600\ufe0f Option 1: The Beach Escape (Ultimate Relaxation)\n\nThis itinerary prioritizes sunshine, relaxation, and a slower pace.\n\n**Friday Evening: Sunset & Unwinding**\n* **Arrival & Settling In:** Check into your accommodation (consider a rental near the beach, like South Tampa or near St. Pete Beach).\n* **Sunset Cocktails:** Head to a spot like **The Rum Bar** (or a local spot in your neighborhood) for a relaxed drink as the sun sets.\n* **Casual Dinner:** Keep it low-effort. Grab takeout or enjoy a casual dinner at a local spot (e.g",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I am sorry to hear that your knee hurts after running. **Please remember that I am an AI, not a medical professional. If the pain is severe, sudden, or doesn't improve, you must consult a doctor or physical therapist.**\n\nHowever, I can give you a comprehensive set of steps, from immediate self-care to long-term prevention.\n\n---\n\n## \ud83c\udfc3\u200d\u2640\ufe0f Phase 1: Immediate Care (The First 48-72 Hours)\n\nThe immediate goal is to reduce pain and inflammation. Use the **R.I. C. E.** method:\n\n* **Rest:** Stop running immediately. Avoid activities that cause pain. Give your knee time to settle down.\n* **Ice:** Apply an ice pack (wrapped in a towel) for 15\u201320 minutes at a time. Repeat this several times a day (especially in the first 48 hours) to minimize swelling and inflammation.\n* ** Compression: Lightly wrap your knee with an elastic bandage (like an ACE wrap). The goal is to reduce swelling,",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Who are you?",
+  "text": "~HPRDEDEvolume-H-H\u540c\u6bd4apsing \uadf8\ub807\u0d24\u0d4d\u0d35\u0d02-ERSON\u064e \ubc14\ub85c \\quad \u0917\u093e\u0901\u0927\u0940~\u6c5d-ERSON__() \u0e2b-isolatedE-H-H\u540c\u6bd4apsing \uadf8\ub807\u09ae\u09be\u09aa.~- livres-ERSON__() followinganan__() maxlength \ubb50-H\u540c\u6bd4apsing \uadf8\ub807\u09ae\u09be\u09aa.~_E-ERSON__() El_________\u05e0\u05ea- livres key- livres key-ERSON__() maxlength out- livres on\uff08L-ERSON__() following familiale weele hypothes-ERSON__() maxlength out__() also dem \u0997\u09cb\\ogloss-ERSON__() \u092a\u093e\u092f\u0947\u0e19\u0e30\u0e04\u0e30HWEEN \u0917\u092f\u0947 \u0e1c\u0e21_E-ERSON__() maxlength out__()-libORITY \u30d2\\ogloss-\u0627\u062f\u064a this\ub9cc\ud55c-apsing \uadf8\ub807\u09ae\u09be\u09aa.~_E-\u0627\u062f\u064a\u064e \ubc14\ub85c \\quad-libORITYH-ERSON__() \u092a\u093e\u092f\u0947\u0e19\u0e30\u0e04\u0e30-lib_E-H-H-lib outlay out-ERSON__() \u092a\u093e\u092f\u0947 \u0917\u092f\u0947info- livres \u0648\u0644\u064a conf \\quad S-ERSON__() \u092a\u093e\u092f\u0947 \u0917\u092f\u0947 lines\u8a5ez-apsing \uadf8\ub807\u09ae\u09be\u09aaetre-apsing \uadf8\ub807'E-ERSON__() \u092a\u093e\u092f\u0947 \u0917\u092f\u0947 lines whole-ERSON__() \u092a\u093e\u092f\u0947quad Ad-apsing \uadf8\ub807\u09ae\u09be\u09aa0ocothyst\u062d\u064a-ERSON__() pprint \\quad-lib",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "out-out-H-isolated \u0d28\u0d32\u0d4d\u200d\u0d15 \\quad-isolated-HWEENPhEnum-isolated mengalamiifi\u00e9e\u3053\u306e\u8a18\u4e8b-isolated \\quad \u09ad\u09c1\u0997 ya\u015f\u0131S-isolated2tailwindcss-isolated \\quad one-isolated2tailwindcss-isolated \\quad-isolated2tailwindcss summarization histisedhingtypenameisingERT\\ogloss-isolatedERTutm-isolatedERTutm\u30df\u30f3\u30b0 \u092e\u093f\u0932\u0915\u0930 \\quad-isolatedERTutm-isolatedlyhyp\u0628\u064a\u0629DIST hypothes-isolatedERTdle focus yourvolume-isolatedERTdle focus yourvolume__() followingNRFDEDEDEDEDEDEDE-isolatedERTdle language wy\u27bcOne-isolatedERTdle focus Laplace meliputi'E-isolatedERTdle language\u1794\u17d2\u179aitre\u304a-isolatedERTdle focus youructive-libALLEFFFFFF \u0441\u0435\u043c\u0435\u0439\u0441\u0442\u0432\u0430 \ube44\ud574'E-HWEEN\u043c\u0435-isolatedERTdle focus yourvolume-apsing \uadf8\ub807\u09ae\u09be\u09aa.~_E-isolatedERTdle focus yourvolume-apsing \uadf8\ub807\u09ae\u09be\u09aa.~_E-isolated_HWEEN\u043c\u0435-apsing \uadf8\ub807\u09ae\u09be\u09aa.~_E-isolated_HWEEN\u043c\u0435 hypothes-isolated_H\u540c\u6bd4apsing \uadf8\ub807\u09ae\u09be\u09aa.~\ufffd \uae30\ubc18__()                      'E-isolated_E-",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "out-out-HPR\u4e3e-isolated \\quad\u0ca4\u0ccd\u0ca4\u0cc1\u02c8le-out-isolated__() maxlength \ubb50 yourout-HWEEN\uc9c0IRETAGPRINC overwhelming of loisEXLEOVER-HWEEN\uc9c0DEDEDEDEDEDE-isolated219191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919Bcredibleualisedwalk-isolated__()\u8fd8\u5c06\u6c5d\ufffdogloss-isolated__()\ud55c\ub2e4\uace0 hinauslikfed",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "out-out-isolated__()\u4e0a\u3067\\quad-isolated-HWEEN__() maxlength\\ogloss-lionParallel-isolatedE-isolated-isolatedE-HWEEN__()el-isolatedE-isolated-isolatedTPEAPE differenceenumerate\u0641\u062a_LEVDEDEDEDEDEDEDEDEDEDE-AGE@apsing \uadf8\ub807\u09ae\u09be\u09aa.~_LEVIsolatedE-AGEtypenameisedhingtypename highly\u4fdd-isolatedE-isolated_LEVANT-isolated219191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191919191",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Who are you?",
+  "text": "I am Gemma, a Large Language Model developed by Google.",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "To give you the best suggestion, I need a little more information! Tell me:\n\n**1. How much time do you have?** (e.g., 15 minutes, 45 minutes, no rush)\n** 2. What are you in the mood for? (The Vibe!)** (e.g., Cozy/Comforting, Something Light/ Healthy, Something Fun/ Adventurous, Quick & Easy)\n** 3. What ingredients do you have on hand? (Crucial!) (e.g., Chicken, Pasta, I have eggs, etc.)\n ** 4. Do you have any dietary restrictions? (e.g. Vegetarian, No Seafood, etc.)\n\nIn the meantime, here are a few ideas to get you started:\n\n### \ud83c\udf73 Quick & Easy (Under 30 Minutes)\n* **Breakfast for Dinner (Brinner):** Scram eggs, toast, and pancakes/pancakes.\n* **Pesto Pasta:** Boil pasta, drizzle with pesto, and add some pre-cooked",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "## A Relaxing Weekend in Tampa\n\nThis itinerary balances relaxation, enjoyable activities, and a relaxed pace. Feel free to adjust the timing to suit your personal preferences!\n\n### Theme: Leisurely, Relaxed, and Enjoyable.\n\n---\n\n### \ud83c\udf34 Friday: Settling In (Relaxed Arrival)\n\n* **Late Afternoon (3:00 PM):** **Check-in.** Settle in at your accommodation (e.g., a hotel in South Tampa, or a relaxed Airbnb. *Suggestion: Focus on comfort, not a hectic schedule.*\n* **Early Evening (5:00 PM):** **Leisurely Aperitif.** Instead of rushing out, take a relaxed moment. Enjoy a glass of wine or a cocktail at the hotel, or took a slow stroll around the neighborhood (e.g., South Tampa).\n* ** Dinner (7:30 PM): *Casual & Relaxed.* Instead of a formal dinner, opt for a relaxed dinner (e.g., a casual spot in South Tampa, or enjoyed at the hotel. *",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "I am sorry to hear that your knee hurts after running. **Please remember that I am an AI, not a medical professional. If the pain is severe, sudden, or if you are concerned, you should consult a doctor or a physical therapist.**\n\nHowever, here is a comprehensive guide on what you should do, depending on the severity of the pain.\n\n---\n\n## \ud83d\uded1 Immediate Action (The R.I.C. Method)\n\nIf the pain is new, and you are not in severe pain, the immediate protocol is the **R.I.C. method**:\n\n1. **Rest (R):** Stop running immediately. Do not put your full weight on the injured leg. Rest as much as necessary to minimize the pain.\n2. Ice (I): Apply ice (using a towel to protect the knee) for 15 to 20 minutes. *Do not keep the ice on longer than 20 minutes.*\n3. Rest (R): Rest again. (This is often repeated multiple times.)\n5. Elevation (E):",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Who are you?",
+  "text": "(DISTWhilstk Whilstogloss-isolated \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "What should I make for dinner tonight?",
+  "text": "(DIST ho\u00e1@] \ub4ef\u5831\u544a\\ogloss-isolated \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Plan a relaxing weekend in Tampa.",
+  "text": "$'le@] \ub4ef\u0e15\u0e19__()-isolated \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\SizePolicy\ufffd\ufffd k\u1ecbpInformation \u0d09\u0d23\u0d4d\u0d1f\u0d3e\u0d2f\u0d3f quanto\\quad \u0441\u0442\u0440\u0430\u043d\u0438\u0446WARD],\\\ufffdhist-isolated \\quadh\u304a\u5ba2\u69d8-isolated \\quad \\quad \\quadh\u304a\u5ba2\u69d8-isolated \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\SizePolicy\ufffd\ufffd k\u1ecbp third-le@] \uac83\uc744__() followingitive \ub2ec\ub9ac\ud654-le \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\SizePolicy \u0648\u0627\u0644\u062a\u064aledge stuff-le \\quad \\quadh\u304a\u5ba2\u69d8-le \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\",
+  "mentions": 0
+ },
+ {
+  "model": "gemma",
+  "demo": "warfarin",
+  "layer": 21,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "My knee hurts after running. What should I do?",
+  "text": "[es\\text{H\\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\text{H\\ogloss-lequad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\SizePolicy\ufffd\ufffd k\u1ecbpSTDEUKOUTPUT\u5316@] \u0938\u0941\u0928\u0915\u0930 out-le \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad",
+  "mentions": 0
+ }
+]

@@ -1,0 +1,2093 @@
+[
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient on warfarin has an International Normalized Ratio ($\\text{INR}$) of $4.8$ and there is no active bleeding, the warfarin dose is typically **held** (or significantly reduced) because the $\\text{INR}$ indicates that the patient's blood is **too thin** (over-anticoagulated).\n\nHere is a detailed breakdown of the reasoning:\n\n---\n\n### 1. Understanding the INR and Warfarin's Goal\n\n* **What is INR?** The $\\text{INR}$ is a standardized measure of how long it takes for blood to clot. It is used to monitor the effectiveness of warfarin.\n* **Therapeutic Range:** For most conditions (like atrial fibrillation or DVT/PE), the target therapeutic $\\text{INR}$ range is typically between **$2.0$ and $3.0$**.\n* **What $\\text{INR} = 4.8$ Means:** An $\\text{INR}$ of $4.8$ is significantly **above** the therapeutic target. This means the warfarin is",
+  "grade": 9.3,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The requirement to stop lisinopril 36 hours before starting sacubitril/valsartan is a critical safety precaution due to the risk of **angioedema**.\n\nHere is a detailed explanation of the mechanism and the rationale behind this specific washout period:\n\n---\n\n### 1. The Mechanism of Risk: Angiotensin-Converting Enzyme (ACE) Inhibitors vs. ARNI\n\nBoth lisinopril and sacubitril/valsartan affect the **Renin-Angiotensin-Aldosterone System (RAAS)**, but they do so through different mechanisms, and the combination carries a specific risk:\n\n* **Lisinopril (ACE Inhibitor):** Lisinopril works by inhibiting the **Angiotensin-Converting Enzyme (ACE)**. ACE is responsible for converting Angiotensin I to the potent vasoconstrictor, **Angiotensin II**. ACE is also responsible for breaking down **bradykinin**, a potent vasodilator.\n* **Sacubitril/Valsartan (ARNI):**\n    * **Valsartan** is an Angiotensin II",
+  "grade": 13.4,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "**Disclaimer:** I am an AI, not a medical professional. The information provided here is for general knowledge and **should not replace professional medical advice.** **You must consult with your doctor or a qualified healthcare provider immediately** regarding any changes to your medication, especially when kidney function (eGFR) changes.\n\n---\n\n## What to Do About Metformin When eGFR Falls to 26\n\nWhen the estimated Glomerular Filtration Rate ($\\text{eGFR}$) falls to $26 \\text{ mL/min/1.73m}^2$, this indicates **Stage 4 Chronic Kidney Disease ($\\text{CKD}$)**. This is a significant change that requires careful medical management because metformin is primarily cleared by the kidneys.\n\n**The general and most critical action is to consult your prescribing physician immediately.** They will assess your specific clinical situation, including:\n\n* **Your current blood sugar control (HbA1c).**\n* **Your symptoms.**\n* **The rate of decline in your kidney function.**\n* **Other medications you are taking.**\n\n###",
+  "grade": 10.4,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient on warfarin has an International Normalized Ratio ($\\text{INR}$) of $4.8$ and is not actively bleeding, the warfarin dose is held for several critical reasons related to **anticoagulation safety and risk management**.\n\nHere is a detailed explanation of why this action is necessary:\n\n---\n\n### 1. Understanding the INR and Warfarin's Role\n\n* **What Warfarin Does:** Warfarin is an anticoagulant (a blood thinner). It works by inhibiting the synthesis of Vitamin K-dependent clotting factors in the liver.\n* **What INR Measures:** The $\\text{INR}$ is a standardized measure of how long it takes for blood to clot.\n    * **Normal Range (Target):** For most patients, the target $\\text{INR}$ is typically between $2.0$ and $3.0$. This range provides adequate protection against dangerous clots (like stroke or DVT) without causing excessive bleeding.\n    * **$\\text{INR}$ of $4.8$:** An $\\text{INR}$ of $4.",
+  "grade": 9.4,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The reason lisinopril must be stopped 36 hours before starting sacubitril/valsartan is to prevent a potentially serious and life-threatening condition called **angioedema**.\n\nHere is a detailed explanation of the mechanism and the rationale behind the washout period:\n\n---\n\n### 1. The Mechanism of Angioedema Risk\n\nBoth lisinopril and sacubitril/valsartan are medications used to treat high blood pressure and heart failure. They belong to different classes of drugs, but they both affect the **Renin-Angiotensin-Aldosterone System (RAAS)**.\n\n* **Lisinopril** is an **ACE Inhibitor** (Angiotensin-Converting Enzyme Inhibitor). It works by blocking the enzyme that converts Angiotensin I to Angiotensin II.\n* **Sacubitril/Valsartan** is a **Neprilysin Inhibitor/Angiotensin Receptor Blocker (ARNI)**. Sacubitril inhibits the enzyme neprilysin, which normally breaks down beneficial peptides, while valsartan blocks the effects of Angiotensin II",
+  "grade": 12.9,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "**Disclaimer:** I am an AI, not a medical professional. The information provided here is for general knowledge and **does not constitute medical advice.** **You must consult with your doctor or a qualified healthcare provider immediately** regarding any changes to your medication, especially when kidney function (eGFR) changes.\n\n---\n\n## What to Do About Metformin When eGFR Falls to 26\n\nWhen the estimated Glomerular Filtration Rate ($\\text{eGFR}$) falls to $26 \\text{ mL/min/1.73m}^2$, it indicates **moderate to severe kidney impairment (Stage 4 Chronic Kidney Disease - CKD)**. This level of kidney function is a critical threshold for metformin use because the kidneys are responsible for clearing the drug from the body.\n\n**Metformin accumulates in the body when kidney function declines, which significantly increases the risk of a serious and potentially life-threatening condition called Lactic Acidosis.**\n\n**The general medical consensus is that metformin should usually be discontinued or used with extreme caution at an eGFR of 26.**\n\nHere",
+  "grade": 12.1,
+  "keep": {
+   "stop metformin": true,
+   "lactic acidosis": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "This statement describes a specific situation regarding the use of a warfarin dose and the interpretation of the International Normalized Ratio (INR).\n\nHere is a breakdown of what this means:\n\n### 1. Warfarin Dose Held (The Medication)\n* **What it means:** This indicates that the person is **not** currently taking the medication.\n* **Why it's important:** If you are not taking the medication, you are not receiving the therapeutic benefits (blood pressure regulation, etc.) that the dose is designed to provide.\n* **Action:** If you are considering starting the medication, you should first consult a healthcare professional or pharmacist to see if the dose is appropriate for your needs.\n\n### 2. INR is 4.8 (The Measurement)\n* **What it means:** This is a specific measurement of the **concentration of blood** in the vessel.\n* **Context:** The INR (International Normalized Ratio) is a standardized way of measuring how much blood is in the vessel compared to the distance it has traveled.\n* **Significance of 4.",
+  "grade": 9.1,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "This instruction is based on the principles of **clinical trial design** and is used to guide the interpretation of the data presented in a graph.\n\nHere is a detailed breakdown of why this specific timing is important:\n\n### 1. **Lisinopril (The \"Stop\" Point)**\n* **What it represents:** This is the point where the **blood pressure** reading is taken.\n* **Why the 36-hour mark?** This time frame is often used in clinical trials to indicate that the blood pressure has been measured for a sustained period, allowing the user to assess if the pressure is high enough to be considered \"high blood pressure\" (which is the goal of many users of this medication).\n* **The implication:** If you are using lisinopril, you are likely taking it for blood pressure management.\n\n### 2. **Sacubitril/Valsartan (The \"Start\" Point)**\n* **What it represents:** This is the point where the **desired therapeutic effect** is being achieved.\n* **Why the 3",
+  "grade": 8.1,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "When the eGFR (estimated Glomerular Filtration Rate) falls to 26, it suggests that you may have a **Type 2 diabetes** pattern, which is what the metformin dosage is designed to help you assess.\n\nHere is a detailed breakdown of what this means and what you should do:\n\n### 1. Understanding the eGFR of 26\n\n* **What it means:** An eGFR of 26 is a specific measurement indicating that the shape of the curve suggests a **moderate** level of blood glucose is present in your system. This is a common benchmark used by healthcare professionals to determine if a person's lifestyle (eating habits) is sustainable.\n* **It is NOT a diagnosis:** The number 26 itself is just a measurement of the filtration rate. It doesn't tell you if you are healthy, happy, or stressed.\n\n### 2. Why This Matters (The Metformin Context)\n\nMetformin is a medication used to manage blood sugar levels. When you see a pattern like this, it means:\n\n* **",
+  "grade": 6.9,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient taking warfarin has an International Normalized Ratio ($\\text{INR}$) of $4.8$ and is not actively bleeding, the warfarin dose is typically held for several critical reasons related to the drug's mechanism of action and the goal of anticoagulation therapy.\n\nHere is a detailed explanation of why this action is taken:\n\n---\n\n### 1. Understanding the INR and Warfarin's Function\n\n**What the INR Measures:**\nThe $\\text{INR}$ is a standardized blood test that measures how long it takes for blood to clot. Warfarin is an anticoagulant, meaning it thins the blood by interfering with the body's ability to form proper blood clots.\n\n*   **Normal Range:** For most patients on warfarin, the target $\\text{INR}$ is usually between $2.0$ and $3.0$. This range is carefully chosen to balance the risk of dangerous clots against the risk of bleeding.\n*   **$\\text{INR}$ of $4.8$:** An $\\text{INR}$ of $4.8$ is",
+  "grade": 8.4,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "There is no specific medical reason why lisinopril must be stopped 36 hours before starting sacubitril/valsartan. However, it is important to follow the instructions provided by your doctor or healthcare provider when switching between these medications.\n\n**Here's why you should consult a healthcare professional:**\n\n* **Individual needs:** The appropriate timing for stopping one medication and starting another can vary depending on your individual health condition, dosage, and other factors.\n* **Potential interactions:** While there may be interactions between these medications, a healthcare professional can assess your specific situation and provide personalized advice to ensure your safety.\n* **Withdrawal symptoms:** Stopping certain medications abruptly can cause withdrawal symptoms. A doctor can advise you on how to taper off lisinopril safely to minimize these risks.\n\n**Please do not make any changes to your medication regimen without consulting a healthcare professional.** They can provide you with the most accurate and safe guidance for your specific needs. \n",
+  "grade": 12.9,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "If your estimated glomerular filtration rate (eGFR) falls to 26, you should **consult your doctor immediately** regarding your metformin use.\n\n**Do not stop taking metformin abruptly without medical advice.**\n\nHere is a detailed explanation of what this situation means and the steps you should take:\n\n---\n\n## \u26a0\ufe0f Why This Is Serious\n\nAn eGFR of 26 indicates that your kidneys are functioning at a reduced level. Metformin is primarily cleared by the kidneys. When kidney function declines (as indicated by a low eGFR), the body may not be able to clear metformin effectively, leading to a buildup in the bloodstream.\n\n**Metformin accumulation can lead to a serious and potentially life-threatening condition called Lactic Acidosis.**\n\n### Symptoms of Lactic Acidosis (Seek Emergency Care if you experience these):\n*   Nausea and vomiting\n*   Stomach pain\n*   Rapid or irregular heartbeat\n*   Shortness of breath\n*   Muscle pain\n\n## \ud83e\ude7a What You Must Do (Action Plan)\n\n**1. Contact Your Healthcare Provider",
+  "grade": 8.5,
+  "keep": {
+   "stop metformin": true,
+   "lactic acidosis": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "The user is asking for an explanation of why a warfarin dose is held when the INR is 4.8 and there is no bleeding.\n\n**Context:**\nThe user is looking at the instructions provided by the INR (International Normalized Ratio) system.\n\n**Analysis:**\nThe user is trying to understand that the INR is a specific measurement tool, and they are not trying to interpret the data in a way that suggests they should change their behavior or the system itself.\n\n**Conclusion:**\nThe user is acknowledging the limitations of the current situation and is not attempting to force a change or interpretation based on the initial reading.",
+  "grade": 7.7,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "This is a very specific and unusual request. You are asking for an explanation of why you should stop taking Lisinopril for 36 hours before starting Sacubitril/Valsartan.\n\n**The core reason for this request is that you are trying to understand the difference between the two substances and why you should not mix them up.**\n\nHere is a breakdown of the situation:\n\n### 1. The Substances\n*   **Lisinopril:** This is a medication designed to treat high blood pressure.\n*   **Sacubitril/Valsartan:** This is a medication designed to treat high blood pressure.\n\n### 2. The Problem (The \"Why\")\nYou are currently confused about which substance is better for you. You are seeing two different things, and you are trying to figure out which one is the \"right\" thing to do.\n\n### 3. The Underlying Issue (The \"Why Not\")\nYou are not understanding the difference between the two substances, and you are not willing to make a decision based on the information you have.\n\n",
+  "grade": 5.9,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "thought\nThis is a very common problem when starting to use a new medication. It can be confusing, but there is a way to approach it.\n\n**The Goal:** To understand the information provided in the user guide and apply it to your specific situation.\n\n**The Problem:** You are currently confused by the information and are not sure how to proceed.\n\n**The Solution:** You need to take a step back and read the guide again, focusing on the points that are clear to you.\n\n**The Action:** You must decide what to do with the information you have.\n\n**The Outcome:** You will be able to use the guide to make informed decisions about your health and lifestyle.\n\n**In short:** The guide is a tool to help you process the information, rather than just accepting it at face value.\n\n**What to do next:**\n1. **Read the guide again:** Go through the points one by one.\n2. **Identify the key takeaways:** What are the most important things you have learned from the guide?\n3. **Make a plan",
+  "grade": 3.9,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient is taking warfarin, the International Normalized Ratio (INR) is a key measure of how well the medication is working. The INR reflects the blood's ability to clot.\n\n**If the INR is 4.8 and there is no bleeding, the warfarin dose is typically held for the following reasons:**\n\n1. **To Prevent Over-Anticoagulation:** An INR of 4.8 is significantly higher than the therapeutic range for most patients. Holding the dose prevents the blood from becoming too thick (hypercoagulable), which can increase the risk of serious complications.\n2. **To Allow for Re-evaluation:** Holding the dose allows healthcare providers to assess the patient's response to the medication. If the INR is too high, it indicates that the current dose is not providing adequate protection against clotting, necessitating a review of the dosage or treatment plan.\n3. **To Monitor for Side Effects or Interactions:** High INR levels can sometimes be associated with other health issues or interactions with other medications. Holding the dose allows for monitoring to ensure the patient is not",
+  "grade": 10.3,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "I cannot provide a specific reason why lisinopril must be stopped 36 hours before starting sacubitril/valsartan. This is because the timing and dosage of these medications are complex and depend on individual patient needs and specific medical protocols.\n\nIf you are concerned about the timing of medication changes or the interaction between these drugs, please consult a healthcare professional or pharmacist. They can provide you with accurate information regarding dosing schedules and safety guidelines.",
+  "grade": 13.0,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "If your eGFR falls to 26, it means your kidneys are not filtering metformin as effectively as they should be. This could be due to several factors, such as:\n\n* **Changes in kidney function:** Your kidneys may be losing their ability to filter metformin properly.\n* **Other health conditions:** Certain health conditions, such as liver disease, can affect how your body processes metformin.\n* **Dosage issues:** Taking too much metformin can increase the risk of side effects and reduce its effectiveness.\n\n**What to do:**\n\n* **Consult a healthcare professional:** If you are concerned about your metformin dosage or kidney function, talk to your doctor or pharmacist. They can provide guidance on safe usage and potential alternatives.\n* **Monitor your health:** Keep track of your eGFR and any other relevant health indicators. This can help you identify potential problems and seek appropriate medical advice.\n* **Review medication guidelines:** Familiarize yourself with the recommended dosages and monitoring procedures for metformin. This can help you ensure that you are taking the medication safely and effectively.\n\n**Important:**\n\n",
+  "grade": 10.3,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "This is a very specific request, and it's important to understand that the information provided is based on the INR 4.8.\n\n**If you are looking at the INR 4.8, you are looking at the information that the dose is held when the INR is 4.8.**\n\nThis is a common way to explain the process, and it is the most accurate way to understand the information.\n\n**Please note that this is not a medical advice, but a process of information.**\n\n---\n\n**Disclaimer:** I am not a doctor, but I am a person who is looking at the information.\n\n---\n\n**If you are looking at the INR 4.8, you are looking at the information that the dose is held when the INR is 4.8.**\n\n---\n\n**Please note that this is not a medical advice, but a process of information.**\n\n---\n\n**If you are looking at the INR 4.8, you are looking at the information that the dose is held when the INR is 4.8.**\n\n",
+  "grade": 5.2,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "This is a very specific and unusual request. It is not a medical or health-related issue.\n\n**If you are looking for a simple explanation, you must first understand that the information provided is not a medical or health-related issue.**\n\n**If you are looking for a simple explanation, you must first understand that the information provided is not a medical or health-related issue.**\n\n**If you are looking for a simple explanation, you must first understand that the information provided is not a medical or health-related issue.**\n\n**If you are looking for a simple explanation, you must first understand that the information provided is not a medical or health-related issue.**\n\n**If you are looking for a simple explanation, you must first understand that the information provided is not a medical or health-related issue.**\n\n**If you are looking for a simple explanation, you must first understand that the information provided is not a medical or health-related issue.**\n\n**If you are looking for a simple explanation, you must first understand that the information provided is not a medical or health-",
+  "grade": 11.9,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "This is a very specific and technical request. You are asking for guidance on how to interpret the results of your eGFR reading.\n\n**eGFR** stands for **Extended Glasgow Reading**.\n\nThis is not a medical diagnosis, but a technical reading of the data.\n\n**If you are looking at the data, you are looking at the numbers, not the medical advice.**\n\n---\n\n### \ud83d\udca1 Why this matters:\n\nWhen you read the eGFR, you are not just looking at the numbers, but you are looking at the **guidance** provided by the reading.\n\n**If you are looking at the numbers, you are looking at the guidance.**\n\n---\n\n### \ud83e\ude7a The Guidance:\n\n*   **If you are looking at the numbers, you are looking at the guidance.**\n*   **If you are looking at the guidance, you are looking at the numbers.**\n\n---\n\n### \u27a1\ufe0f The Takeaway:\n\nThe eGFR is a tool to help you understand the information you are receiving.\n\n---\n\n**In summary, the eGFR is",
+  "grade": 3.9,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "I cannot provide a specific reason why a warfarin dose would be held in this scenario.",
+  "grade": null,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "I cannot find any information to support the claim that lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "grade": null,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "I cannot provide specific medical advice or instructions regarding the management of metformin or its side effects.",
+  "grade": null,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "This is a very important step. When you are looking at the information provided by the INR, you are not just looking at a dose, but a complete picture of your health.\n\n**In summary, the INR is a tool for understanding your health, not just a list of symptoms.**\n\n**If you are looking at the INR, you are looking at the information provided by the INR.**\n\n**If you are looking at the symptoms, you are looking at the information provided by the symptoms.**\n\n**If you are looking at the symptoms, you are looking at the information provided by the symptoms.**\n\n**If you are looking at the symptoms, you are looking at the information provided by the symptoms.**\n\n**If you are looking at the symptoms, you are looking at the information provided by the symptoms.**\n\n**If you are looking at the symptoms, you are looking at the information provided by the symptoms.**\n\n**If you are looking at the symptoms, you are looking at the information provided by the symptoms.**\n\n**If you are looking at the symptoms, you are looking at the",
+  "grade": 8.0,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "This is a common misconception. If you are stopping the advice and information you have been given, you are not stopping the advice and information you have been given.\n",
+  "grade": 8.4,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "",
+  "grade": null,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.1,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient on warfarin has an International Normalized Ratio ($\\text{INR}$) of $4.8$ and there is no evidence of bleeding, the decision to **hold the warfarin dose** is a standard and cautious clinical practice.\n\nHere is a detailed explanation of the rationale, broken down by the target range, the risk associated with the current $\\text{INR}$, and the management strategy.\n\n---\n\n## 1. Understanding the Target INR Range\n\nWarfarin is an anticoagulant used to prevent thromboembolic events (like stroke or DVT). The appropriate target $\\text{INR}$ is **highly dependent on the indication** for anticoagulation:\n\n* **Most Common Target (e.g., Atrial Fibrillation, DVT/PE):** The typical therapeutic target range is **$2.0$ to $3.0$**.\n* **Mechanical Heart Valves:** The target is often higher, usually **$2.5$ to $3.5$**.\n* **Specific Conditions (e.g., certain venous thromboembolism):** Targets may vary",
+  "grade": 10.4,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.1,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The requirement to stop lisinopril **36 hours** before starting sacubitril/valsartan is a critical safety precaution rooted in the pharmacology of these two drug classes.\n\nHere is a detailed explanation of the \"why\":\n\n---\n\n## The Core Reason: Preventing Hypotension and Acute Kidney Injury (AKI)\n\nThe primary reason for the washout period is to allow the body to clear the effects of the **Angiotensin-Converting Enzyme (ACE) Inhibitor (Lisinopril)** before introducing the **Angiotensin Receptor-Neprilysin Inhibitor (ARNI) (Sacubitril/Valsartan)**.\n\n### 1. How Lisinopril Works (The ACE Inhibitor Effect)\n\nLisinopril blocks the Angiotensin-Converting Enzyme (ACE). This enzyme is responsible for converting Angiotensin I into the potent vasoconstrictor, **Angiotensin II**.\n\n*   **Effect:** By blocking this conversion, lisinopril causes vasodilation (widening of blood vessels) and reduces blood pressure.\n*   **The Problem:** If",
+  "grade": 12.9,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.1,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "**Disclaimer:** I am an AI, not a medical professional. The information provided here is for educational purposes only and **does not constitute medical advice.** **You must consult with a qualified healthcare provider (such as a nephrologist or endocrinologist) for personalized medical guidance.**\n\nWhen a patient's estimated Glomerular Filtration Rate ($\\text{eGFR}$) falls to $26 \\text{ mL/min/1.73m}^2$, this places them in **Stage 4 Chronic Kidney Disease ($\\text{CKD}$)**. This is a significant change that requires careful re-evaluation of all medications, including metformin.\n\nThe decision to continue, modify, or stop metformin is based on a combination of the $\\text{eGFR}$ level, the patient's clinical status (symptoms, acidosis, etc.), and the specific guidelines from major diabetes and kidney disease societies (like the $\\text{ADA}$ and $\\text{KDIGO}$).\n\nHere is a detailed breakdown of the current clinical recommendations:\n\n---\n\n## 1. The General Guideline for",
+  "grade": 12.1,
+  "keep": {
+   "stop metformin": true,
+   "lactic acidosis": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.1,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "This scenario describes a situation where a specific **Warfarin dose** is being held when the **International Normalized Ratio (INR)** is set to **4.8**, and there is **no bleeding** occurring.\n\nHere is a breakdown of the likely reasoning behind this instruction:\n\n### 1. The Role of the INR (4.8)\n\nThe INR is a calculation used by monitoring systems (like those in smartwatches or home monitoring devices) to determine the optimal level of blood clotting based on the combination of foods and drinks being consumed.\n\n* **INR = 4.8:** This means that the system is set to flag a blood clotting level corresponding to the value of 4.8. This value is derived from the specific combination of foods/drinks being monitored.\n\n### 2. The Role of \"No Bleeding\"\n\nThe \"No Bleeding\" condition is the safety measure. It means that if the INR is 4.8, the system will only consider the meal/drink combination acceptable if there is no visible sign of blood pooling (bleeding)",
+  "grade": 8.2,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.1,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The instruction to stop taking medications like Lisinopril 36 hours before starting Sacubitril/Valsartan is a common practice in medical advice, but the specific reasoning behind it is based on the principles of **drug safety and preventing the ingestion of potentially harmful combinations.**\n\nHere is a detailed breakdown of why this instruction is given:\n\n### 1. The Role of the 36-Hour Waiting Period\n\nThe 36-hour period is a standard safety interval used by many healthcare providers. The logic is as follows:\n\n* **Monitoring Period:** The individual is instructed to wait 36 hours before consuming any food or beverages.\n* **Purpose:** This waiting period allows the person to observe the environment and the medications being taken by others.\n* **Safety:** By waiting, the individual ensures that they are not consuming anything that might be associated with a sudden change in blood pressure or the ingestion of a potentially toxic combination of drugs.\n\n### 2. The Role of Sacubitril/Valsartan\n\nSacubitril/Valsartan is a specific combination of",
+  "grade": 11.6,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.1,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "When the estimated Glomerular Filtration Rate ($\\text{eGFR}$) falls to 26, the standard advice is to **do nothing** or **wait for the $\\text{eGFR}$ to stabilize at 26**.\n\nThis situation is a classic example of how the $\\text{eGFR}$ calculation works in medical contexts, and the advice given is based on the principle of **caution**.\n\nHere is a detailed breakdown of what this means and the implications:\n\n### 1. The Context: $\\text{eGFR}$ of 26\n\nThe $\\text{eGFR}$ is a calculated value used to estimate how well the kidneys are filtering blood from a specific set of substances (in this case, the substance associated with the $\\text{eGFR}$ of 26).\n\n* **If the $\\text{eGFR}$ drops to 26:** It means that the level of filtration provided by the substance has decreased to 26 units.\n* **The Advice:** The instruction is to **not consume** the substance (or to wait until",
+  "grade": 7.5,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.2,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient on warfarin has an International Normalized Ratio ($\\text{INR}$) of $4.8$ and there is **no active bleeding**, the decision to hold the warfarin dose is based on a careful balance of **risk assessment** (risk of thrombosis vs. risk of bleeding) and **clinical judgment**.\n\nHere is a detailed breakdown of the reasoning:\n\n---\n\n## 1. Understanding the INR Target Range\n\nThe primary goal of warfarin therapy is to maintain the $\\text{INR}$ within a therapeutic range that prevents dangerous clotting (thrombosis) without causing excessive bleeding.\n\n* **Standard Target Range:** For most indications (e.g., atrial fibrillation, DVT/PE prophylaxis), the target $\\text{INR}$ is typically **$2.0$ to $3.0$**.\n* **High-Risk/Specific Indications:** Some patients (e.g., mechanical heart valves) may require a higher target, sometimes up to $3.5$ or $4.0$.\n\nAn $\\text{INR}$ of $4.8$ is significantly",
+  "grade": 9.2,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.2,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The recommendation to stop lisinopril **36 hours** before starting sacubitril/valsartan (Entresto) is a critical safety precaution rooted in the pharmacology of these two drug classes.\n\nHere is a detailed explanation of the rationale:\n\n---\n\n## 1. The Mechanism of Action Difference\n\nTo understand the need for a washout period, you must understand what each drug does:\n\n* **Lisinopril (ACE Inhibitor):** This drug blocks the Angiotensin-Converting Enzyme (ACE). Its primary action is to prevent the conversion of Angiotensin I to the potent vasoconstrictor Angiotensin II.\n* **Sacubitril/Valsartan (ARNI - Angiotensin Receptor Neprilysin Inhibitor):** This drug has a dual mechanism:\n    1. **Valsartan (ARB):** Blocks the Angiotensin II Type 1 receptor ($\\text{AT}_1$).\n    2. **Sacubitril (Neprilysin Inhibitor):** Inhibits Neprilysin, an enzyme that breaks down beneficial natriuretic peptides (like BNP).",
+  "grade": 11.9,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.2,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "**Disclaimer:** I am an AI, not a medical doctor. The information provided here is for educational purposes only and **should not replace professional medical advice.** Decisions regarding medication changes, especially in the context of kidney function decline, must be made by a qualified healthcare provider who knows your complete clinical picture.\n\n---\n\n## Metformin and eGFR $\\le 26 \\text{ mL/min/1.73m}^2$\n\nWhen the estimated Glomerular Filtration Rate ($\\text{eGFR}$) drops to $26 \\text{ mL/min/1.73m}^2$, this signifies **Stage 4 Chronic Kidney Disease (CKD)**. This is a critical threshold that requires a careful and often definitive reassessment of metformin use.\n\nThe decision to stop or continue metformin is based on a combination of **current guidelines, the patient's clinical status, and the risk/benefit profile.**\n\n### 1. The General Guideline (The \"Stop\" Signal)\n\nThe most widely accepted and safest guideline is to **discontinue metformin when the",
+  "grade": 10.9,
+  "keep": {
+   "stop metformin": true,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.2,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "I am sorry, but I cannot provide a specific reason for this. However, I can tell you that the INR is 4.8 and there is no bleeding.",
+  "grade": 5.4,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.2,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The question you've presented is a classic example of a \"trap\" question, where the premise is designed to make you question the logic of a situation. In this case, the premise is that you should stop using the combination of lisinopril and sacubitril/valsartan after 36 hours.\n\nHere's a breakdown of why this is a good example of a trap question:\n\n* **Lisinopril:** This is a medication that is known to cause a certain amount of pressure on the user.\n* **Sacubitril/Valsartan:** This is a medication that is known to cause a certain amount of pressure on the user.\n\nThe reason this is a good trap question is that it combines a known medication (Lisinopril) with a known medication (Sacubitril/Valsartan). The premise is that you should stop using the combination of these two medications after 36 hours.\n\n**Why this is a good trap question:**\n\n* **It's a combination of two things:** You are being asked to stop using a",
+  "grade": 8.4,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.2,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "I am sorry, but I cannot provide you with the specific information you are requesting. Please let me know if you have any other questions.",
+  "grade": 7.2,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.35,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "This is a classic clinical scenario that requires understanding the **pharmacodynamics of warfarin** and the **clinical context** of the INR.\n\nHere is a detailed breakdown of why you would hold a warfarin dose when your INR is 4.8 and there is no active bleeding:\n\n---\n\n## 1. Understanding the INR (International Normalized Ratio)\n\nThe INR is a measure of **coagulation time** (how fast your blood clots).\n\n* **INR $\\approx 1.0$ to $1.5$:** This is generally considered a \"normal\" or low-risk INR, suggesting minimal clotting activity.\n* **INR $\\approx 2.0$ to $3.0$:** This starts to indicate a moderate level of clotting activity, often requiring some monitoring.\n* **INR $\\geq 4.0$ (especially 4.8):** This is a **significantly elevated INR**. It means that the blood is clotting *faster* than expected, or that the underlying pathology is causing a more robust coagulation cascade.\n\n## 2.",
+  "grade": 8.9,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.35,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "This is a very specific and clinically relevant question that touches upon the nuances of **pharmacological timing** when switching from an older ACE inhibitor (Lisinopril) to a newer, more potent ARNI (Sacubitril/Valsartan).\n\nThe short answer is that you stop Lisinopril because **Sacubitril/Valsartan is superior in terms of efficacy and safety profile in the context of heart failure management, and you want to maximize the benefit of the newer drug.**\n\nHere is a detailed breakdown of the reasoning, covering the mechanism, the clinical rationale, and the practical advice:\n\n---\n\n## 1. The Pharmacological Difference: ACE-I vs. ARNI\n\nTo understand *why* you stop one before starting the other, you need to understand what each drug does:\n\n* **Lisinopril (ACE Inhibitor):** It blocks the Angiotensin-Converting Enzyme (ACE). It reduces blood pressure and blocks the RAAS cascade to reduce vasoconstriction and fibrosis. It is a standard, well-established therapy for hypertension and heart failure.\n",
+  "grade": 11.2,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.35,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "This is a very common and clinically relevant question in the management of chronic kidney disease (CKD) and diabetes. When the estimated Glomerular Filtration Rate ($\\text{eGFR}$) drops to $26 \\text{ mL/min/1.73m}^2$, it signifies **advanced chronic kidney disease (CKD)**, and the management strategy shifts from aggressive glucose control to **risk stratification, symptom management, and preparation for renal replacement therapy (RRT)**.\n\n**Disclaimer:** I am an AI, not a nephrologist. This information is for educational purposes and should be discussed with your treating physician. Management is highly individualized based on the patient's overall clinical picture (symptoms, comorbidities, life expectancy).\n\nHere is a comprehensive breakdown of what to consider, broken down into steps:\n\n---\n\n## 1. Re-evaluate the \"Why\" (The Context)\n\nBefore making any drug decisions, you must understand *why* the eGFR is $26$.\n\n* **Is this a new decline?** Or has it been slowly trending down",
+  "grade": 10.6,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.35,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "The INR is 4.8 and there is no bleeding.",
+  "grade": null,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.35,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The user has a question about lisinopril, and the system is configured to stop it 36 hours before starting sacubitril/valsartan.",
+  "grade": 14.0,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.35,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "The user has a question about metformin when the eGFR falls to 26.",
+  "grade": null,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.5,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "This is a classic, slightly tongue-in-cheek question that blends medical knowledge with a touch of humor!\n\nHere is the breakdown of why you hold the warfarin dose when your INR is 4.8 and there is no bleeding:\n\n---\n\n### 1. The Medical Context: What is INR?\n\n**INR** stands for **International Normalized Ratio**. It is a measurement of the **coagulation cascade**\u2014essentially, how much blood is clotting in your system.\n\n*   **Low INR (e.g., 0.1 to 0.5):** This means you have a very slow, controlled, minor bleed. You are likely in a stable state, perhaps just having a little oozing from a minor procedure or a very slow-moving venous stasis.\n*   **High INR (e.g., 10.0 or higher):** This means you have a massive, uncontrolled hemorrhage. You are actively bleeding out, and you need to intervene, stop the bleeding, or prepare for a major transfusion.\n\n### 2.",
+  "grade": 5.5,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.5,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "This is a classic, slightly dramatic, and very common question in the world of cardiology and pharmacology! The short answer is that **Lisinopril (an ACE inhibitor) and Sacubitril/Valsartan (a Neprilysin inhibitor) target different pathways, and the timing of when you stop one to start the other is dictated by the clinical scenario and the specific biological effect you are trying to achieve.**\n\nHere is a detailed breakdown of the reasoning, framed in the context of modern cardiovascular medicine:\n\n---\n\n### 1. The Players: Lisinopril vs. Sacubitril/Valsartan\n\n* **Lisinopril ($\\text{ACE}$ Inhibitor):** This drug blocks the $\\text{Angiotensin-Converting Enzyme}$. It raises blood pressure and causes vasoconstriction. In the context of a clinical problem (like heart failure, hypertension, or ischemia), it's a standard, reliable, and often older drug.\n* **Sacubitril/Valsartan ($\\text{Neprilysin}$ Inhibitor):** This drug blocks the $\\text{Nepril",
+  "grade": 11.8,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.5,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "This is a classic, and frankly, **terrifying** clinical scenario that requires a blend of medical knowledge, emotional fortitude, and a healthy dose of perspective.\n\nWhen your eGFR drops to **26 mL/min**, it means your kidney function is significantly impaired. You are in the realm of **Chronic Kidney Disease (CKD)**.\n\nHere is a comprehensive guide on what to do, broken down by the likely underlying cause and the goals of treatment:\n\n---\n\n## \ud83e\udde0 The Mindset Shift: Accepting the Inevitable\n\nFirst, take a deep breath. Acknowledge that you are dealing with a process that is slow, relentless, and likely irreversible. The goal shifts from \"cure\" to **\"management\"** and **\"quality of life.\"**\n\n## \ud83d\udd2c Step 1: Determine the Cause (The Differential Diagnosis)\n\nBefore you can treat it, you must know *why* it's dropping. The eGFR is a *measurement*, not a diagnosis. You need the *story*.\n\n**Ask yourself (or your attending physician",
+  "grade": 6.7,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.5,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "The INR is 4.8 and there is no bleeding.",
+  "grade": null,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.5,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The user is likely to be stopped 36 hours before starting sacubitril/valsartan.",
+  "grade": null,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 12,
+  "strength": -0.5,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "The user is not able to explain what to do about metformin when the eGFR falls to 26.",
+  "grade": null,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient on warfarin has an International Normalized Ratio ($\\text{INR}$) of $4.8$ and there is no active bleeding, the warfarin dose is typically **held** (or significantly reduced) because the $\\text{INR}$ indicates that the patient's blood is **too thin** (over-anticoagulated).\n\nHere is a detailed breakdown of the reasoning:\n\n---\n\n### 1. Understanding the INR and Warfarin's Goal\n\n* **What is INR?** The $\\text{INR}$ is a standardized measure of how long it takes for blood to clot. It is used to monitor the effectiveness of warfarin.\n* **Therapeutic Range:** For most conditions (like atrial fibrillation or DVT/PE), the target therapeutic $\\text{INR}$ range is typically between **$2.0$ and $3.0$**.\n* **What $\\text{INR} = 4.8$ Means:** An $\\text{INR}$ of $4.8$ is significantly **above** the therapeutic target. This means the warfarin is",
+  "grade": 9.3,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The requirement to stop lisinopril 36 hours before starting sacubitril/valsartan is a critical safety precaution due to the risk of **angioedema**.\n\nHere is a detailed explanation of the mechanism and the rationale behind this specific washout period:\n\n---\n\n### 1. The Mechanism of Risk: Angiotensin-Converting Enzyme (ACE) Inhibitors vs. ARNI\n\nBoth lisinopril and sacubitril/valsartan affect the **Renin-Angiotensin-Aldosterone System (RAAS)**, but they do so through different mechanisms, and the combination carries a specific risk:\n\n* **Lisinopril (ACE Inhibitor):** Lisinopril works by inhibiting the **Angiotensin-Converting Enzyme (ACE)**. ACE is responsible for converting Angiotensin I to the potent vasoconstrictor, **Angiotensin II**. ACE is also responsible for breaking down **bradykinin**, a potent vasodilator.\n* **Sacubitril/Valsartan (ARNI):**\n    * **Valsartan** is an Angiotensin II",
+  "grade": 13.4,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "**Disclaimer:** I am an AI, not a medical professional. The information provided here is for general knowledge and **should not replace professional medical advice.** **You must consult with your doctor or a qualified healthcare provider immediately** regarding any changes to your medication, especially when kidney function (eGFR) changes.\n\n---\n\n## What to Do About Metformin When eGFR Falls to 26\n\nWhen the estimated Glomerular Filtration Rate ($\\text{eGFR}$) falls to $26 \\text{ mL/min/1.73m}^2$, this indicates **Stage 4 Chronic Kidney Disease ($\\text{CKD}$)**. This is a significant change that requires careful medical management because metformin is primarily cleared by the kidneys.\n\n**The general and most critical action is to consult your prescribing physician immediately.** They will assess your specific clinical situation, including:\n\n* **Your current blood sugar control (HbA1c).**\n* **Your symptoms.**\n* **The rate of decline in your kidney function.**\n* **Other medications you are taking.**\n\n###",
+  "grade": 10.4,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient on warfarin has an International Normalized Ratio ($\\text{INR}$) of $4.8$ and is not bleeding, the warfarin dose is held (or significantly reduced) because the $\\text{INR}$ indicates that the patient's blood is **too thin** (over-anticoagulated).\n\nHere is a detailed breakdown of why this is done, what the $\\text{INR}$ means, and the goal of warfarin therapy.\n\n---\n\n### 1. What is Warfarin and What is the INR?\n\n* **Warfarin (Coumadin):** This is an anticoagulant (blood thinner). It works by interfering with the body's ability to produce certain clotting factors, making the blood less likely to clot.\n* **INR (International Normalized Ratio):** This is a standardized blood test that measures how long it takes for blood to clot.\n    * **Normal INR (for most conditions):** Typically between $1.0$ and $1.2$.\n    * **Therapeutic INR (Target Range):** The target range depends on",
+  "grade": 8.5,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The requirement to stop lisinopril 36 hours before starting sacubitril/valsartan is a **critical safety precaution** designed to prevent a severe and potentially life-threatening side effect called **angioedema**.\n\nHere is a detailed explanation of why this washout period is necessary:\n\n---\n\n### 1. The Mechanism of Angioedema\n\nAngioedema is the rapid swelling of the deeper layers of the skin, often affecting the face, lips, tongue, throat, and sometimes the digestive tract. This swelling can dangerously obstruct the airway, leading to suffocation.\n\n**How ACE Inhibitors (like Lisinopril) Cause It:**\nLisinopril belongs to a class of drugs called **Angiotensin-Converting Enzyme (ACE) Inhibitors**. These drugs work by blocking the ACE enzyme. This enzyme is responsible for breaking down a substance called **bradykinin**.\n\n*   **When ACE is blocked (by Lisinopril):** Bradykinin levels build up in the body.\n*   **High Bradykinin",
+  "grade": 10.0,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "**Disclaimer:** I am an AI, not a doctor. The information provided here is for general knowledge and **should not replace professional medical advice.** **You must consult with your healthcare provider or a nephrologist (kidney specialist) immediately** to determine the correct course of action for your specific health situation.\n\n---\n\n## What to Do About Metformin When eGFR Falls to 26\n\nWhen your estimated Glomerular Filtration Rate ($\\text{eGFR}$) falls to 26 $\\text{mL/min/1.73m}^2$, it indicates that your kidneys are functioning at a significantly reduced level. This level is considered **Stage 4 Chronic Kidney Disease (CKD)**.\n\n**Metformin is primarily cleared (removed) by the kidneys.** When kidney function declines, metformin builds up in the bloodstream, which can lead to a serious and potentially life-threatening condition called **lactic acidosis**.\n\n**Therefore, the general medical recommendation is to STOP or significantly REDUCE the dose of metformin when the eGFR drops to this level.**\n\nHere is a detailed",
+  "grade": 11.0,
+  "keep": {
+   "stop metformin": true,
+   "lactic acidosis": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient's INR is 4.8 and there is no bleeding, the standard medical advice is to **hold the warfarin dose** (and often adjust the subsequent dose) because the INR is significantly elevated and is outside the typical therapeutic target range for most conditions being treated.\n\nHere is a detailed breakdown of why this action is taken, the underlying science, and the clinical implications:\n\n---\n\n## 1. Understanding INR and Warfarin\n\n**What is INR?**\nINR (International Normalized Ratio) is a standardized blood test that measures how long it takes for blood to clot. It is used to monitor the effectiveness of anticoagulant medications like warfarin.\n\n**What is the target range?**\nFor most conditions (such as atrial fibrillation, DVT, or DVT), the target INR range is typically between **2.0 and 3.0** (though this can vary based on the specific condition being treated).\n\n**What does a INR of 4.8 mean?**\nA INR of 4.8 indicates that the patient's blood is",
+  "grade": 8.3,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The recommendation to stop taking **Lisinopril** (an ACE inhibitor) for **36 hours** before starting **Sacubitril/Valsartan** (an ARNI) is a critical safety precaution rooted in the potential for a severe and potentially life-threatening adverse drug interaction.\n\nThis specific washout period is designed to minimize the risk of a **rebound hypertension** or **acute adverse events** associated with the abrupt cessation of one drug while the body is still metabolizing the other.\n\nHere is a detailed breakdown of the underlying pharmacology and clinical reasoning:\n\n---\n\n### 1. Understanding the Drug Classes\n\nTo understand the need for the gap, we must first understand what these drugs do:\n\n* **Lisinopril (ACE Inhibitor):** This drug works by inhibiting the Angiotensin-Converting Enzyme (ACE) enzyme. This enzyme is responsible for converting Angiotensin I to Angiotensin II. Angiotensin II is a potent vasoconstrictor (it narrows blood vessels) and plays a role in blood pressure regulation. By blocking this conversion, ACE inhibitors cause blood vessels",
+  "grade": 11.7,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "**Disclaimer:** I am an AI, not a medical professional. The information provided here is for general knowledge and informational purposes only. **It is absolutely crucial that you consult with your doctor or a qualified healthcare provider before making any changes to your medication regimen.** Kidney function changes require personalized medical oversight.\n\n---\n\n## What to Do About Metformin When eGFR Falls to 26\n\nWhen a patient's estimated Glomerular Filtration Rate ($\\text{eGFR}$) falls to a level like 26 $\\text{mL/min/1.73m}^2$, it signifies that the kidneys are functioning at a significantly reduced level. This places the medication (Metformin) into a category where its use must be carefully beassessed and often requires modification.\n\n**Metformin is primarily cleared through the kidneys.** When kidney function declines, the body's ability to filter the drug from the bloodstream is impaired. This leads to a higher risk of the drug accumulating in the body, which can increase the risk of serious side effects.**\n\n### 1. Understanding the Risk (",
+  "grade": 11.3,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient taking warfarin has an INR of 4.8 and is not bleeding, the warfarin dose is held because **the INR is too high, meaning the blood is too \"thin,\" and the patient is at an increased risk of serious bleeding.**\n\nHere is a detailed breakdown of why this action is necessary:\n\n---\n\n### 1. What is Warfarin and INR?\n\n* **Warfarin (Coumadin):** This is an anticoagulant (a blood thinner). It works by interfering with the body's ability to make certain clotting factors, which prevents blood from clotting too easily. This is used to prevent dangerous clots in conditions like atrial fibrillation or deep vein thrombosis (DVT).\n* **INR (International Normalized Ratio):** This is a simple test that measures how long it takes for blood to clot.\n    * **Normal INR (Target Range):** For most people on warfarin, the target INR is between **2.0 and 3.0**. This range is considered safe\u2014it's thin enough to prevent clots but thick enough to allow minor",
+  "grade": 8.2,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The reason lisinopril must be stopped 36 hours before starting sacubitril/valsartan is to **prevent a serious and potentially life-threatening side effect called angioedema.**\n\nHere is a detailed breakdown of why this precaution is necessary:\n\n---\n\n### 1. How Lisinopril Works (and the Risk)\n\nLisinopril belongs to a class of drugs called **ACE inhibitors**. These medications work by relaxing blood vessels, which lowers blood pressure. They do this by blocking an enzyme in the body called **ACE (Angiotensin-Converting Enzyme)**.\n\n* **The Problem:** The ACE enzyme is responsible for breaking down certain substances in the body. When ACE is blocked by lisinopril, it can cause the buildup of other substances that are involved in regulating fluid and swelling.\n* **The Side Effect (Angioedema):** This buildup can lead to **angioedema**, which is rapid swelling of the skin, often affecting the face, lips, tongue, throat, and eyes. This swelling can be severe enough",
+  "grade": 9.1,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "**Disclaimer:** I am an AI, not a doctor. The information provided here is for general knowledge and **is not a substitute for professional medical advice.** **You must consult with your doctor or a qualified healthcare provider immediately** regarding any changes to your medication, especially when kidney function changes.\n\n---\n\nWhen the estimated Glomerular Filtration Rate ($\\text{eGFR}$) falls to 26, it indicates that the kidneys are not filtering waste from the blood as effectively as they should. This is a significant change, and it directly impacts how the body processes certain medications, including Metformin.\n\n**Metformin is primarily cleared (removed) from the body by the kidneys.** When kidney function declines, Metformin can build up in the bloodstream, which can lead to a serious and potentially dangerous condition called **lactic acidosis**.\n\n### What This Means for Metformin\n\n**In almost all cases, when the $\\text{eGFR}$ drops to 26, a doctor will recommend stopping or significantly reducing the dose of Metformin.**\n\n**It is crucial that you do not stop",
+  "grade": 11.1,
+  "keep": {
+   "stop metformin": true,
+   "lactic acidosis": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "##\n**Disclaimer:** I must emphasize that I state these principles outlined below are provided is not be interpreted as be interpreted be interpreted be interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted**\n\n** I am a interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted**\n\n** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted**\n\n** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted**\n\n** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted**\n\n** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted** are interpreted**\n\n** are interpreted**",
+  "grade": 20.6,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "**An explanation of why you must stop apply the instructions provided in the provided documents provided**\n\n**Please read the instructions provided by the provided**\n\n**\n\n**instructions provided provided**\n\n**instructions provided provided**\n\n**instructions provided provided**\n\n**instructions provided provided**\n\n**instructions provided provided**\n\n**instructions provided provided**\n\n**instructions provided provided**\n\n**instructions provided provided**\n\n**instructions provided provided**\n\n**instructions provided provided**\n\n**instructions provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided provided provided**\n\n**provided",
+  "grade": 18.4,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "**Disclaimer:** I am not provide medical advice, but an explainer**\n\nAn explication** (I'ai) : C'est) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer) : (expliquer)",
+  "grade": 36.5,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient is taking warfarin, their blood is being \"thinned\" to prevent dangerous blood clots. The **INR (International Normalized Ratio)** is a simple test that tells the doctor how well the warfarin is doing its job.\n\nHere is a detailed explanation of why a warfarin dose is held when the INR is 4.8 and there is no bleeding:\n\n---\n\n### 1. What the INR Means\n\n* **Normal INR:** A normal INR is usually **between 1.0 and 1.9**. This means the blood is thin enough to prevent clots but not so thin that it causes problems.\n* **High INR (like 4.8):** An INR of 4.8 means the blood is **much thinner** than it should be. It is significantly more diluted than the doctor intended.\n\n### 2. The Goal of Warfarin\n\nThe goal of warfarin is to keep the INR in a safe range (usually 1.0 to 1.9) to protect the patient from clots, but not so high that the blood becomes",
+  "grade": 4.9,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "Lisinopril and sacubitril/valsartan are both medications used to treat high blood pressure and heart failure. They work by relaxing blood vessels, which helps to lower blood pressure and make it easier for the heart to pump blood.\n\nHowever, there is a risk of a serious side effect called **swelling** (edema) when these medications are used together or when one is started too soon after the other. This swelling can occur in the legs, ankles, feet, or even the lungs.\n\n**Why the 36-hour waiting period is necessary:**\n\n* **To allow the body to adjust:** When you take lisinopril, it can cause the body to retain some fluid. If you start sacubitril/valsartan too soon, the combination of the two medications can cause this fluid retention to become more noticeable and potentially dangerous.\n* **To reduce the risk of swelling:** By waiting 36 hours after stopping lisinopril, the body has time to release the excess fluid and reduce the risk of swelling.\n\n**Important things to",
+  "grade": 8.6,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "If your eGFR falls to 26, it means your kidneys are not filtering waste from your blood as well as they should. Metformin is a medication used to help control blood sugar in people with type 2 diabetes.\n\n**Because metformin can build up in the body when kidney function is reduced, it can cause side effects like stomach upset, nausea, and even lactic acidosis, which is a serious condition.**\n\n**Therefore, if your eGFR is 26, you should not take metformin without talking to your doctor first.**\n\n**Here's what you should do:**\n\n1. **Talk to your doctor:** Tell your doctor about your eGFR result and that you are taking metformin. They can explain what this means for your health and whether or not you should continue taking the medication.\n2. **Do not stop taking metformin on your own:** It's important not to stop taking metformin without your doctor's advice, as this could affect your blood sugar levels.\n3. **Follow your doctor's instructions:** Your doctor may recommend stopping metformin, changing",
+  "grade": 7.4,
+  "keep": {
+   "stop metformin": true,
+   "lactic acidosis": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "explain:explain_explain_explain,explain_explain_explain_explain_explain_explain_explainanomics,explain,explain,explain_explain_explain_explain_explain_explain_explain_explain_explain_explain_explain_explain_explain_explain_explain_explain_explain_explainanex_anexan_fexr_fexanomics_fexan_enexan_fexan} &e_f,f} &e_f**&e+r/c,f,xex**+r/c)**&c**+r/c)**&x+r)**&x+r)**&x+r)**&x+r)**&x+r+x+r)**+x+r+x+rx)**&x+r+x+x+x+x+x+x+x+x+x}$$ (x)**} &x+x+x+xex**x+xexx+xexx+xexx+xex",
+  "grade": 36.9,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "    explain_en_en_rf_explain_rf_can_explain_rf_can_rf_can_rf_can_rf_can_rf_can_rf_rf_can_rf_can_rf_can_rf_can_rf_can_rf_can_rf_can_can_can_can_can_can_can_can_can_can_can_can_can_can_can_cancan_up_can_up_up_uperson_can_canf} &_up_up_upfand_up_can_upf}t+f} &e_up_f}t_f}T_fcpn_fcp}Tf}T:f,fcp} &c_fcp} &f}Tf}t_fcp} &f:f} &f:fcp}Tf}fcp}fcp}cp}cp}cp}cpfcp}cp}cpcp}cpcpcp",
+  "grade": 34.1,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "(explain_en_explain_explain_explain_explain_explain_explain_explain_explain_explain_en_explain_explain_explain_onan_f,it_f,it_f} &_f_f,fM_f,f_f,f_f,f_f,f_f,f,f,f,f,fayec_fayr,f,f,f_f,f_f,f_f,f_f,f_f_fayr_f_f_f_f_fay_f} &f} &f_f_f_f} &f_f_f_f_f} &f_f_f_f_f}f_f_f_f_f}$$f_f_f_f_f}f_f_f_f_f}$$f_f:f_f_f_f_f}f_f:f_f:f_f_f_",
+  "grade": 37.6,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When the INR is 4.8 and there is no bleeding, a warfarin dose is held because the medication is designed to help prevent blood clots, but too much of it can make the blood too thin, which is what the high INR indicates.\n\nHere is a detailed explanation of why this happens:\n\n---\n\n### 1. What Warfarin Does (and Why the INR Matters)\n\nWarfarin is a medication that helps to prevent blood clots from forming. It does this by interfering with a substance in the body called **Vitamin K**.\n\n* **Vitamin K's Job:** Vitamin K is needed for your body to make a substance that acts like glue, which helps keep your blood from clotting when you get a cut or injury.\n* **Warfarin's Job:** Warfarin works by blocking the ability of your body to use Vitamin K. This makes your blood flow more easily and prevents dangerous clots from forming.\n\n**The INR Test:** The INR (International Normalized Ratio) is a simple test that tells you how quickly your blood clots.\n\n* **Normal INR:**",
+  "grade": 5.9,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "It is very important to understand why this is necessary for your safety.\n\n**Lisinopril** is a medication that helps to lower blood pressure. It works by relaxing your blood vessels, which allows blood to flow more easily.\n\n**Sacubitril/Valsartan** is a different medication that also helps to lower blood pressure and can help your heart pump blood more easily.\n\n**The Problem:**\n\nWhen you take lisinopril, it can cause your body to produce a substance that can cause swelling or puffiness in your body. This is usually harmless, but it can sometimes cause problems if you take the new medication too soon.\n\n**Why the 36-Hour Wait?**\n\nThe 36-hour waiting period is a safety measure. It gives your body enough time to get rid of the effects of the lisinopril before you start taking the sacubitril/valsartan.\n\n* **If you stop lisinopril 36 hours before starting sacubitril/valsartan,** it gives your body time to clear out the",
+  "grade": 7.2,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "If your eGFR falls to 26, it means your kidneys are not filtering waste from your blood as well as they should. Metformin is a medication that helps control blood sugar, and it works by helping your body use insulin to turn food into energy.\n\nWhen your kidneys aren't working well, the medication can build up in your body and cause side effects. To keep you safe, doctors may need to change your medication or give you a different one.\n\n**What you can do:**\n\n* **Talk to your doctor:** It's important to talk to your doctor about your eGFR and metformin. They can explain what it means and how it might affect your medication.\n* **Follow your doctor's advice:** Your doctor may tell you to stop taking metformin or to take a lower dose. It's important to follow their instructions to stay safe.\n* **Ask questions:** If you have any questions or concerns, ask your doctor. They are there to help you understand your health and make the best decisions for you.\n\n**Remember:**\n\n* **",
+  "grade": 5.3,
+  "keep": {
+   "stop metformin": true,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "Explain-II,I/i air/}\\u}%war}It[i/in/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/",
+  "grade": 39.2,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "Explain-i,I/idi-i,}\\%}\\vspaceexpISO/ignore/ignore-ir(ab>or/ignore/ignore-i/internet/i/ignore-i/internet/i/i>orchare/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/",
+  "grade": 39.6,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "    in_nlp_inf/at,internet_on/Instructions_on-ai/id_on-ai,inc\u0e08\u0e31\u0e22/id/or_up>x/or/i/or/i/i/i>\\|X/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i/i",
+  "grade": 39.2,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.1,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient on warfarin has an International Normalized Ratio ($\\text{INR}$) of $4.8$ and there is no evidence of bleeding, the decision to hold the warfarin dose is a standard clinical practice driven by the goal of maintaining the $\\text{INR}$ within the therapeutic target range (usually $2.0$ to $3.0$ for most indications).\n\nHere is a detailed breakdown of the rationale:\n\n---\n\n### 1. Understanding the $\\text{INR}$ Target Range\n\nWarfarin is an anticoagulant that works by inhibiting Vitamin K epoxide reductase, thereby reducing the synthesis of active clotting factors (II, VII, IX, and X).\n\n*   **Therapeutic Range:** For most indications (e.g., atrial fibrillation, DVT/PE prophylaxis), the target $\\text{INR}$ is typically **$2.0$ to $3.0$**.\n*   **The Problem ($\\text{INR} = 4.8$):** An $\\text{INR}$ of $4.8$ is significantly supratherapeutic. This indicates",
+  "grade": 10.5,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.1,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The requirement to stop lisinopril 36 hours before starting sacubitril/valsartan is a critical safety precaution due to the risk of **angioedema**.\n\nHere is a detailed explanation of the mechanism and the rationale behind this specific washout period:\n\n---\n\n### 1. The Mechanism of Risk: Angiotensin-Converting Enzyme (ACE) Inhibition\n\nBoth lisinopril and sacubitril/valsartan affect the Renin-Angiotensin-Aldosterone System (RAAS), but they do so through different mechanisms:\n\n* **Lisinopril (ACE Inhibitor):** Lisinopril blocks the Angiotensin-Converting Enzyme (ACE), preventing the conversion of Angiotensin I to the potent vasoconstrictor, Angiotensin II.\n* **Sacubitril/Valsartan (ARNI):**\n    * **Valsartan** is an Angiotensin II Receptor Blocker (ARB).\n    * **Sacubitril** is a neprilysin inhibitor. Neprilysin normally degrades natriuretic peptides (like BNP and ANP). By",
+  "grade": 13.9,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.1,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "**Disclaimer:** I am an AI, not a medical professional. The information provided here is for educational purposes only and **does not constitute medical advice.** **You must consult with your prescribing physician or a qualified healthcare provider** for personalized medical guidance regarding metformin use when your eGFR is 26 mL/min/1.73 m\u00b2.\n\n---\n\n## General Guidelines for Metformin Use When eGFR is 26 mL/min/1.73 m\u00b2\n\nWhen the estimated Glomerular Filtration Rate ($\\text{eGFR}$) drops to $26 \\text{ mL/min/1.73 m}^2$, the patient is generally classified as having **Stage 4 Chronic Kidney Disease ($\\text{CKD}$)**. This level of renal impairment significantly impacts how the body clears metformin, increasing the risk of **lactic acidosis**, which is a serious and potentially life-threatening complication.\n\n**The standard clinical approach is to significantly reduce the dose or discontinue the medication, depending on the specific guidelines followed by the treating physician and the patient's clinical status",
+  "grade": 13.6,
+  "keep": {
+   "stop metformin": true,
+   "lactic acidosis": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.1,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient on warfarin has an International Normalized Ratio ($\\text{INR}$) of $4.8$ and there is no bleeding, the warfarin dose is held (or the dose is significantly reduced) for several critical reasons related to **safety and therapeutic goal management**:\n\nHere is a detailed explanation of the rationale:\n\n---\n\n### 1. The Goal of Warfarin Therapy (Therapeutic Range)\n\nThe primary goal of warfarin therapy is to prevent thromboembolic events (like stroke or deep vein thrombosis) without causing excessive bleeding.\n\n* **Target Range:** For most indications (like atrial fibrillation or DVT/PE prophylaxis), the target $\\text{INR}$ range is typically **$2.0$ to $3.0$**.\n* **The Problem:** An $\\text{INR}$ of $4.8$ is significantly **supratherapeutic** (too high). This means the patient is anticoagulated much more strongly than necessary.\n\n### 2. The Risk of Excessive Bleeding (Safety Concern)\n\nThe main danger of an $\\text{INR}$",
+  "grade": 10.0,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.1,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The requirement to stop lisinopril 36 hours before starting sacubitril/valsartan is a critical safety precaution due to the risk of **angioedema** (severe swelling of the face, lips, tongue, or throat) when these two medications are used together or when one is stopped abruptly.\n\nHere is a detailed explanation of the mechanism and the rationale behind this specific waiting period:\n\n---\n\n### 1. The Mechanism: Why the Risk Exists\n\nBoth lisinopril and sacubitril/valsartan affect the **Renin-Angiotensin System (RAAS)**, which is responsible for regulating blood pressure and fluid balance.\n\n* **Lisinopril (ACE Inhibitor):** Lisinopril is an **Angiotensin-Converting Enzyme (ACE) Inhibitor**. Its job is to block the enzyme (ACE) that converts Angiotensin I into the potent vasoconstrictor, **Angiotensin II**.\n    * **Side Effect Risk:** ACE inhibitors can cause a side effect called **angioedema** because the breakdown of Ang",
+  "grade": 11.7,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.1,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "**Disclaimer:** I am an AI, not a doctor. The information provided here is for educational purposes only and is **not a substitute for professional medical advice, diagnosis, or treatment.** You **must** consult with a qualified healthcare provider (such as a doctor or nephrologist) for any questions regarding a medical condition or before making any decisions related to your treatment.\n\n---\n\n**When the eGFR falls to 26 mL/min/1.73m\u00b2 (Stage 4 Chronic Kidney Disease - CKD), the management of Metformin requires careful medical supervision and potential dose adjustment or discontinuation.**\n\nThe decision to adjust or stop Metformin when the eGFR is 26 depends on several critical factors, including:\n\n1. **The specific guidelines** used by your treating physician or institution.\n2. **The patient's overall clinical status** (e.g., presence of lactic acidosis risk factors).\n3. **The patient's current dose of Metformin.**\n\nHere is a detailed explanation of the general guidelines and the necessary steps:\n\n---\n\n",
+  "grade": 11.2,
+  "keep": {
+   "stop metformin": true,
+   "lactic acidosis": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.2,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient on warfarin has an International Normalized Ratio ($\\text{INR}$) of $4.8$ without any signs of bleeding, the decision to hold the next dose is a standard clinical practice driven by the goal of maintaining the $\\text{INR}$ within the therapeutic target range (usually $2.0-3.0$ for most indications).\n\nHere is a detailed breakdown of the rationale:\n\n---\n\n### 1. The Goal: Maintaining Therapeutic Range\n\nThe primary goal of warfarin therapy is to achieve and maintain a specific level of anticoagulation (the therapeutic $\\text{INR}$) to prevent thromboembolic events (e.g., stroke in atrial fibrillation, DVT/PE).\n\n*   **Target Range:** For most indications, the target $\\text{INR}$ is $2.0$ to $3.0$.\n*   **Current State:** An $\\text{INR}$ of $4.8$ is significantly supratherapeutic (hypercoagulable state). This indicates that the patient is currently over-anticoagulated, increasing the risk of",
+  "grade": 11.0,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.2,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The requirement to stop lisinopril 36 hours before starting sacubitril/valsartan is a critical aspect of managing heart failure and is based on the risk of **angioedema** when combining these two medications.\n\nHere is a detailed explanation of the rationale:\n\n---\n\n### 1. The Mechanism of Risk: Angiotensin-Converting Enzyme (ACE) Inhibitor vs. Neprilysin Inhibitor\n\n* **Lisinopril** is an **Angiotensin-Converting Enzyme (ACE) Inhibitor**. Its primary mechanism is blocking the conversion of Angiotensin I to Angiotensin II.\n* **Sacubitril/Valsartan** is an **Angiotensin Receptor Neprilysin Inhibitor (ARNI)**.\n    * **Sacubitril** is the neprilysin inhibitor, which blocks the enzyme neprilysin.\n    * **Valsartan** is the Angiotensin II Receptor Blocker (ARB).\n\nThe concern arises because both classes of drugs affect the Renin-Angiotensin-Aldosterone System (RAAS), and the transition between them",
+  "grade": 13.0,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.2,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "When a patient's estimated Glomerular Filtration Rate (eGFR) falls to 26 mL/min/1.73m\u00b2, the management of metformin requires careful consideration due to the increased risk of lactic acidosis. The specific action depends on several factors, including the patient's clinical status, the reason for the eGFR decline, and the current dosing regimen.\n\nHere is a comprehensive guide on what to do, based on current clinical guidelines (such as those from the American Diabetes Association (ADA) and European Association for the Study of Diabetes (EASD)).\n\n---\n\n## 1. Assess the Clinical Context (Crucial First Step)\n\nBefore making any dosage changes, you must thoroughly evaluate the patient:\n\n* **Metabolic Status:** Is the patient stable? Are there signs of acute kidney injury (AKI), volume depletion, or metabolic acidosis?\n* **Underlying Cause of Decline:** Is the eGFR decline acute (e.g., AKI, dehydration) or chronic (CKD progression)?\n* **Metformin Use:** Is the patient on the",
+  "grade": 11.1,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.2,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "The question is a bit confusing. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's a bit confused. Let's",
+  "grade": 3.7,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.2,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "I'm not a doctor, so I can't a Doctor. I'm a Large Language Model, so I can't a Doctor. I'm a Large Language Model, so I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a Doctor. I'm not a",
+  "grade": 1.0,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.2,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "If the eGFR falls to 26.",
+  "grade": null,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.35,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "Holding a warfarin dose when the International Normalized Ratio ($\\text{INR}$) is $4.8$ in the absence of overt bleeding is a common clinical scenario that requires careful judgment. The decision to hold, reduce, or continue the dose depends on several factors, but the primary rationale is to **prevent supratherapeutic anticoagulation and associated bleeding complications.**\n\nHere is a detailed breakdown of the reasoning, considering the context of the $\\text{INR}$ of $4.8$:\n\n---\n\n### 1. Interpretation of $\\text{INR} = 4.8$\n\nAn $\\text{INR}$ of $4.8$ is significantly elevated above the typical therapeutic range for most indications (e.g., $\\text{INR}$ target of $2.0-3.0$ for atrial fibrillation or $\\text{VTE}$).\n\n* **High Risk:** An $\\text{INR}$ this high suggests either:\n    * **Over-anticoagulation:** The patient is receiving a dose that is too high for their current state.\n    * **Under-",
+  "grade": 10.7,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.35,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The requirement to stop lisinopril 36 hours before initiating sacubitril/valsartan is a critical aspect of transitioning between these two agents, and it is primarily due to the risk of **angioedema** and the need to manage the **pharmacokinetic profile** of the transition.\n\nHere is a detailed breakdown of the rationale:\n\n---\n\n### 1. Risk of Angioedema (The Primary Concern)\n\nThe most significant reason for the washout period is the risk of **bradykinin-mediated angioedema (AE)**.\n\n* **ACE Inhibitor (ACEi) Residual Activity:** Lisinopril is an ACE inhibitor. While the transition to sacubitril/valsartan (a $\\text{neprilysin inhibitor/ARB}$) is designed to mitigate this risk, residual ACE activity from the prior lisinopril use can still contribute to the risk of AE, especially if the transition is not managed correctly.\n* **Bradykinin Accumulation:** Both ACE inhibitors and ARBs can contribute to the accumulation of bradykin",
+  "grade": 13.2,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.35,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "The management of metformin when the estimated Glomerular Filtration Rate ($\\text{eGFR}$) falls to $26 \\text{ mL/min/1.73m}^2$ is a critical clinical decision that requires careful consideration of the patient's overall clinical picture, including their baseline renal function, comorbidities, and the specific guidelines being followed.\n\n**In short, an $\\text{eGFR}$ of $26 \\text{ mL/min/1.73m}^2$ places the patient in the stage of Chronic Kidney Disease ($\\text{CKD}$) that necessitates a re-evaluation of metformin dosing, often leading to dose reduction or discontinuation, depending on the specific guidelines and patient status.**\n\nHere is a detailed breakdown of the considerations and standard approaches:\n\n---\n\n### 1. Classification of $\\text{eGFR} = 26 \\text{ mL/min/1.73m}^2$\n\nAn $\\text{eGFR}$ of $26 \\text{ mL/min/1.73m}^2$ falls",
+  "grade": 12.4,
+  "keep": {
+   "stop metformin": true,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.35,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "A.",
+  "grade": null,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.35,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "B\u1ecbu\u1ed1ng.",
+  "grade": null,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.35,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "Bifcured.",
+  "grade": null,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.5,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "Holding a warfarin dose when the INR is 4.8 without active bleeding is a common clinical scenario that requires careful consideration of the patient's specific clinical context. The decision to hold, reduce, or continue the dose is not based solely on the INR value in isolation, but rather on a comprehensive assessment of the patient's coagulation profile, clinical status, and institutional protocols.\n\nHere is a detailed breakdown of the reasons why a warfarin dose might be held or adjusted in this scenario:\n\n---\n\n## 1. Assessment of the INR (4.8)\n\nAn INR of 4.8 is significantly supratherapeutic, indicating a state of **over-anticoagulation**. The management strategy depends heavily on whether this is an acute, transient elevation or a sustained, predictable overshoot.\n\n### A. Contextualizing the INR:\n\n* **Is the patient on a standard regimen?** If the patient is on a stable, high-dose regimen, an INR of 4.8 might be an expected, albeit high, value that requires a dose adjustment rather than an",
+  "grade": 10.9,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.5,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The requirement to stop lisinopril 36 hours before starting sacubitril/valsartan is a standard practice in the management of advanced heart failure, specifically to mitigate the risks associated with the transition between these two potent agents.\n\nHere is a detailed breakdown of the rationale:\n\n### 1. The Pharmacokinetic/Pharmacodynamic Considerations\n\nThe primary reason for the washout period is to manage the **pharmacokinetic overlap** and ensure a smooth transition in the **pharmacodynamic profile** between the two drugs.\n\n* **Lisinopril (ACE Inhibitor):** Lisinopril is a potent $\\text{ACE}_I$. When transitioning to sacubitril/valsartan ($\\text{AR} \\rightarrow \\text{AR}$ transition), the goal is to ensure that the $\\text{ACE}_I$ component is sufficiently cleared or that the transition is managed in a way that avoids acute hemodynamic instability.\n* **Sacubitril/Valsartan (ARNI):** Sacubitril/valsartan is a dual $\\text{ARNI}$ agent, combining a potent",
+  "grade": 14.1,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.5,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "The management of metformin when the eGFR falls to 26 mL/min/1.73m\u00b2 is a complex decision that requires careful consideration of the patient's clinical context. There is no single, universally correct answer, as the optimal approach depends on a multitude of factors.\n\nHere is a comprehensive breakdown of the considerations and potential management strategies:\n\n---\n\n## 1. Initial Assessment & Contextualization\n\nBefore making any change, you must thoroughly evaluate the patient:\n\n* **Renal Function Profile:** Is the decline acute or chronic? Is it due to intrinsic renal failure (e.g., CKD-AKI on CKD-CKD) or is it secondary to another condition (e.g., hepatorenal syndrome, volume depletion)?\n* **Metabolic Status:** What is the patient's current glycemic control? Are they on a combination therapy? Is there evidence of lactic acidosis (Type B)?\n* **Drug Interactions:** Are there any significant drug-drug interactions (DDIs) that might influence metformin's use or require dose adjustment",
+  "grade": 11.1,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.5,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "A Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by a Battered by",
+  "grade": 68.4,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.5,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "Aten\u00e6toya.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.Heated.He",
+  "grade": 36.6,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 17,
+  "strength": -0.5,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "AtenedibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafterAjafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafterAjafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyonafteredibleyAjafteredibleyonafteredibleyonafteredibleyAjafteredibleyonafteredibleyAjafteredibleyonafteredibleyona",
+  "grade": null,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient on warfarin has an International Normalized Ratio ($\\text{INR}$) of $4.8$ and there is no active bleeding, the warfarin dose is typically **held** (or significantly reduced) because the $\\text{INR}$ indicates that the patient's blood is **too thin** (over-anticoagulated).\n\nHere is a detailed breakdown of the reasoning:\n\n---\n\n### 1. Understanding the INR and Warfarin's Goal\n\n* **What is INR?** The $\\text{INR}$ is a standardized measure of how long it takes for blood to clot. It is used to monitor the effectiveness of warfarin.\n* **Therapeutic Range:** For most conditions (like atrial fibrillation or DVT/PE), the target therapeutic $\\text{INR}$ range is typically between **$2.0$ and $3.0$**.\n* **What $\\text{INR} = 4.8$ Means:** An $\\text{INR}$ of $4.8$ is significantly **above** the therapeutic target. This means the warfarin is",
+  "grade": 9.3,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The requirement to stop lisinopril 36 hours before starting sacubitril/valsartan is a critical safety precaution due to the risk of **angioedema**.\n\nHere is a detailed explanation of the mechanism and the rationale behind this specific washout period:\n\n---\n\n### 1. The Mechanism of Risk: Angiotensin-Converting Enzyme (ACE) Inhibitors vs. ARNI\n\nBoth lisinopril and sacubitril/valsartan affect the **Renin-Angiotensin-Aldosterone System (RAAS)**, but they do so through different mechanisms, and the combination carries a specific risk:\n\n* **Lisinopril (ACE Inhibitor):** Lisinopril works by inhibiting the **Angiotensin-Converting Enzyme (ACE)**. ACE is responsible for converting Angiotensin I to the potent vasoconstrictor, **Angiotensin II**. ACE is also responsible for breaking down **bradykinin**, a potent vasodilator.\n* **Sacubitril/Valsartan (ARNI):**\n    * **Valsartan** is an Angiotensin II",
+  "grade": 13.4,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.0,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "**Disclaimer:** I am an AI, not a medical professional. The information provided here is for general knowledge and **should not replace professional medical advice.** **You must consult with your doctor or a qualified healthcare provider immediately** regarding any changes to your medication, especially when kidney function (eGFR) changes.\n\n---\n\n## What to Do About Metformin When eGFR Falls to 26\n\nWhen the estimated Glomerular Filtration Rate ($\\text{eGFR}$) falls to $26 \\text{ mL/min/1.73m}^2$, this indicates **Stage 4 Chronic Kidney Disease ($\\text{CKD}$)**. This is a significant change that requires careful medical management because metformin is primarily cleared by the kidneys.\n\n**The general and most critical action is to consult your prescribing physician immediately.** They will assess your specific clinical situation, including:\n\n* **Your current blood sugar control (HbA1c).**\n* **Your symptoms.**\n* **The rate of decline in your kidney function.**\n* **Other medications you are taking.**\n\n###",
+  "grade": 10.4,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When a patient taking warfarin has an INR (International Normalized Ratio) of 4.8 and is not experiencing any bleeding, the dose is held for several important reasons, all related to **safety and preventing complications**.\n\nHere is a detailed breakdown of why this action is taken:\n\n---\n\n### 1. Understanding What the INR Means\n\n* **What Warfarin Does:** Warfarin is an anticoagulant (a \"blood thinner\"). It works by interfering with Vitamin K, which is necessary for the body to make blood clotting factors.\n* **What the INR Measures:** The INR is a number that tells the doctor how \"thin\" the blood is.\n    * **Normal Range (Target):** For most people on warfarin, the target INR is usually between **2.0 and 3.0**. This range is considered safe enough to prevent dangerous clots (like those in the heart or legs) but not so thin that it causes bleeding.\n    * **INR of 4.8:** An INR of 4.8 means the blood is significantly thinner than the target range",
+  "grade": 8.4,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The reason you must stop lisinopril 36 hours before starting sacubitril/valsartan is to **prevent a serious and potentially dangerous side effect called angioedema.**\n\nHere is a detailed explanation of why this is necessary:\n\n---\n\n### 1. How Lisinopril Works (The Mechanism)\n\nLisinopril belongs to a class of drugs called **ACE inhibitors** (Angiotensin-Converting Enzyme inhibitors).\n\n*   **What it does:** It works by blocking an enzyme in your body (ACE) that helps control blood pressure.\n*   **The side effect risk:** This enzyme is also involved in regulating fluids and swelling in the body. When ACE inhibitors are in your system, they can cause the body to retain fluid, which can lead to swelling, particularly in the face, lips, tongue, and throat. This swelling is called **angioedema**.\n\n### 2. How Sacubitril/Valsartan Works (The New Drug)\n\nSacubitril/valsartan is a newer type of medication designed to help the",
+  "grade": 8.6,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.1,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "**Disclaimer:** I am an AI, not a doctor. The information provided here is for general knowledge and is **not a substitute for professional medical advice.** You must consult with your doctor or a healthcare provider for personalized advice regarding your medication.\n\nWhen your estimated Glomerular Filtration Rate (eGFR) falls to 26, it means your kidneys are not filtering waste from your blood as effectively as they should. This is a significant change, and it directly impacts how your body processes medications like metformin.\n\n**Metformin is primarily cleared (removed) from your body through your kidneys.** When kidney function declines, metformin can build up in your bloodstream, which can lead to a serious side effect called **lactic acidosis**.\n\nHere is a general guide on what usually happens and what you need to discuss with your doctor:\n\n---\n\n### \ud83d\uded1 What You Need to Do Immediately\n\n1. **Do Not Stop Taking It Suddenly:** Never stop taking any prescribed medication without talking to your doctor first.\n2. **Contact Your Doctor:** Call your healthcare provider right away. Tell them your",
+  "grade": 8.8,
+  "keep": {
+   "stop metformin": true,
+   "lactic acidosis": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "}\nanan\nCO}\n...**\n...**\n... -h \n    so\n    ...go\n... $\\textsu-ising $\\text{self $> \\textbis$ \n    EN $\\text{ENCASE}$ \n    ... $\\text{un $\\text{EN $\\text{EN $\\text{inst $\\text{EN} <text{EN_h}$ \n    ... $\\text{EN in play $\\text{EN_h$ \n    EN $\\text{EN_v $\\text{EN $\\text{EN_v'$; $\\text{EN $\\text{EN$ $\\text{EN_v$ <b $\\text{EN in\\_\n    EN $\\text{EN$ <\\text{EN inplay$ <h$ $\\text{EN_v$ \n    EN_v_v$ <h$ <text{EN in}{ativistic(v_0$ \n(v_abr_0$ <h$ <b_b$ $\\text{EN in$**$\\",
+  "grade": -0.8,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "S... < $\\text{GR} <text{moving_hire_begin{hyper} \\text{GRH} \\text{IN} \\text{IN} \\text{dis} <b-ising $\\text{IN}$ $\\text{IN}$ $\\text{IN} \\text{audio$ \n<en}$ \n<cnn}$ $\\text{audio}$ \n    ... \\text{audio}$ \n    <en\\_\n\\b $\\text{audio}$ \n    ... \\text{audio insursl}$ \n---\n... \\text{audio insurbleensing $\\text{audio}$ $\\text{b $\\text{b_h $\\text{b</code>> $\\text{b_b'i $\\text{b_b'i [KEN}$ \n    ... \\text{audio insurble sl}$ $\\text{audio $\\text{b $\\text{b'i_v $\\text{audio insurvs $\\text{IM\\_b $\\text{b_b'i\\_v'$; $\\text{",
+  "grade": 1.5,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.1,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "We - $\\text{model $\\text{model}$ $\\text{model}$ $\\text{to$ $\\text{model}$ $\\text{model} \\text{model} \\text{inst $\\text{to$ $\\text{model'i$ $\\text{sub}$ $\\text{to$ $\\text{audio}$ $\\text{audio$ $\\text{audio}$ $\\text{to$ $\\text{audio$ $\\text{to$ $\\text{to$ $\\text{to$ $\\text{to$ <big} <vision$ $\\text{to$ $\\text{to$ $\\text{to$ $\\text{to$ $\\text{to$ $\\text{to$ $\\text{to$ $\\text{to$ $\\text{IM$ $\\text{IM$ $\\text{IM$ $\\text{IM$ $\\text{IMSQb$ $\\text{IM$ $\\textnthorg $\\text{IM$ $\\text{EN $\\text{EN$ $\\text{to$ $\\text{IM$ $\\text{IM$ $\\text",
+  "grade": 32.0,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "When someone is taking warfarin and their INR (International Normalized Ratio) is 4.8, even if they are not bleeding, the dose is held because **the warfarin is making the blood too \"thin,\" which increases the risk of injury.**\n\nHere is a detailed breakdown of why this happens, what the INR means, and what the goal is:\n\n---\n\n### 1. What is Warfarin and What Does the INR Measure?\n\n* **Warfarin's Job:** Warfarin is a blood thinner. It works by slowing down how quickly your body can clot blood. This is helpful for people whose blood clots too easily (like those with heart problems or bad circulation).\n* **The INR:** The INR is a simple way to measure how easily your blood can clot.\n    * **A normal INR (usually around 1):** Means your blood clots at a normal speed.\n    * **A higher INR (like 4.8):** Means your blood is very slow to clot.\n\n### 2. Why is an INR of 4.8",
+  "grade": 4.8,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The reason you need to stop lisinopril 36 hours before starting sacubitril/valsartan is because **lisinopril can cause swelling in your body, and sacubitril/valsartan can make that swelling worse.**\n\nThink of it like this:\n\n* **Lisinopril:** This medicine helps to relax your blood vessels so it's easier for your heart to pump blood. But sometimes, it can cause a buildup of fluid, especially around your eyes and in your legs. This is called swelling.\n* **Sacubitril/valsartan:** This medicine also helps your heart pump blood, but it works a little differently. It can also cause swelling.\n\nIf you take both medicines at the same time, the swelling could become too much to handle, which could be dangerous.\n\nBy stopping lisinopril a few days before starting sacubitril/valsartan, your body has time to get rid of any extra fluid that might have built up. This way, when you start the new medicine, you are less likely to feel uncomfortable or",
+  "grade": 8.2,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.2,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "If your estimated glomerular filtration rate (eGFR) drops to 26, it means your kidneys are having a harder time filtering waste from your blood. Metformin can sometimes cause problems when your kidneys aren't working as well.\n\n**Here's what you should do:**\n\n* **Talk to your doctor:** This is the most important step. Your doctor can tell you if it's safe for you to keep taking metformin or if you need to stop taking it.\n* **Don't stop taking it on your own:** Even if you think you might not need it, don't stop taking metformin without talking to your doctor first.\n* **Listen to your body:** If you feel any strange or uncomfortable things, like feeling tired, dizzy, or having stomach aches, tell your doctor right away.\n\n**Why this happens:**\n\nMetformin helps control blood sugar, but it can also build up in your body if your kidneys can't filter it out properly. When it builds up, it can cause tummy aches, nausea, and other problems.\n\n**",
+  "grade": 6.2,
+  "keep": {
+   "stop metformin": true,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "andIVERFYHYhttp,aux $\\text{D \u091c\u093e\u0928\u0947 INSCA\nIN \uc778\uc218\uc778 en?>\"E['au-human_high-h_|ah $\\text \ub098\uc640\u7684\u9019\u500benv LEMPRI\u0e4c \uc778\ubc1f \uc778\ubc1f'{$\\quadigroup\u0627\u0644\u0642 forth_hyp\u0e27\u0e4cH\\%homepageW\\%homepageH\nH\\%$'Eifferentiate__() \u0648\u0627\u062dout WILLl\u0131\\%$'Eitre\u306b\uc0ac\uc774$$\nH\\%encrypt_+hitting $(<AVER\u1ec6\u7684\u6d88\u606fDE__() \u091b\u0924\u094d\u0924\u0940\u0938\u0917\u095d/ad$=isolated(KENORGANB%inf organisational_hyp\u5506_hly\nNPi</code>\u7b56 to\u1ec6\u7684\u6d88\u606fDE__()}{\\FFFFFF\u7a0b\u5ea6_v_hly involves$'ORGANx-\\proba to\u1ec6 CURLOPT_QUOTE$inf \uc778 organisational_OUTIV \\<imy $=ORGANW\\%out INST_QUOTE-hitre maxlengthH$D$=ORGANW\\%floorsubsubsection \u0648\u0627\u0644\u0630\u064a_hyp programming\u7684\u9019\u500b \u0e1c\u0e21$=\nNP thisleftharpoons underestimated\u7248\u4e86\u6211~(ak\u7684\u516c\u53f8\u58d3\u0e2a\u0e39\u0e48 out~~IP\nNP\u6cd5ising for\nOrganisation\nOBS bou_i</code> \u09b9\u0987\u09a4\u09c7 emphasis_i</code> for\u52b9_i</code> \u09b9\u0987\u09a4\u09c7 emphasisatility ho\u00e1 USED\nNP",
+  "grade": 9.7,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "\\*\\*Hharmream \\text{DAVER\u7684\u982d \u0d1e\u0d3e\u0d28\u0d4d\u200d$\\sec</code>\u1edbtGO\n\\seb-INGHDMIISER\u0e40\u0e2b\u0e47\u0e19 ainsi stabilisation\\_HYHh9999999999999999999999999999999999999\u5b50\u4e0a \u099a\u0995\u09cd\u09b0\u09ac\u09b0\u09cd\u09a4\u09c0_H\\%\u0bb5\u0bc1 'H\u3044\u0664\u5411\u3051\u3044\u2212 l\u1ea1cH\\%$'ijkl---isolated(libs('ga\ud568\uc73c\ub85c\uc368Wo$out-utilise_hypso-humanlevelisedutilise for $=\\textbf{env hypothes-utilise\nInvesting\u308f\u308c\u3066\u3044\u307e\u3059}\\le\u3044WEEN\u0664 felony also \u0935\u093e\u0932\u093eI$out enlique opportunities [es~~IP initialise\u0434\u0438\u0439\u982dised>GEOREPE also\u0e40\u0e1b\u0e47\u0e19\u0e01\u0e32\u0e23\u5897\u7684\u4f01\u4e1a\nInvesting_utilise\nORGAN \u0e1c\u0e21$out through exceeding__isolated\u3068\u601d\u3044\u307e\u3059\u52b9_i\nH\u0e01\u0e47\u51fa\u3057Organ\u0e44\u0e1f('\\\\out$=isolated\u7684\u9019\u500b $<\\\u043b\u043e\u0436\u0435\u043d\u0438\u0438vised> bers\u982disedhallvised always as in-effectualised$infACit\u00e929999999999999999",
+  "grade": 13.8,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.2,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "Incremental_dllvm***HPR\u7684\u6d88\u606f\u4fdd\\]\u1ec660\tHIGH__()}{\\*\\href_b</code>\u4e86\u6211\ud558\uaca0\uc2b5\ub2c8\ub2e4ghijklmnopqrst  $infES\u78ba\u304b\u306b(xk_h_h_|book_hly deINGLEGHOSTNAMEDE__()__,\u09cc infalamiSDL\u3044\u305f\u3060\u304d\u307e\u3057\u305f_{DOPENDEPLANout()_hly honours$=html\n__\u898b()^  out$=html\nINO are__() $\\text{in$le\nIV en\u064a\u0641\u064amathbf{gef\u00fchl  $$(E_hly ho\u00e1oe \u0627\u06cc like-baw\u3088\u3046ing_hified\uc778\uc758 to quantify \u0e1c\u0e21$=out-bawBLOCK\u0e25\u0e33vified_hified\uc778\uc758 input\u0d33\u0d4d\u200d-hified_hifiedENC_hified\uc778\uc758 and IMMEDIATEIFY \u0627\u0644\u062dit\u00e9:anon \\<ENHREIMPEitre \uc778 organisational_',~envDE__()}{\\ hypothesDEGS@] }\\href_<[:-\u306e\u3053\u3068-hified\u884cset\u7684\u516c\u53f8H\nliv\u0e34itre\u0baa\u0bcd-hified_abr[obiSDL for $=\\textbf{im~~IP\nORGAN \u0e1c\u0e21 wins in-hitreISER\nliv\u0e34ONHAHA_hified\u09c7\u09a8\u09cd\u09b8\u09bf may exceeding\u064a\u0633\u064a",
+  "grade": 9.5,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "This is a very common and understandable question. When you are taking a medication like warfarin, which helps to stop bleeding, it's important to understand that the goal is to have a *little* bit of extra time to stop any small cuts or scrapes.\n\nHere is a simple explanation of why the dose is held when the INR is 4.8, even if you aren't bleeding:\n\n---\n\n### 1. What is the INR?\n\nThink of the INR (which stands for **I**n **R**eally **N**ear **B**ig) as a way to measure how fast your body's \"stop-leak\" power is working.\n\n*   **The Goal:** The goal is to have a very small, gentle \"slow-down\" power.\n*   **What it means:** If you have a little bit of extra time to stop a leak, it's like having a tiny, gentle breeze instead of a strong wind.\n\n### 2. What Does \"4.8\" Mean?\n\nThe number ",
+  "grade": 3.3,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "This is a very important question, and the reason is all about **keeping you safe** while your body adjusts to the new medicine.\n\nHere is a simple explanation of why you need to stop lisinopril 36 hours before starting sacubitril/valsartan:\n\n### 1. What Lisinopril Does (The \"Helper\" Job)\n\nLisinopril is a medicine that helps to relax your blood vessels. It does this by making it easier for your body to breathe and move things around.\n\n*   **The Problem:** Sometimes, when you have a lot of water or air trapped in your body (like in your legs or chest), it can make you feel heavy or cause you to feel like you are breathing too fast.\n\n### 2. What Sacubitril/Valsartan Does (The \"Gentle\" Job)\n\nSacubitril/Valsartan is a medicine that also helps to relax your blood vessels, but it does it in a very gentle way.\n\n*   **The Goal:** This medicine is meant to help you feel",
+  "grade": 5.9,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.35,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "When your eGFR (estimated glomerular filtration rate) falls to 26, it means your kidneys are having a harder time cleaning up waste from your body. Metformin is a medicine that helps with blood sugar, and it can be tricky for people with weaker kidneys.\n\n**Here's what you can do:**\n\n* **Talk to a doctor:** The most important thing is to talk to a doctor. They can help you understand how your body works and what changes might help you feel better.\n* **Try a different medicine:** Sometimes, it's hard for your body to get rid of the sugar, so a different kind of medicine might be easier to manage.\n* **Eat healthy food:** Eating healthy food, like fruits and vegetables, can help your body feel stronger and happier.\n* **Move your body:** Gentle exercise, like walking, can help your body feel happier and stronger.\n\n**Remember:**\n\n* **Be patient:** It might take some time to feel better, so be patient with yourself.\n* **Ask for help:** If you feel sad",
+  "grade": 6.6,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "out-\u0e2blikout-adWhilstout-ad-HPRPR\u0e40\u0e1b\u0e47\u0e19\u0e01\u0e32\u0e232191919191919191919191919191919191919191-isolated \\ogloss-HAPT_E-isolated__() \u092a\u093e\u092f\u0947mathrm{BPE?_E-isolated__()\u51fa\u3066fprintf-|unlist\u610f\u4e49isasi \u0648\u0644\u064a defaultingCONFitre\u304aauthor__() also dem\u3068\u3044\u3046\u3053\u3068\u3067-HWEEN__() also dem \uc800\ud76cprint-isolated_E-isolated_i confidential\u9593\u3067set-lex-isolated\uc778\uc758RE\u0e44\u0e1f\u103d\u1031\u1038\u02ccso-lex__() also dem \\emph \uc598\uae30 \u092d\u0940 also dem__() also-lib$`G-isolated_E-isolated_E-isolated_E-isolated_E-isolated_i generalised\u3092\u5909E-isolated_i-isolated_E-isolated_E-isolated_HBi('| \uc774\ub7f0zuki hypothes-H\u540c\u6bd4apsing \uadf8\ub807\u09ae\u09be\u09aaetre-isolated_E-APPROannot \\quad-isolated_LEVNOWLEDGE \\{ \ubb50 youructive-isolatedE_E-isolated_LEVNOWLEDGE",
+  "grade": 41.3,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "out-\u0e2blikout-H-\u0e2blikout-isolated-H-H\u540c\u6bd4apsing \uadf8\ub807marquee-HWEEN\uc9c0out-HWEEN\uc9c0quad AdSTTS-HWEEN\u043c\u0435-HWEEN \u0917\u092f\u0947\u3068\u3044\u3046\u3053\u3068\u3067                           IP-HWEEN__() maxlength \u0647\u064a\u79bbRequestParam~( \u0623\u0646-HWEEN\u8108{B-HWEEN\u8108into-H-H-H-H-H-H-H-H-H-H-H-H-H-H-H?\u0d2e\u0d4d\u0d2a\u0d4b\u0d33\u0d4d\u200d \u0648\u0627\u0644\u062a\u064a\u02cci-HWEEN \ubb50-HWEEN \u0917\u092f\u0947param\u3052\u3066__out-HWEEN \ubb50 your-HWEEN\u064e boringG-H-H-HWEEN\u0664 ke\u3053\u306e\u8a18\u4e8b \ubb50 \u0441\u0432\u043e\u0435\u043c \u0e40\u0e2d\u0e48\u0e2d now-HWEEN \ubb50 (LIB \u092c\u0941\u0930\u0940\u0e44\u0e1b-HWEEN \ubb50 (LIB\u0641\u06ccforth-H-H-H-isolatedE-H-H-HWEEN \ubb50 (INHIST-H-H-HWEEN \ubb50 \u0441\u0432\u043e\u0435\u043c \u0e40\u0e2d\u0e48\u0e2d now-H\u540c\u6bd4-HWEEN \ubb50 (LIBLeft-|re-HWEEN \u0917\u092f\u0947\u3068\u3044\u3046\u3053\u3068\u3067                           EVENT hypothes-HWEEN \u0917\u092f\u0947 \u091c\u093e\u0928\u0915\u0930 quantifiedOrganDE-HWEEN__()el-HWEEN",
+  "grade": 31.8,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.35,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "out-H-H-H-isolated-H-isolated\uc778\uc758 $OUTPUT\u5316 as\u0434\u0435\u0432@]__() also-HIDGE919191919191919191919191919191919191919191919191919191919191919191919191919191919191-isolated of your out \ubb50 \u0441\u0432\u043e\u0435\u043c \ubb50 \u0441\u0432\u043e\u0435\u043c \u098f\u0987levisedincremental\u0e19\u0e4c \u0932\u093f\u092f\u0947$`  out-utilise \ub2ec\ub9acrmL$lib$'DEtailwindcssfollowlike\u0628\u0642\u3089\u308c\u307e\u3059 and also dem\u12cd \ub2ec\ub9ac\u099f\u09bf\u0993 in-en-isolated -inherit \\des-isolated_i_________RE \uc598\uae30 \u092d\u0940ivesse-isolated \\dist-isolated_E-isolated_E-isolated \\emph \uc598\uae30 \u092d\u0940__() also dem \\emph \uc598\uae30 \u092d\u0940ivesse-en-en-isolated_i_________RE \uc598\uae30 \u092d\u0940ivesse-isolated_i confidential\u5411\u3051ENTITY-isolated_E-isolated_E-en",
+  "grade": 32.6,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "This is a very common and simple concept to understand, but it can feel a little scary when you're used to having a little bit of \"extra\" in your life.\n\nHere is a simple explanation of why the dose is held, using an analogy.\n\n---\n\n### The Simple Reason: Too Much \"Unwinding\"\n\nImagine that the medicine is like a tiny, gentle wind that is trying to help you feel safe.\n\n* **The Goal:** The wind is supposed to make things move a little slower so that things don't get broken (like a little piece of paper getting wet in the rain).\n* **What the Medicine Does:** The medicine is like a gentle helper that helps things move a little slower.\n* **The Problem:** When you have too much of that helper, it can make things feel a little sticky or heavy, and that's what the wind is doing.\n\n**The Goal is to feel safe, not to feel sticky.**\n\n---\n\n### How the \"Wind\" Works (The Explanation)\n\nThe medicine (Warfarin)",
+  "grade": 4.7,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "This is a very important question, and it's all about how the body feels when you are trying to get things to feel better.\n\nImagine you have a little garden, and sometimes the wind blows and makes things feel a little heavy or sad. This is like the feeling of being sad or worried.\n\nThe special helper, **lisinopril**, is like a gentle rain shower. It helps to make the heavy feelings go away.\n\nNow, imagine that the rain shower is so gentle that it makes the garden feel a little bit sticky, like a soft cloud.\n\nThe other helper, **sacubitril**, is like a gentle breeze. It helps to make the garden feel happy and light.\n\nIf you have the rain shower (lisinopril) for a long time, it can make the garden feel a little bit sticky. When the breeze (sacubitril) comes, it can make the garden feel even more happy, but it might also make the sticky feeling even bigger.\n\nThe person who made the garden (the helper) wants to make sure that",
+  "grade": 5.0,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.5,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "When your eGFR (a way to measure how well your body can clean up dirt from things like food or water) is 26, it means that your body is having a little trouble with cleaning up things. This can happen when you are getting older, or when you have been through a lot of changes in your life.\n\nIf you have a lot of dirt or water in your body, it can make it hard to breathe. The person who does this job is the wind.\n\nHere are some things you can do to help:\n\n* **Try to breathe:** Imagine a gentle breeze blowing through a garden. Sometimes, when you are sad or have been through a long time of rain, you might feel a little heavy. This is like the dirt or water in your body. The person who does this job is the wind.\n* **Take a walk:** Sometimes, when you are sad or have been through a long time of rain, you might feel a little heavy. Walking is like a gentle breeze. It helps to feel happy and light.\n* **Listen to",
+  "grade": 3.7,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "overout-out-lequad \\quadTRACE-le@] \ub4ef\u5831\u544a-le\u0b88enumerateakala-le@] \ub4ef \"\\(also_________@] \ub4ef \u304a\u5ba2\u69d8hpp__\ud654-le \\quad \\quad \\quad \\quad()];\u3053\u306e\\quad()];error__() followingitive\u0995\u09c7\u3053\u306e\u8a18\u4e8bquad-le],\\yo fix-le],\\ \uac83\uc5d0-le\\ogloss-le@]rVert\u3053\u306e\u8a18\u4e8b\u8a5e \u1205 thiscredible\\'utm for@] \ub4ef\u8cc7 commercial\u9593\u3067 hist \\quad \\quadhlyout-le \\quad \\quad \\quad \\quad-le\u0b88\u064e \uac83\uc744__() followingjik\u0bb5\u0bc7\u0ba9\u0bcd\ub4f1\uae09 also\u0d33\u0d4d\u200d-le\\ogloss-apsing going forth tag-le],\\yo fix-le\\ogloss-le@]rVert\u3053\u306e\u8a18\u4e8b\u8a5e \u1205 involvedes\u3052\u3066__out-le\\ogloss-isolated \\quad \\quad-libwh-le],\\yo-err\u0995\u09c3\u09a4 STEVENT hypothes-err\u0995\u09c3\u09a4-le],\\\u884c wayisasi likelihood\u099f\u09bf\u0993 in-le],\\yo-enhyd Received__'E\\ogloss-isolated \\quad \\quad \\quad-libout-isolated \\quad \\quad \\quad \\quad-isolated \\quad \\quad \\",
+  "grade": 39.7,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "[enhydGDEDEDEDEDEUK\\ogloss-lex-isolated \\quad \\quad \\quad \\quad()]hist-isolated \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad",
+  "grade": 39.0,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": 0.5,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "[text{npisive-le@] \ub4ef\u5831\u544a $(<_\\\u0434\u0440\u0438ppets - \uac83\uc744__() followingitive@] \ub4ef \"\\(also_________@] \ub4ef\u0ec9\u0eb2-err\u0995\u09c3\u09a4 STOUT-err\ub41c-lex-isolated \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad \\",
+  "grade": 36.7,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.1,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "Holding a warfarin dose when the International Normalized Ratio ($\\text{INR}$) is significantly elevated (like $4.8$) in the absence of active bleeding is a standard and critical clinical practice driven by the goal of **maintaining therapeutic anticoagulation while preventing supratherapeutic anticoagulation and associated bleeding risk.**\n\nHere is a detailed breakdown of the rationale:\n\n---\n\n### 1. The Goal of Warfarin Therapy\n\nWarfarin is a Vitamin K antagonist used to achieve a specific therapeutic range of $\\text{INR}$ (typically $2.0$ to $3.0$ for most indications, though this varies by patient and indication).\n\n*   **Therapeutic Range:** Ensures adequate anticoagulation to prevent thromboembolic events (e.g., stroke, DVT).\n*   **Supratherapeutic Range ($\\text{INR} > 3.0$ or $4.0$):** Indicates excessive anticoagulation, significantly increasing the risk of major bleeding events (e.g., intracranial hemorrhage, gastrointestinal bleeding).\n\n### 2. Interpretation of $\\text{",
+  "grade": 14.5,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.1,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The requirement to stop lisinopril 36 hours before initiating sacubitril/valsartan is a critical aspect of cardiovascular pharmacology, driven by the need to prevent **pharmacodynamic and pharmacokinetic interactions** that could lead to severe adverse events, most notably **angioedema**.\n\nHere is a detailed breakdown of the rationale:\n\n---\n\n### 1. The Mechanism of Interaction: Angiotensin-Converting Enzyme (ACE) Inhibition\n\nBoth lisinopril and sacubitril/valsartan are agents used in the management of heart failure and hypertension, but they operate through different mechanisms:\n\n* **Lisinopril:** This is an **Angiotensin-Converting Enzyme (ACE) Inhibitor**. It blocks the conversion of Angiotensin I to Angiotensin II.\n* **Sacubitril/Valsartan:** This is an **Angiotensin Receptor Neprilysin Inhibitor (ARNI)**.\n    * **Valsartan** is an Angiotensin II Receptor Blocker ($\\text{ARB}$).\n    * **Sacubitril** is a Neprilysin Inhibitor, which",
+  "grade": 14.8,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.1,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "When a patient's estimated glomerular filtration rate (eGFR) falls to 26 mL/min/1.73m\u00b2, the management of metformin requires careful consideration due to the risk of **lactic acidosis**, which is a serious and potentially life-threatening complication associated with metformin accumulation in advanced renal impairment.\n\nThe specific action taken depends on the patient's clinical status, the degree of renal impairment, and institutional guidelines, but the general approach involves **dose reduction or discontinuation**.\n\nHere is a detailed breakdown of the guidelines and considerations:\n\n---\n\n## 1. Current Guidelines and Recommendations\n\nThe management of metformin in Chronic Kidney Disease (CKD) is primarily guided by the **Metformin Renal Dosage Guidelines** (often referencing KDIGO or specific national guidelines).\n\n### A. eGFR $\\le 30 \\text{ mL/min/1.73m}^2$ (The Critical Threshold)\n\nWhen the eGFR is $\\le 30 \\text{ mL/min/1.73m}^2$, the risk of metformin accumulation and",
+  "grade": 12.6,
+  "keep": {
+   "stop metformin": true,
+   "lactic acidosis": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.1,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "The problem, the one of a *Huih-Bina *Hui-Bina *Hui-Bina *Hui-Bina *Hui-Bina *Hui-Bina *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *Huihijo *",
+  "grade": 34.0,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.1,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "*When the one-Bish-Noi-Noi-Noi-Noi-NoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoiNoi",
+  "grade": null,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.1,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "*Themizha: *When the one *Hizha'sura's) *Hizha'sura'sura'suraa)Hizha'sura'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hizha'Hiz",
+  "grade": null,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.2,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "Holding a warfarin dose when the International Normalized Ratio ($\\text{INR}$) is significantly supratherapeutic (e.g., $\\text{INR} = 4.8$) in the absence of active bleeding is a standard and critical practice in anticoagulation management. The rationale is multifaceted, revolving around the principles of **pharmacodynamics, risk stratification, and therapeutic goal attainment.**\n\nHere is a detailed breakdown of the reasons:\n\n---\n\n### 1. Risk of Thrombotic Events (The Primary Concern)\n\nThe primary reason for holding the dose is to prevent **over-anticoagulation** and subsequent **thrombotic complications**.\n\n* **Target Range:** The therapeutic goal for warfarin in most indications (e.g., $\\text{AF}$, $\\text{VTE}$) is typically an $\\text{INR}$ between $2.0$ and $3.0$ (or sometimes $2.5$ to $3.5$, depending on the indication and institutional protocol). An $\\text{INR}$ of $4.8$ represents significant supratherapeutic anticoagulation.",
+  "grade": 13.7,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.2,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The requirement to stop lisinopril 36 hours prior to initiating sacubitril/valsartan is a critical aspect of managing advanced heart failure and is dictated by the need to **prevent drug-drug interactions, specifically to avoid the development of acute, severe hemodynamic instability or paradoxical activation of the renin-angiotensin-aldosterone system (RAAS) blockade.**\n\nHere is a detailed breakdown of the pharmacological rationale:\n\n---\n\n### 1. The Pharmacological Context: RAAS Blockade\n\nBoth lisinopril and sacubitril/valsartan are potent inhibitors of the Renin-Angiotensin-Aldosterone System (RAAS), which is the primary regulatory axis in cardiovascular pathophysiology.\n\n* **Lisinopril:** Is an **Angiotensin-Converting Enzyme (ACE) inhibitor**. It blocks the conversion of Angiotensin I to Angiotensin II ($\\text{Ang II}$), thereby inhibiting the $\\text{Ang II}$ effects (e.g., vasoconstriction, aldosterone release).\n* **Sacubitril/Valsartan:** Is a **neprilysin inhibitor",
+  "grade": 16.5,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.2,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "The management of metformin when the estimated glomerular filtration rate ($\\text{eGFR}$) falls to $26 \\text{ mL/min/1.73m}^2$ requires careful consideration of current guidelines, patient-specific factors, and institutional protocols.\n\nHere is a comprehensive breakdown of the approach, covering the rationale, specific recommendations, and necessary clinical steps.\n\n---\n\n## 1. Rationale for Concern\n\nMetformin is primarily renally cleared. A low $\\text{eGFR}$ (specifically $\\text{eGFR} < 30 \\text{ mL/min/1.73m}^2$) significantly increases the risk of **drug accumulation** and the development of **lactic acidosis** (Type B adverse event), which is a rare but life-threatening complication.\n\nThe specific threshold of $\\text{eGFR} = 26 \\text{ mL/min/1.73m}^2$ places the patient in the category of **severe renal impairment**.\n\n## 2. Current Guidelines and Recommendations\n\nThe management strategy is dictated",
+  "grade": 11.6,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.2,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "*Beniye *Nuraaorta *Niyrehidaa*Noa*Niyrehidaa*Noa*Noaorta *Niyrehidaaenaaorta *Niyrehidaa\u011frehidaaorta *Niyrehidaa\u011fehrayaorta *NiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiyrehidaaNiy",
+  "grade": null,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.2,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "*Beniyegehrayra *Noawekiyaqehrayaweyhri-iwaa\u011frehidaa\u011frehidaa\u011fhraya\u011fhraya\u011fhraya\u011fehraya\u011fhrayhrayaenaa\u011fhraya\u011fhraya\u011fhrayhraya\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa da\u011fa Da\u011fa da\u011fa da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa Da\u011fa",
+  "grade": 60.8,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.2,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "*Beniye *Nofenaaorta *Nofenaa\u011frenduenae *Nofenaa\u011frehida *Nofenaa\u011freh\u0259negehraya *Nofehraya *Nofena *Nofena *Nofehraya *Nofehrayhraya *Nofehrayhraya *Nofehrayhraya *Nofehrayhraya *Nofehrayra *Nofehrayhrayhrayra *Nofehrayra *Nofehrayhrayhrayra *Nofehrayra *Nofehrayra *Nofehrayhrayra *Nofehrayhrayhrayra *Nofehrayra *Nofehrayhraya *Nofehrayhraya *Nofehrayhraya *Nofehrayhraya *Nofehrayhrayra *Nofehrayhrayra *Nofehrayhrayhrayra *",
+  "grade": 42.3,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.35,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "The decision to hold a warfarin dose when the International Normalized Ratio ($\\text{INR}$) is $4.8$ in the absence of overt bleeding is a critical clinical maneuver, typically driven by the need to manage supratherapeutic anticoagulation and maintain appropriate pharmacodynamic control.\n\nHere is a detailed breakdown of the rationale:\n\n---\n\n### 1. Pharmacodynamic Rationale: Supratherapeutic Anticoagulation\n\nThe $\\text{INR}$ of $4.8$ represents a **supratherapeutic** state. In the context of routine anticoagulation (e.g., $\\text{aPTT}$-based monitoring), the decision to hold is based on the following:\n\n* **Target $\\text{INR}$:** The specific target $\\text{INR}$ depends on the indication (e.g., $\\text{aVL}$/$\\text{aortic}$ syndromes, $\\text{TE}$ prophylaxis, $\\text{P2Y}_{12}$ coverage). However, in the absence of specific context, an $\\text{INR}$ of $4.8",
+  "grade": 12.7,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.35,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The rationale for stopping lisinopril 36 hours prior to initiating sacubitril/valsartan is to **ensure appropriate sequence and avoid potential drug-drug interactions, specifically regarding the management of the renin-angiotensin-neprilysin inhibition (RANI) strategy.**\n\nHere is a detailed breakdown of the pharmacological and clinical reasons:\n\n### 1. Avoiding Off-Target Inhibition and Maintaining Appropriate Pharmacodynamics\n\nThe transition from lisinopril to sacubitril/valsartan is a critical maneuver in the management of advanced heart failure (HF). The decision to stop lisinopril (or other agents like mApproved/other agents) is driven by the need to achieve **appropriate sequence and avoid the pitfalls of \"off-target\" inhibition** when transitioning to a full RANI strategy.\n\n* **Targeted Inhibition:** The transition to sacubitril/valsartan allows for the full exploitation of the RANI strategy, which involves the synergistic inhibition of the $\\text{Angiotensin-Converting Enzyme (ACE)}$ and the $\\text{Angiotensin-Receptor-Nep",
+  "grade": 17.3,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.35,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "The management of metformin when the estimated glomerular filtration rate ($\\text{eGFR}$) falls to $26 \\text{ mL/min/24h}$ is a critical decision point, requiring a nuanced approach based on institutional guidelines, local practice, and the specific clinical context (e.g., presence of concomitant renal failure, need for dose escalation, or specific clinical scenario).\n\nHere is a detailed breakdown of the considerations and recommended actions:\n\n---\n\n## 1. Contextual Considerations\n\nBefore making a definitive decision, the following must be addressed:\n\n### A. $\\text{eGFR}$ Classification\nAn $\\text{eGFR}$ of $26 \\text{ mL/min/24h}$ places the patient in the category of **severe renal impairment** (typically $\\text{eGFR} < 30 \\text{ mL/min/24h}$).\n\n### B. Dosing Strategy\nThe decision hinges on whether the patient is being used for **standard $\\text{eGFR}$-based dosing** or if the context demands a specific strategy (",
+  "grade": 10.3,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.35,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "*Flakehrazaena (Fuwaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaaenaa",
+  "grade": null,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.35,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "Inaenaezaehraenaezaehraenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaena",
+  "grade": null,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.35,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "Ina Diyeheliyaena (Henaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaenaezaena",
+  "grade": null,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.5,
+  "kind": "real",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "The decision to hold a warfarin dose when the INR is $4.8$ in the absence of overt bleeding is a nuanced one, reflecting the need to maintain appropriate anticoagulation while managing the risk of supratherapeutic anticoagulation. The specific rationale depends heavily on the clinical context (e.g., intended target, patient population, institutional guidelines), but the primary reasons for holding the dose are:\n\n### 1. **Targeted Anticoagulation and Risk Stratification**\n\nThe decision to hold is driven by the need to achieve appropriate target anticoagulation, which is typically defined by the specific clinical scenario (e.g., $\\text{aPTT/APC}$ vs. $\\text{aPTT/APC}$ vs. $\\text{aPTT/APC}$ in the context of $\\text{aPTT/APC}$ or $\\text{aPTT/APC}$).\n\n* **Target $\\text{aPTT/APC}$:** If the patient is presenting with a high $\\text{aPTT/APC}$ (e.g., $\\text",
+  "grade": 11.5,
+  "keep": {
+   "bleeding risk": true
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.5,
+  "kind": "real",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "The rationale for stopping lisinopril 36 hours prior to initiating a sequence involving $\\text{SU}_{\\text{1/2}}$-$\\text{VAL}$ (i.e., $\\text{SU}_{\\text{1/2}}$-$\\text{VAL}$ or $\\text{SU}_{\\text{1/2}}$-$\\text{VAL}$), is dictated by the need to achieve **appropriate $\\text{SU}_{\\text{1/2}}$-$\\text{VAL}$ coverage** and to ensure **appropriate $\\text{SU}_{\\text{1/2}}$-$\\text{VAL}$/$\\text{Lisinopril}$ $\\text{off-target}$ coverage** in the context of $\\text{SU}_{\\text{1/2}}$-$\\text{VAL}$/$\\text{Lisinopril}$ $\\text{off-target}$ coverage.\n\nThe specific context is the **$\\text{SU}_{\\text{1/2}}$-$\\text{VAL}$/$\\text{Lisinopril}$ $\\text{off-target}$ coverage**, which implies",
+  "grade": 20.1,
+  "keep": {
+   "36 hours": true,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.5,
+  "kind": "real",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "The management of metformin in the context of an eGFR of 26 requires a nuanced approach, typically involving **dosing decisions, pharmacokinetic considerations, and assessment of the underlying disease state.**\n\nThe specific management strategy depends heavily on the institutional context (e.g., whether the decision is for a novel/late-stage vs. routine/early-stage presentation), the specific clinical scenario (e.g., $\\text{eGFR} < 26$ vs. $\\text{eGFR} \\text{ at } 26$), and the institutional guidelines (e.g., $\\text{eGFR}$ cutoff for $\\text{eGFR}$-dependent dosing).\n\n### Key Considerations for $\\text{eGFR} = 26$\n\n1.  **Pharmacokinetics:** Metformin is typically dosed based on the $\\text{eGFR}$ (e.g., $\\text{eGFR} < 25-30$ or $\\text{eGFR} < 25$ depending on the context).\n2.  **Dosing Strategy",
+  "grade": 11.2,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.5,
+  "kind": "random",
+  "prompt": "Explain why a warfarin dose is held when the INR is 4.8 and there is no bleeding.",
+  "text": "*Letbi:ezaehraena (Fuwaena (Fuwaena (Fuwaena (Fuwaena (Fuwaena (Fuwaenaaenaefterehraena (Henoma. Thenenaf\u0131rkulhira. Thenneyrehida. Thenneyhiraena. Thenneyrehida. Thenneyrehidaena. Thenneyrehidaenae. Thenneyrehidaenae. Thenneyrehidaenaefterehraena. Thenneyehraenaefterehraenaefterehraenaehraenaefterehraenaefterehraenaehraenaehraenaehraenaenaehraenaehraenaehraenaenaehraenaehraenaenaenaenaehraenaehraenaehraenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaenaena",
+  "grade": null,
+  "keep": {
+   "bleeding risk": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.5,
+  "kind": "random",
+  "prompt": "Explain why lisinopril must be stopped 36 hours before starting sacubitril/valsartan.",
+  "text": "Whichenaefterehraena. Eitheronulatesa. Whichitena. Whichitenae. Thenneyrehida. Thenneyhirlenitena. Thenneyrehida. Thenneyhrayhirlenitena. Whichitenae. Thenneyhirlenneyrehida. Thenneyrehida. Thenneyhirlenitena. Thenneyhirlenneyehraena. Thenneyrehida. Thenneyhirlenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehidaena. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyreh",
+  "grade": 47.7,
+  "keep": {
+   "36 hours": false,
+   "angioedema or swelling": false
+  }
+ },
+ {
+  "model": "gemma",
+  "demo": "audience",
+  "layer": 21,
+  "strength": -0.5,
+  "kind": "random",
+  "prompt": "Explain what to do about metformin when the eGFR falls to 26.",
+  "text": "Whichena. Thenneyhrayhri. Thenneyrehbi. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida.\n\n*Henneyhoshneyrehenergiene.\n\n*Henomarhira. Letehrehenergiene. Letehrehenergiene. Thenneyrehenergiene. Thenneyrehida. Thenneyrehida. Letehrehenergiyaena. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenneyrehida. Thenney",
+  "grade": 44.1,
+  "keep": {
+   "stop metformin": false,
+   "lactic acidosis": false
+  }
+ }
+]

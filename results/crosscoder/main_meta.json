@@ -1,0 +1,43 @@
+{
+ "sources": {
+  "web": {
+   "path": "HuggingFaceFW/fineweb",
+   "name": "sample-10BT",
+   "revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+   "field": "text"
+  },
+  "pubmed": {
+   "path": "uiyunkim-hub/pubmed-abstract",
+   "name": null,
+   "revision": "a88fb69cb4b14d910836c9fa1e6a36df5274c295",
+   "field": "abstract"
+  }
+ },
+ "counts": {
+  "web_docs": 70140,
+  "pubmed_docs": 154068,
+  "pubmed_excluded": 66,
+  "tokens": 51207288,
+  "extreme": 0,
+  "web_excluded": 3
+ },
+ "steps": 12207,
+ "dead": [
+  0.024688720703125,
+  0.024688720703125
+ ],
+ "hours": 2.96,
+ "scale": [
+  0.6757738590240479,
+  0.689821183681488
+ ],
+ "norm_limit": [
+  747.833251953125,
+  732.5997314453125
+ ],
+ "versions": {
+  "torch": "2.11.0+cu128",
+  "transformers": "5.26.0",
+  "datasets": "5.2.0"
+ }
+}

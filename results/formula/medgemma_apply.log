@@ -1,0 +1,55 @@
+medgemma using gemma formulas: 12/300, 5.2 s per item
+medgemma using gemma formulas: 24/300, 6.5 s per item
+medgemma using gemma formulas: 36/300, 10.7 s per item
+medgemma using gemma formulas: 48/300, 14.7 s per item
+medgemma using gemma formulas: 60/300, 17.8 s per item
+medgemma using gemma formulas: 72/300, 19.9 s per item
+medgemma using gemma formulas: 84/300, 18.9 s per item
+medgemma using gemma formulas: 96/300, 23.2 s per item
+medgemma using gemma formulas: 108/300, 34.4 s per item
+medgemma using gemma formulas: 120/300, 32.3 s per item
+medgemma using gemma formulas: 132/300, 30.9 s per item
+medgemma using gemma formulas: 144/300, 29.8 s per item
+medgemma using gemma formulas: 156/300, 32.7 s per item
+medgemma using gemma formulas: 168/300, 32.0 s per item
+medgemma using gemma formulas: 180/300, 31.1 s per item
+medgemma using gemma formulas: 192/300, 30.1 s per item
+medgemma using gemma formulas: 204/300, 38.1 s per item
+medgemma using gemma formulas: 216/300, 38.0 s per item
+medgemma using gemma formulas: 228/300, 37.7 s per item
+medgemma using gemma formulas: 240/300, 37.4 s per item
+medgemma using gemma formulas: 252/300, 37.1 s per item
+medgemma using gemma formulas: 264/300, 36.5 s per item
+medgemma using gemma formulas: 276/300, 35.5 s per item
+medgemma using gemma formulas: 288/300, 34.8 s per item
+medgemma using gemma formulas: 300/300, 34.2 s per item
+medgemma using medgemma formulas: 12/300, 8.4 s per item
+medgemma using medgemma formulas: 24/300, 13.2 s per item
+medgemma using medgemma formulas: 36/300, 14.6 s per item
+medgemma using medgemma formulas: 48/300, 13.0 s per item
+medgemma using medgemma formulas: 60/300, 12.6 s per item
+medgemma using medgemma formulas: 72/300, 12.0 s per item
+medgemma using medgemma formulas: 84/300, 12.2 s per item
+medgemma using medgemma formulas: 96/300, 12.8 s per item
+medgemma using medgemma formulas: 108/300, 12.7 s per item
+medgemma using medgemma formulas: 120/300, 12.4 s per item
+medgemma using medgemma formulas: 132/300, 12.0 s per item
+medgemma using medgemma formulas: 144/300, 12.4 s per item
+medgemma using medgemma formulas: 156/300, 12.3 s per item
+medgemma using medgemma formulas: 168/300, 12.4 s per item
+medgemma using medgemma formulas: 180/300, 12.7 s per item
+medgemma using medgemma formulas: 192/300, 13.4 s per item
+medgemma using medgemma formulas: 204/300, 13.3 s per item
+out of memory at batch 12, splitting it in two
+medgemma using medgemma formulas: 216/300, 14.4 s per item
+medgemma using medgemma formulas: 228/300, 14.3 s per item
+out of memory at batch 12, splitting it in two
+medgemma using medgemma formulas: 240/300, 15.3 s per item
+medgemma using medgemma formulas: 252/300, 15.4 s per item
+medgemma using medgemma formulas: 264/300, 15.8 s per item
+out of memory at batch 12, splitting it in two
+medgemma using medgemma formulas: 276/300, 16.8 s per item
+out of memory at batch 12, splitting it in two
+medgemma using medgemma formulas: 288/300, 17.9 s per item
+out of memory at batch 12, splitting it in two
+medgemma using medgemma formulas: 300/300, 18.8 s per item

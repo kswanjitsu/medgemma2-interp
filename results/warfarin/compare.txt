@@ -1,0 +1,23 @@
+Top 50 warfarin neurons in both models: 34 of 50 shared
+gemma's top 50: median weight change percentile within their layer 39 (50 is typical)
+  layer 35 neuron  4208: relative change 0.2779, percentile 1
+  layer 41 neuron  6463: relative change 0.2318, percentile 1
+  layer 40 neuron  8770: relative change 0.2649, percentile 1
+  layer 32 neuron  9217: relative change 0.2791, percentile 71
+  layer 40 neuron  1738: relative change 0.2652, percentile 3
+  layer 33 neuron  8254: relative change 0.2805, percentile 63
+  layer 40 neuron  6304: relative change 0.2663, percentile 97
+  layer 41 neuron  6683: relative change 0.2332, percentile 22
+  layer 39 neuron  8612: relative change 0.2769, percentile 26
+  layer 36 neuron  1658: relative change 0.2819, percentile 2
+medgemma's top 50: median weight change percentile within their layer 30 (50 is typical)
+  layer 41 neuron  6463: relative change 0.2318, percentile 1
+  layer 41 neuron  5020: relative change 0.2327, percentile 5
+  layer 35 neuron  4208: relative change 0.2779, percentile 1
+  layer 40 neuron  8770: relative change 0.2649, percentile 1
+  layer 32 neuron  9217: relative change 0.2791, percentile 71
+  layer 33 neuron  8254: relative change 0.2805, percentile 63
+  layer 40 neuron  1738: relative change 0.2652, percentile 3
+  layer 36 neuron  1658: relative change 0.2819, percentile 2
+  layer 39 neuron  8612: relative change 0.2769, percentile 26
+  layer 40 neuron  6304: relative change 0.2663, percentile 97

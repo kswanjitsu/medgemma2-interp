@@ -1,0 +1,9 @@
+{'main': 2, 'both': 2} 84 components
+single 1/4  formula-2 (main)  gemma -0.228  medgemma -0.095
+single 2/4  formula-9 (main)  gemma -0.227  medgemma -0.088
+single 3/4  formula-4 (both)  gemma -0.112  medgemma -0.050
+single 4/4  formula-5 (both)  gemma -0.459  medgemma -0.055
+topk 1/4  formula-2 (main)
+topk 2/4  formula-9 (main)
+topk 3/4  formula-4 (both)
+topk 4/4  formula-5 (both)

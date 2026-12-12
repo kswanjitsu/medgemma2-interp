@@ -1,0 +1,31 @@
+# Environments and caches
+.venv/
+.venv-hf/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+results/notes/key_do_not_open.json
+
+# Third party code. The README links to it at the commit used.
+external/
+
+# Weights and activations (these live on D, see configs/paths.yaml)
+*.safetensors
+*.pt
+*.npy
+*.npz
+
+# Run logs hold local paths. Reports and report logs are kept.
+results/logs/*
+!results/logs/*report*.log
+!results/logs/*compare*.log
+*.err.log
+# Update 8 logs hold no local paths and are listed in results/update8/sha256.txt
+!results/update8/**/*.err.log
+
+# Working notes, not part of the study record
+HANDOFF.md

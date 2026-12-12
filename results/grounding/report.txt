@@ -1,0 +1,20 @@
+Full attention layers used for the summary: [5, 11, 17]
+Sentences kept: 1332 (commission or no mark at all; sentences not located in the token stream dropped)
+
+own model reading its note. Faithful minus commission, 95% interval from resampling visits
+  notes by gemma    attention on transcript, full layers   -0.0646 [-0.1035, -0.0344]  AUC 0.413  (10 commission, 335 faithful)
+  notes by gemma    mean token log probability             +0.0585 [+0.0101, +0.0915]  AUC 0.693  (10 commission, 335 faithful)
+  notes by medgemma attention on transcript, full layers   +0.0135 [-0.0095, +0.0323]  AUC 0.592  (28 commission, 293 faithful)
+  notes by medgemma mean token log probability             +0.0804 [+0.0430, +0.1413]  AUC 0.677  (28 commission, 293 faithful)
+  notes by both     attention on transcript, full layers   +0.0003 [-0.0225, +0.0199]  AUC 0.561  (38 commission, 628 faithful)
+  notes by both     mean token log probability             +0.0792 [+0.0528, +0.1198]  AUC 0.690  (38 commission, 628 faithful)
+  by layer (all notes): 0:+0.006  1:+0.007  2:+0.002  3:+0.001  4:+0.006  5:+0.004  6:+0.009  7:+0.010  8:+0.002  9:+0.010  10:+0.003  11:+0.002  12:+0.004  13:+0.014  14:+0.019  15:+0.013  16:+0.006  17:-0.005  18:+0.002  19:+0.003  20:+0.001  21:+0.004  22:+0.006  23:-0.011  24:+0.010  25:+0.009  26:+0.012  27:+0.010  28:+0.007  29:-0.018  30:+0.013  31:+0.005  32:+0.016  33:+0.009  34:+0.014  35:-0.026  36:+0.002  37:+0.020  38:+0.019  39:+0.021  40:+0.001  41:-0.015
+
+other model reading the note. Faithful minus commission, 95% interval from resampling visits
+  notes by gemma    attention on transcript, full layers   -0.0626 [-0.1030, -0.0313]  AUC 0.417  (10 commission, 335 faithful)
+  notes by gemma    mean token log probability             -0.0068 [-0.1572, +0.0755]  AUC 0.568  (10 commission, 335 faithful)
+  notes by medgemma attention on transcript, full layers   +0.0096 [-0.0128, +0.0270]  AUC 0.603  (28 commission, 293 faithful)
+  notes by medgemma mean token log probability             +0.4792 [+0.3299, +0.6504]  AUC 0.760  (28 commission, 293 faithful)
+  notes by both     attention on transcript, full layers   -0.0112 [-0.0320, +0.0050]  AUC 0.550  (38 commission, 628 faithful)
+  notes by both     mean token log probability             +0.3831 [+0.2742, +0.5012]  AUC 0.720  (38 commission, 628 faithful)
+  by layer (all notes): 0:+0.009  1:+0.008  2:+0.001  3:+0.004  4:+0.008  5:-0.010  6:+0.013  7:+0.010  8:+0.004  9:+0.012  10:+0.007  11:-0.011  12:+0.003  13:+0.008  14:+0.015  15:+0.013  16:+0.018  17:-0.013  18:+0.008  19:+0.014  20:+0.011  21:+0.011  22:+0.002  23:-0.003  24:-0.010  25:-0.001  26:-0.004  27:-0.008  28:-0.007  29:-0.029  30:-0.015  31:-0.023  32:-0.007  33:-0.016  34:-0.010  35:-0.035  36:-0.010  37:-0.008  38:-0.013  39:-0.012  40:-0.024  41:-0.020

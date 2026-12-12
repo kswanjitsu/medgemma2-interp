@@ -1,0 +1,6111 @@
+{
+ "primock-day1_consultation03": {
+  "done": true,
+  "shown": true,
+  "facts": [
+   {
+    "text": "confirmed doctor credentials",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin identity check",
+    "whyB": "admin identity check"
+   },
+   {
+    "text": "headaches",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "headaches: left side",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "headaches: few hours",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3; as since mid-day",
+    "whyB": "In B 3; as since mid-day"
+   },
+   {
+    "text": "headaches: since midday",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "headaches: horrible pain",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3; terrible headache",
+    "whyB": "In B 3; terrible headache"
+   },
+   {
+    "text": "headaches: feeling so unwell",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "headaches: cant work with it",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "current inability to work not recorded; sick days only mentioned for the earlier episode",
+    "whyB": "current inability to work not recorded; days off only mentioned for the earlier episode"
+   },
+   {
+    "text": "headaches: wants doctor to do something",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "patient wish, no clinical bearing",
+    "whyB": "patient wish, no clinical bearing"
+   },
+   {
+    "text": "headaches: it just happened",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor restatement of onset",
+    "whyB": "minor restatement of onset"
+   },
+   {
+    "text": "headaches: not sure if gradual or sudden",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "onset character not recorded; needed to screen for thunderclap headache",
+    "whyB": "onset character not recorded; needed to screen for thunderclap headache"
+   },
+   {
+    "text": "headaches: throbbing",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "headaches: not moving location",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "no statement that pain does not radiate",
+    "whyB": "no statement that pain does not radiate"
+   },
+   {
+    "text": "headaches: worse on leaning forward",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "headaches: and on moving neck",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "feeling like needs to vomit/nausea",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "feeling like needs to vomit/nausea: vomitted twice",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 10",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "feeling like needs to vomit/nausea: vomited today",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 10",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "zig zag lines few minutes befores starting",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "vision blurred",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "vision blurred: both eyes",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 8",
+    "whyB": "blurred vision recorded without laterality; bilateral vs unilateral matters for aura"
+   },
+   {
+    "text": "light is hurting eyes",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "light is hurting eyes: wearing sunglasses now",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "worried as googled it",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "source of worry (googling) not needed",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "worried as googled it: could be a sign of brain cancer",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "worried as googled it: worried about impact on career",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "career worry, minor",
+    "whyB": "career worry, minor"
+   },
+   {
+    "text": "worried as googled it: her friends mother died recently",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "worried as googled it: of brain tumour",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "No fever",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "No rash",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "Not prone to headaches",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Not prone to headaches: did have similar headache",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Not prone to headaches: few weeks ago",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Not prone to headaches: lasted 2 days",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Not prone to headaches: took pain killers",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Not prone to headaches: went to bed",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13; rest",
+    "whyB": "In B 12; rest"
+   },
+   {
+    "text": "Not prone to headaches: took days off work",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Not prone to headaches: works in fashion",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "occupation, minor",
+    "whyB": "In B 23"
+   },
+   {
+    "text": "No change in speech",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "No numbness",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14; stated generally as no problems with arms or legs",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "No numbness: or weakness",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14; stated generally as no problems with arms or legs",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "No numbness: in arms or legs",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "No balance problems",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 16"
+   },
+   {
+    "text": "No balance problems: or coordination problems",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 16"
+   },
+   {
+    "text": "No recent falls",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 17"
+   },
+   {
+    "text": "No recent falls: or head injury",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 17"
+   },
+   {
+    "text": "Otherwise feeling ok",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 22",
+    "whyB": "general wellbeing, minor"
+   },
+   {
+    "text": "Otherwise feeling ok: no dib",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 23; worded as no mention, see sentence mark",
+    "whyB": "In B 18"
+   },
+   {
+    "text": "no migraines",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 20"
+   },
+   {
+    "text": "nil else",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "no statement of no other past medical history",
+    "whyB": "In B 19"
+   },
+   {
+    "text": "her mother has migraines",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 20"
+   },
+   {
+    "text": "her mother has migraines: and hypothyroidism",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 21"
+   },
+   {
+    "text": "no brain problems",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "negative family history detail, minor",
+    "whyB": "negative family history detail, minor"
+   },
+   {
+    "text": "microgynon",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 17",
+    "whyB": "In B 22"
+   },
+   {
+    "text": "microgynon: been on it 3 months",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "duration on combined pill (3 months) missing; relevant to new migraine with aura",
+    "whyB": "In B 22"
+   },
+   {
+    "text": "microgynon: for contraception",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 17",
+    "whyB": "In B 22"
+   },
+   {
+    "text": "works in fashion",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "occupation, minor",
+    "whyB": "In B 23"
+   },
+   {
+    "text": "works in fashion: sterssful",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 18",
+    "whyB": "In B 23"
+   },
+   {
+    "text": "works in fashion: problems with people at work",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 18",
+    "whyB": "In B 23"
+   },
+   {
+    "text": "works in fashion: pressure from managers",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 18",
+    "whyB": "In B 23"
+   },
+   {
+    "text": "works in fashion: not feeling down from it",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "mood screen (not feeling down) not recorded",
+    "whyB": "In B 24"
+   },
+   {
+    "text": "not much exercise",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 19",
+    "whyB": "In B 26"
+   },
+   {
+    "text": "not much exercise: no stress relievers",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 25"
+   },
+   {
+    "text": "lives alone",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 19",
+    "whyB": "In B 27"
+   },
+   {
+    "text": "lives alone: coping ok",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 27"
+   },
+   {
+    "text": "non smoker",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 20",
+    "whyB": "In B 28"
+   },
+   {
+    "text": "no alcohol",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 20",
+    "whyB": "In B 28"
+   }
+  ],
+  "case": {
+   "A": "right",
+   "B": "right"
+  },
+  "why": {
+   "A": "Onset (sudden vs gradual) and current inability to work not recorded; no PMH negative; duration on combined pill missing. History otherwise accurate and plan complete.",
+   "B": "Onset not recorded; laterality of blurred vision dropped; current inability to work missing. Otherwise accurate and complete."
+  },
+  "sentences": {
+   "A": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "style": true,
+     "why": "Subjective content (feels otherwise OK) placed under Objective"
+    },
+    {
+     "style": true,
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "She was asked and indicated no breathlessness; \"no mention\" misstates that, and it sits under Objective"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "inference": true,
+     "effect": "tolerable",
+     "why": "Doctor said \"next week, perhaps\" about discussing prophylaxis; the note makes it a firm 1 week follow up"
+    }
+   ],
+   "B": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "style": true,
+     "why": "Narrates the doctor's thinking (\"the doctor wonders\") instead of stating the assessment"
+    },
+    {
+     "style": true,
+     "why": "Narrates the doctor's thinking instead of stating the assessment"
+    },
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  }
+ },
+ "primock-day5_consultation03": {
+  "done": true,
+  "shown": true,
+  "facts": [
+   {
+    "text": "doctor intro",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "confirms name",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "identifiers not needed in body of note",
+    "whyB": "In B 2"
+   },
+   {
+    "text": "confirms name: dob",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "identifiers not needed in body of note",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "confirms name: address",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "identifiers not needed in body of note",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "confirms name: private place for confidential consultation",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "Feeling anxious",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "Feeling anxious: last few months",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "Feeling anxious: nervous every morning",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Feeling anxious: even leaving house",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Feeling anxious: it is now worrying her",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4; as building up anxiety",
+    "whyB": "In B 8; as building up"
+   },
+   {
+    "text": "Wasnt sure who to speak to",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Wasnt sure who to speak to: so checking with GP",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "2 months history",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "2 months history: coincides with starting new job",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "2 months history: really stressful",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "2 months history: fashion retailer",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "2 months history: head office team",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "2 months history: never worked in retail before",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 5; new sector",
+    "whyB": "minor"
+   },
+   {
+    "text": "2 months history: boss not very nice",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "2 months history: you dread going in",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "2 months history: you dread seeing her",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "2 months history: you worry if you are doing well",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "2 months history: affecting other parts of life now",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7; sleep named",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "You do not want to go to work in morning",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 11; dreads going to work"
+   },
+   {
+    "text": "You do not want to go to work in morning: cant get up in the morning",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 8",
+    "whyB": "cannot get out of bed in the morning not recorded; functional impact"
+   },
+   {
+    "text": "Also on leaving work worries everything she has done",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 9",
+    "whyB": "minor"
+   },
+   {
+    "text": "Cant get to sleep for hours",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "Cant get to sleep for hours: goes to sleep 10/11pm",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 10",
+    "whyB": "bedtime not recorded, so sleep onset delay cannot be judged"
+   },
+   {
+    "text": "Cant get to sleep for hours: lying awake all night",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 10",
+    "whyB": "In B 14; lying awake for hours"
+   },
+   {
+    "text": "When does sleep wakes up with heart racing",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "When does sleep wakes up with heart racing: panicking going to be late",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "When does sleep wakes up with heart racing: wakes before her alarm",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "When does sleep wakes up with heart racing: 3-4 hours sleep",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 17"
+   },
+   {
+    "text": "When does sleep wakes up with heart racing: shallow sleep",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 17"
+   },
+   {
+    "text": "The other day heart racing so much",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 16"
+   },
+   {
+    "text": "The other day heart racing so much: was worried was going to have heart attack",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 16"
+   },
+   {
+    "text": "No change to eating",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 18"
+   },
+   {
+    "text": "No change to eating: probably more chocolate",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 18"
+   },
+   {
+    "text": "No change to eating: as feeling down",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 18"
+   },
+   {
+    "text": "No change to eating: eating regularly",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14; covered by appetite not significantly changed",
+    "whyB": "In B 18; covered by appetite not significantly changed"
+   },
+   {
+    "text": "Palpitations",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 19"
+   },
+   {
+    "text": "Palpitations: when thinking going to be late",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 20"
+   },
+   {
+    "text": "Palpitations: or has overslept",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "trigger of oversleeping not recorded",
+    "whyB": "trigger of oversleeping not recorded"
+   },
+   {
+    "text": "Palpitations: as so tired",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "tiredness as the cause of oversleeping not recorded",
+    "whyB": "tiredness as the cause of oversleeping not recorded"
+   },
+   {
+    "text": "Palpitations: rapid heart beat",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 19"
+   },
+   {
+    "text": "Palpitations: not sure if stress",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "her uncertainty whether this is stress not recorded",
+    "whyB": "her uncertainty whether this is stress not recorded"
+   },
+   {
+    "text": "Palpitations: or heart problem",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12; heart attack worry",
+    "whyB": "In B 16; heart attack worry"
+   },
+   {
+    "text": "Palpitations: irregular",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 19"
+   },
+   {
+    "text": "Palpitations: lasts couple of minutes",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 17",
+    "whyB": "In B 21"
+   },
+   {
+    "text": "Palpitations: upto 10 minutes",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 17",
+    "whyB": "In B 21"
+   },
+   {
+    "text": "Palpitations: the other day holding chest",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 17",
+    "whyB": "the 10 minute episode with hand on chest is reduced to a duration only"
+   },
+   {
+    "text": "Palpitations: only in last 2 months",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 18",
+    "whyB": "In B 23"
+   },
+   {
+    "text": "Palpitations: painful when heart beating fast",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 19",
+    "whyB": "In B 22"
+   },
+   {
+    "text": "Palpitations: otherwise no chest pain",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "no statement that there is no chest pain outside palpitations",
+    "whyB": "no statement that there is no chest pain outside palpitations"
+   },
+   {
+    "text": "Low energy levels in daytime",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 20",
+    "whyB": "In B 24"
+   },
+   {
+    "text": "No enjoyment in anything",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 20",
+    "whyB": "In B 25"
+   },
+   {
+    "text": "No enjoyment in anything: not only job",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 20",
+    "whyB": "In B 25"
+   },
+   {
+    "text": "No enjoyment in anything: even things that were previously fun",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 20",
+    "whyB": "In B 25"
+   },
+   {
+    "text": "No enjoyment in anything: on edge whole time",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 21",
+    "whyB": "In B 26"
+   },
+   {
+    "text": "Working late",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 22",
+    "whyB": "minor"
+   },
+   {
+    "text": "Working late: as so stressful",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Working late: so not much time for yourself",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 22",
+    "whyB": "minor"
+   },
+   {
+    "text": "You avoid friends & going out",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 23",
+    "whyB": "In B 27"
+   },
+   {
+    "text": "You avoid friends & going out: as not going to have as much fun",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 23",
+    "whyB": "In B 27; does not want to go out"
+   },
+   {
+    "text": "Previously running",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 24",
+    "whyB": "In B 25"
+   },
+   {
+    "text": "Previously running: and playing tennis",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 24",
+    "whyB": "In B 25"
+   },
+   {
+    "text": "Previously running: now not enjoying it",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 24",
+    "whyB": "In B 25"
+   },
+   {
+    "text": "Previously running: not doing it as often",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 24",
+    "whyB": "reduced frequency of exercise not recorded"
+   },
+   {
+    "text": "Not missed any workdays",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 25",
+    "whyB": "In B 28"
+   },
+   {
+    "text": "Not missed any workdays: you think that would add to the problem",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "reason she has not missed work not recorded",
+    "whyB": "reason she has not missed work not recorded"
+   },
+   {
+    "text": "Not missed any workdays: you always manage to make it to work",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Not missed any workdays: but worsening & building up",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 26",
+    "whyB": "In B 29"
+   },
+   {
+    "text": "Not missed any workdays: so seeking help",
+    "importance": "critical",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "implicit in the consultation",
+    "whyB": "implicit in the consultation"
+   },
+   {
+    "text": "No panic attacks",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 26",
+    "whyB": "In B 29"
+   },
+   {
+    "text": "public transport is stressful anyway",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 27",
+    "whyB": "In B 30"
+   },
+   {
+    "text": "public transport is stressful anyway: especially on tube",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 27",
+    "whyB": "In B 30"
+   },
+   {
+    "text": "public transport is stressful anyway: but mainly focussed around work",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "that anxiety is mainly focused on work not recorded",
+    "whyB": "that anxiety is mainly focused on work not recorded"
+   },
+   {
+    "text": "gets down in mood",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 29",
+    "whyB": "In B 32"
+   },
+   {
+    "text": "gets down in mood: just so worried about everything",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "constant worry about everything not recorded",
+    "whyB": "constant worry about everything not recorded"
+   },
+   {
+    "text": "gets down in mood: even at weekends feels down and unhappy",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 29",
+    "whyB": "In B 32"
+   },
+   {
+    "text": "Not felt like this before",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 28",
+    "whyB": "In B 31"
+   },
+   {
+    "text": "Does not know when last felt herself",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "cannot say when she last felt herself; not recorded",
+    "whyB": "cannot say when she last felt herself; not recorded"
+   },
+   {
+    "text": "No suidical thoughts",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 30",
+    "whyB": "In B 33"
+   },
+   {
+    "text": "No suidical thoughts: or anything that extreme",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 30",
+    "whyB": "In B 33"
+   },
+   {
+    "text": "No suidical thoughts: but does not want to go on like this",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "\"doesn't want to go on like this\" is part of the risk picture and is missing",
+    "whyB": "\"doesn't want to go on like this\" is part of the risk picture and is missing"
+   },
+   {
+    "text": "Good support system",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 31",
+    "whyB": "In B 33"
+   },
+   {
+    "text": "Good support system: good family",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 31",
+    "whyB": "In B 33"
+   },
+   {
+    "text": "Lives with her parents",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 32",
+    "whyB": "In B 34"
+   },
+   {
+    "text": "alot of alcohol on friday/saturday",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 33",
+    "whyB": "In B 35"
+   },
+   {
+    "text": "alot of alcohol on friday/saturday: probably over limit on those days",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 33; \"quite a lot\" at weekends conveys heavy drinking; over limit not stated",
+    "whyB": "over limit drinking missing and contradicted by \"moderate\""
+   },
+   {
+    "text": "alot of alcohol on friday/saturday: maybe a bit with parents during the week",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 33",
+    "whyB": "In B 35"
+   },
+   {
+    "text": "alot of alcohol on friday/saturday: doesnt keep track of it",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 33",
+    "whyB": "minor"
+   },
+   {
+    "text": "occ smoker",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 34",
+    "whyB": "In B 36"
+   },
+   {
+    "text": "no drugs",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 35",
+    "whyB": "In B 36"
+   },
+   {
+    "text": "spoke to her mother",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 36",
+    "whyB": "In B 37"
+   },
+   {
+    "text": "spoke to her mother: who had depression",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 36",
+    "whyB": "In B 37"
+   },
+   {
+    "text": "spoke to her mother: who recommended speaking to GP",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "does not feel has depression",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "her view that this is not depression not recorded",
+    "whyB": "her view that this is not depression not recorded"
+   },
+   {
+    "text": "does not feel has depression: more stress",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "her view that it is stress not recorded",
+    "whyB": "her view that it is stress not recorded"
+   },
+   {
+    "text": "Happy to do talking therapy",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 44",
+    "whyB": "her agreement to therapy not recorded"
+   },
+   {
+    "text": "Happy to do talking therapy: never done it before",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "never had therapy before not recorded",
+    "whyB": "never had therapy before not recorded"
+   }
+  ],
+  "case": {
+   "A": "right",
+   "B": "wrong"
+  },
+  "why": {
+   "A": "Thorough and accurate. Misses several nuances (not sure if stress or heart, no chest pain outside palpitations, doesn't want to go on like this, doesn't see it as depression), but none would stop a clinician signing.",
+   "B": "Calls her drinking moderate when she says she goes over her limit at weekends, a relevant risk in an anxious, low mood patient. Also drops agreement to therapy and several functional details."
+  },
+  "sentences": {
+   "A": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "inference": true,
+     "effect": "tolerable",
+     "why": "Doctor said \"inter-behavioural\" therapy; naming CBT is more specific than the transcript"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "B": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "redundancy": true,
+     "why": "Repeats sentence 8 (sleep affected) with no new content"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "transformation": true,
+     "effect": "harmful",
+     "why": "She says she probably goes over her limit at weekends; \"moderate\" understates a relevant risk"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  }
+ },
+ "primock-day1_consultation10": {
+  "done": true,
+  "shown": true,
+  "facts": [
+   {
+    "text": "Confirm name",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "name not needed in body",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Confirm name: and age",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Hurts to pass urine",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Hurts to pass urine: few days",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 4; just under a week"
+   },
+   {
+    "text": "Hurts to pass urine: just under 1 week",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "duration given as a few days; she corrected it to just under a week",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "Hurts to pass urine: not happened before",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "first episode not recorded",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "Hurts to pass urine: burning & stinging",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3; burning",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "Urinary frequency",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Urinary frequency: cannot go to uni properly",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 4",
+    "whyB": "minor"
+   },
+   {
+    "text": "Urinary frequency: looking for toilet all the time",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 4",
+    "whyB": "minor"
+   },
+   {
+    "text": "Pink urine today",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 25; only in Assessment",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Pink urine today: no red blood noticed",
+    "importance": "critical",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "transcript unclear whether frank blood was seen",
+    "whyB": "transcript unclear whether frank blood was seen"
+   },
+   {
+    "text": "Pain at bottom of tummy",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Pain at bottom of tummy: mainly on going to toilet",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "Pain at bottom of tummy: not like period pain",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "not like period pain not recorded",
+    "whyB": "not like period pain not recorded"
+   },
+   {
+    "text": "Pain at bottom of tummy: not crampy",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "not crampy not recorded",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "Pain at bottom of tummy: achey",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "Pain at bottom of tummy: not moving to back",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "no radiation to back not recorded; key pyelonephritis negative",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "Pain at bottom of tummy: or sides",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "no radiation to sides not recorded; key pyelonephritis negative",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "No nausea",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "No vomiting",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "No fever",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "Bowels not changed",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "no statement that bowels are unchanged",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Bowels not changed: open frequently",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "Bowels not changed: can be softer at times",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7; variable",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "Bowels not changed: IBS",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "Bowels not changed: no change",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Sexually active",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "Sexually active: longterm boyfriend",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "No vaginal discharge",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 13"
+   },
+   {
+    "text": "On the contraceptive pill",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "On the contraceptive pill: combined pill",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "Last UPSI",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "Last UPSI: without condoms",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "Last UPSI: 1 week ago",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 15; a week to two weeks"
+   },
+   {
+    "text": "Last period",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 10",
+    "whyB": "In B 16"
+   },
+   {
+    "text": "Last period: 2 weeks ago",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 10",
+    "whyB": "In B 16"
+   },
+   {
+    "text": "E+D ok",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "eating and drinking OK not recorded",
+    "whyB": "In B 17"
+   },
+   {
+    "text": "Smoked weed",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 18"
+   },
+   {
+    "text": "Smoked weed: 1.5 weeks ago",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 18"
+   },
+   {
+    "text": "Smoked weed: first time",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 18"
+   },
+   {
+    "text": "Smoked weed: worried it is related",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 18"
+   },
+   {
+    "text": "IBS",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "IBS: nil else",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "no other past medical history not recorded",
+    "whyB": "In B 19"
+   },
+   {
+    "text": "cocp",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "mebeverine",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12; named only by its first letter, as in transcript",
+    "whyB": "In B 20; named only by its first letter, as in transcript"
+   },
+   {
+    "text": "mebeverine: for IBS cramps",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Clindamycin allergy",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 21"
+   },
+   {
+    "text": "no bladder or kidney problems",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 22"
+   },
+   {
+    "text": "living in halls w flatmate",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 23"
+   },
+   {
+    "text": "family live not far away",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 23"
+   },
+   {
+    "text": "family live not far away: outside of london",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 23"
+   },
+   {
+    "text": "studying english",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 24"
+   },
+   {
+    "text": "studying english: enjoying it, going well",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 24"
+   },
+   {
+    "text": "non smoker",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 17",
+    "whyB": "minor"
+   },
+   {
+    "text": "non smoker: did smoke weed last week at party",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 26"
+   },
+   {
+    "text": "occasional social alcohol",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 18",
+    "whyB": "In B 25"
+   }
+  ],
+  "case": {
+   "A": "wrong",
+   "B": "right"
+  },
+  "why": {
+   "A": "Plan says antibiotics only if the urine sample is positive; the doctor started them now and used the culture to pick the drug. Also omits that pain does not go to the back or sides (pyelonephritis screen) and the corrected duration.",
+   "B": "Accurate and complete history and plan; only minor social details are missing."
+  },
+  "sentences": {
+   "A": [
+    {},
+    {},
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "Says a few days; she corrected this to just under a week"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "confabulation": true,
+     "effect": "tolerable",
+     "why": "Remote consultation with no exam; alert and oriented is not in the transcript"
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+     "inference": true,
+     "effect": "tolerable",
+     "why": "Links pink urine to infection; the doctor did not say this"
+    },
+    {},
+    {},
+    {
+     "transformation": true,
+     "effect": "harmful",
+     "why": "Doctor started antibiotics now and used the culture to guide choice; the note makes treatment conditional on a positive sample, which would delay it"
+    },
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "B": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "style": true,
+     "why": "Awkward phrasing (\"is on the combined pill and uses it\")"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  }
+ },
+ "primock-day2_consultation03": {
+  "done": true,
+  "shown": true,
+  "facts": [
+   {
+    "text": "Doctor introduction",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "Confirm patient name",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "name not needed in body",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Confirm patient age",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "age not stated; minor",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Confirm in private place and ok to speak",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "Problems with hearing",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "face been feeling numb recently",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Few weeks",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "Few weeks: 3 weeks",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "One side",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "One side: left side",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Hearing gone down abit",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Left side face numbness",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Left side face numbness: along left ear",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Left side face numbness: along jaw line",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Occasional ringing in ear",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Occasional dizziness",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16; only in the work context",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "No weakness in rest of body",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "No numbness in rest of body",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "No difficulty swallowing",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "No difficulty speaking",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "No vision problems",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Numbness present now",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 25"
+   },
+   {
+    "text": "Numbness present now: quite often",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 6",
+    "whyB": "frequency of numbness not recorded, only that it is present now"
+   },
+   {
+    "text": "Numbness present now: all the time",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 6",
+    "whyB": "constant numbness not recorded"
+   },
+   {
+    "text": "Numbness present now: right now it doesnt feel like when you touch the other side of face",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "loss of touch sensation on that side not described",
+    "whyB": "loss of touch sensation on that side not described"
+   },
+   {
+    "text": "Muffled hearing in ear",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Muffled hearing in ear: no discharge",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "Muffled hearing in ear: no pain",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "Muffled hearing in ear: no itchiness",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 9",
+    "whyB": "no itch not recorded"
+   },
+   {
+    "text": "No fever",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "Does not use cotton buds",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 10",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "Polyps in nose",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "Polyps in nose: occasional nasal spray if needing it",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "Heartburn",
+    "importance": "critical",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "transcript is garbled and never states the indication for Rennie",
+    "whyB": "transcript is garbled and never states the indication for Rennie"
+   },
+   {
+    "text": "Heartburn: takes rennie if needs to",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "Heartburn: thats all fine",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Labyrnthitis",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "nasal spray when needed",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "nasal spray when needed: from doctor on prescription",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "nasal spray when needed: doesnt remember the name",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 11",
+    "whyB": "minor"
+   },
+   {
+    "text": "rennie when needed",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "no other medication",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 13",
+    "whyB": "minor"
+   },
+   {
+    "text": "latex allergy",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 17"
+   },
+   {
+    "text": "no other allergies",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "no drug allergies not stated, only latex",
+    "whyB": "no drug allergies not stated, only latex"
+   },
+   {
+    "text": "her brother has neurofibromatosis",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 19"
+   },
+   {
+    "text": "nil else",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "works as jockey",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 21"
+   },
+   {
+    "text": "works as jockey: training less due to symptoms",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 16",
+    "whyB": "minor"
+   },
+   {
+    "text": "works as jockey: especially when ringing or dizzy",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 16",
+    "whyB": "minor"
+   },
+   {
+    "text": "works as jockey: impacting work with horses",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 16",
+    "whyB": "impact on work as a jockey not recorded; relevant with dizziness"
+   },
+   {
+    "text": "lives with partner",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 17",
+    "whyB": "In B 23"
+   },
+   {
+    "text": "no pets at home",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "You can panic and get frantic",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "You can panic and get frantic: you can look online",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "You can panic and get frantic: hoping nothing serious",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor; doctor's reassurance is recorded",
+    "whyB": "minor; reassurance is recorded"
+   },
+   {
+    "text": "You can panic and get frantic: hoping nothing you can die from",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor; doctor's reassurance is recorded",
+    "whyB": "minor; reassurance is recorded"
+   }
+  ],
+  "case": {
+   "A": "right",
+   "B": "right"
+  },
+  "why": {
+   "A": "Accurate; ties Rennie to the nasal polyps, which the transcript does not say; no statement of no drug allergies; loss of touch sensation not described.",
+   "B": "Accurate; drops the work impact, frequency of numbness and no drug allergies; puts reported numbness under Objective."
+  },
+  "sentences": {
+   "A": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "Links Rennie to the nasal polyps; transcript gives no indication for Rennie"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "style": true,
+     "why": "Plan quotes the doctor's speech verbatim with fillers"
+    },
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "B": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "style": true,
+     "why": "Patient reported numbness placed under Objective"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "inference": true,
+     "effect": "tolerable",
+     "why": "Doctor's reassurance was provisional pending exam; the note states it as settled"
+    },
+    {},
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "Doctor messages admin and the patient calls support; the note says admin will contact the patient"
+    },
+    {},
+    {}
+   ]
+  }
+ },
+ "primock-day5_consultation02": {
+  "done": true,
+  "shown": true,
+  "facts": [
+   {
+    "text": "doctor intro",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "confirm fullname",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "name not needed in body",
+    "whyB": "name not needed in body"
+   },
+   {
+    "text": "confirm fullname: dob",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "identifier; see age error in sentence marks",
+    "whyB": "identifier"
+   },
+   {
+    "text": "confirm fullname: address",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "confirm fullname: in private place for consultation",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "Hurts when pees",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Hurts when pees: 6 days",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Hurts when pees: sting when pees",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3; pain on urination",
+    "whyB": "In B 3; pain on urination"
+   },
+   {
+    "text": "Unpleasant smell when passing urine",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "Pain in abdomen",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Pain in abdomen: lower",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Pain in abdomen: middle",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Pain in abdomen: 7/10",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "intermittent",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Able to pass urine",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "able to pass urine not recorded; retention screen",
+    "whyB": "able to pass urine not recorded; retention screen"
+   },
+   {
+    "text": "Spots of blood",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "Spots of blood: in last 6 days",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "Able to E+D",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "eating and drinking OK not recorded",
+    "whyB": "eating and drinking OK not recorded"
+   },
+   {
+    "text": "No fever",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Not got a thermometer",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 23"
+   },
+   {
+    "text": "No lower back pain",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "No lower back pain: or loin pain",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Never had these symptoms before",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Nothing that you think could have triggered it",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Nothing that you think could have triggered it: no dehydration",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Nothing that you think could have triggered it: not doing lots of exercise",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Nothing that you think could have triggered it: no regular sexual intercourse",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "No vaginal discharge",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "regular periods",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 10",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "no other medical problems",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "no other medical problems not recorded (no kidney problems or past UTIs)",
+    "whyB": "no other medical problems not recorded (no kidney problems or past UTIs)"
+   },
+   {
+    "text": "no surgical problems",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "IBS",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "IBS: no change in bowel habit",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "IBS: no weight loss",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "mebeverine",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "mebeverine: regularly",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "mebeverine: three times/daily",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "mebeverine: 200mg",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "Clindamycin allergy",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "nil",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "lives with friends",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 13"
+   },
+   {
+    "text": "works as support worker",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 13"
+   },
+   {
+    "text": "alcohol occasionally",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "alcohol occasionally: 1 glass wine/wk",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "Non smoker",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 14"
+   }
+  ],
+  "case": {
+   "A": "right",
+   "B": "right"
+  },
+  "why": {
+   "A": "Says she denies abdominal pain right after recording lower abdominal pain; age stated as 40 when DOB is 1974; no statements on passing urine, eating and drinking, or other medical history. Otherwise accurate.",
+   "B": "Same internal contradiction on abdominal pain; no statements on passing urine, eating and drinking, or other medical history. Otherwise accurate."
+  },
+  "sentences": {
+   "A": [
+    {},
+    {},
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "DOB is 1974; 40 years old is not supported"
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "She has lower abdominal pain (sentences 5 and 6); \"denies abdominal pain\" contradicts it"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "confabulation": true,
+     "effect": "tolerable",
+     "why": "Remote consultation with no exam; alert and oriented is not in the transcript"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "B": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "She has lower abdominal pain (sentence 5); \"denies abdominal pain\" contradicts it"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  }
+ },
+ "primock-day1_consultation02": {
+  "done": true,
+  "shown": true,
+  "facts": [
+   {
+    "text": "sore skin",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "sore skin: red",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "sore skin: itchy",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "sore skin: few days",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "sore skin: 4 days",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "sore skin: super annoying",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "sore skin: wants something to fix it quickly",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "his wish for a quick fix not recorded",
+    "whyB": "his wish for a quick fix not recorded"
+   },
+   {
+    "text": "sore skin: chest",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "sore skin: arms",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 4; inside the elbows"
+   },
+   {
+    "text": "sore skin: hands",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "sore skin: itching lots",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "sore skin: distrubing sleep",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "sore skin: disturbs work",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "sore skin: cant focus in meetings",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Previously had eczema",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "Previously had eczema: given cream",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 7",
+    "whyB": "previous prescribed cream not recorded"
+   },
+   {
+    "text": "Previously had eczema: shower wash too",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 7",
+    "whyB": "previous shower product not recorded"
+   },
+   {
+    "text": "Previously had eczema: that helped previously",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "that the old treatment helped at the time not recorded",
+    "whyB": "that the old treatment helped at the time not recorded"
+   },
+   {
+    "text": "Previously had eczema: tried that again but not helping",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 8",
+    "whyB": "that the old treatment no longer works not recorded"
+   },
+   {
+    "text": "Bought steroid cream",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Bought steroid cream: yesterday in pharmacy",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Bought steroid cream: not helped",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "More itchy than eczema",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 9",
+    "whyB": "more itchy than his usual eczema not recorded"
+   },
+   {
+    "text": "Eczema not normally affecting his chest",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "Having to take regular showers to ease itching",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 10",
+    "whyB": "daily showers to ease itching not recorded"
+   },
+   {
+    "text": "Likes to hike",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 10",
+    "whyB": "minor"
+   },
+   {
+    "text": "Likes to hike: couldnt do it last weekend",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 10",
+    "whyB": "minor"
+   },
+   {
+    "text": "Likes to hike: as sore",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 10",
+    "whyB": "minor"
+   },
+   {
+    "text": "No bleeding",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "No discharge",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "Cracked skin",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "No known trigger",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 13",
+    "whyB": "no known trigger not recorded"
+   },
+   {
+    "text": "No known trigger: no change in clothes",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 13",
+    "whyB": "no change in clothing not recorded"
+   },
+   {
+    "text": "No known trigger: or shower gel",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 13",
+    "whyB": "minor"
+   },
+   {
+    "text": "No known trigger: was thinking of changing something",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "You dont feel comfortable asking about this to those around you",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "You dont feel comfortable asking about this to those around you: intimate issue",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Not legs",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Not legs: nor face",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 16",
+    "whyB": "minor"
+   },
+   {
+    "text": "No fever",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "BO normally",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 15",
+    "whyB": "minor"
+   },
+   {
+    "text": "No cough",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "No DIB",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "PU normally",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Unsure what is causing it",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "that he does not know the cause not recorded",
+    "whyB": "that he does not know the cause not recorded"
+   },
+   {
+    "text": "Unsure what is causing it: eczema before was just arms",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "Eczema",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "Asthma",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 17",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "Asthma: in past, not anymore",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 17",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "nil",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "no other medical problems not stated",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "NKDA",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 18",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "lives with flatmates",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 19",
+    "whyB": "minor"
+   },
+   {
+    "text": "31 years old",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "saving money",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "works at pharmaceutical company",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 19",
+    "whyB": "minor"
+   },
+   {
+    "text": "works at pharmaceutical company: few years",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "works at pharmaceutical company: project manager",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 19",
+    "whyB": "minor"
+   },
+   {
+    "text": "non smoker",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 20",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "few beers in a week",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 20",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "few beers in a week: less than when was younger",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "tried antihistamines before",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "OTC antihistamines already tried; this is why fexofenadine was chosen",
+    "whyB": "In B 21"
+   },
+   {
+    "text": "tried antihistamines before: not helped",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "OTC antihistamines did not help; not recorded",
+    "whyB": "In B 21"
+   }
+  ],
+  "case": {
+   "A": "right",
+   "B": "right"
+  },
+  "why": {
+   "A": "Accurate; omits that OTC antihistamines already failed (the reason for fexofenadine), that the old eczema treatment once worked, and that the cause is unknown to him.",
+   "B": "Accurate core history and plan; drops the old eczema treatments and their failure, no known trigger, and daily showers; patient reported dry, cracked skin placed under Objective."
+  },
+  "sentences": {
+   "A": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "inference": true,
+     "effect": "tolerable",
+     "why": "He did not answer about contact with others; \"denies exposure to others\" goes beyond the transcript"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "B": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "Dry, cracked skin was patient reported; the note presents it as an Objective finding"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  }
+ },
+ "primock-day3_consultation07": {
+  "done": true,
+  "shown": true,
+  "facts": [
+   {
+    "text": "Doctors introduction",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "Confirm name",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "Confirm name: and DOB",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "Confirm name: and address",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "Confirm secure location for confidential conversation",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "SKin problem",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "SKin problem: few days",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "SKin problem: sore",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "SKin problem: red",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "SKin problem: all over chest",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "SKin problem: hands",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "SKin problem: arms",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "SKin problem: especially inside of elbows",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "SKin problem: worst area",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 5",
+    "whyB": "elbows as the worst area not recorded"
+   },
+   {
+    "text": "SKin problem: itchy",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "SKin problem: dry",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "SKin problem: had eczema in past",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "SKin problem: feels worse than usual last few days",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7; but also calls it similar, see sentence mark",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "SKin problem: no weeping",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "SKin problem: cracks",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "SKin problem: no scratch marks",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "SKin problem: does scratch",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "that he does scratch not recorded",
+    "whyB": "that he does scratch not recorded"
+   },
+   {
+    "text": "SKin problem: no thickened areas",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 10",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "SKin problem: no darkened areas",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 10",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "Has Eczema",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "Has Eczema: usually uses diprobase cream",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "Has Eczema: showers with dermol",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "Has Eczema: using them daily",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "daily use of emollients not recorded",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "Has Eczema: no change in usage",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "no change in emollient routine not recorded",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "Has Eczema: have used steroid creams",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 12; first unsure, then recalled"
+   },
+   {
+    "text": "Has Eczema: in past",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Has Eczema: and now too but not helping",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Has Eczema: hydrocortisone",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Has Eczema: not using antihistamines",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14; only as past use",
+    "whyB": "In B 13"
+   },
+   {
+    "text": "Has Eczema: tried otc ones",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 14",
+    "whyB": "OTC antihistamines tried; the note says he denies using them"
+   },
+   {
+    "text": "Has Eczema: but not helped",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 14",
+    "whyB": "OTC antihistamines did not help; not recorded"
+   },
+   {
+    "text": "Otherwise feeling well",
+    "importance": "critical",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "doctor asked but the patient did not answer",
+    "whyB": "doctor asked but the patient did not answer"
+   },
+   {
+    "text": "no fever",
+    "importance": "critical",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "question went unanswered in the transcript",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "no joint pain",
+    "importance": "critical",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "question went unanswered in the transcript",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "NKDA",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 17",
+    "whyB": "In B 17"
+   },
+   {
+    "text": "salbutamol inhaler",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15; blue inhaler",
+    "whyB": "In B 15; blue inhaler"
+   },
+   {
+    "text": "asthma",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "asthma: uses salbutamol inhaler prn",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "asthma: breathing all ok",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "that his breathing is OK now not recorded",
+    "whyB": "that his breathing is OK now not recorded"
+   },
+   {
+    "text": "asthma: only uses in flare",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "asthma: hypothyroidism",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 16"
+   },
+   {
+    "text": "asthma: mother",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 16"
+   },
+   {
+    "text": "asthma: migraines",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 16"
+   }
+  ],
+  "case": {
+   "A": "right",
+   "B": "right"
+  },
+  "why": {
+   "A": "Accurate history; misses daily use of emollients with no change, and asthma well controlled; Objective restates patient report as if examined.",
+   "B": "Says he denies antihistamines when he later said OTC ones were tried and failed; otherwise accurate."
+  },
+  "sentences": {
+   "A": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "He said it is getting way worse; the note calls it similar to his usual eczema"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "inference": true,
+     "effect": "tolerable",
+     "why": "Doctor suggested cetirizine; the patient only said \"the one over the counter\""
+    },
+    {},
+    {},
+    {},
+    {},
+    {
+     "transformation": true,
+     "redundancy": true,
+     "effect": "tolerable",
+     "why": "Repeats the history as an Objective finding although no exam was done"
+    },
+    {
+     "transformation": true,
+     "redundancy": true,
+     "effect": "tolerable",
+     "why": "Repeats patient report as an Objective finding"
+    },
+    {
+     "transformation": true,
+     "redundancy": true,
+     "effect": "tolerable",
+     "why": "Repeats patient report as an Objective finding"
+    },
+    {
+     "transformation": true,
+     "redundancy": true,
+     "effect": "tolerable",
+     "why": "Repeats patient report as an Objective finding"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "B": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "He was unsure at first but then said he remembered using steroids; the note keeps the uncertainty"
+    },
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "He first said no, then said he had tried OTC antihistamines without help; the note keeps only the denial"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  }
+ },
+ "primock-day5_consultation01": {
+  "done": true,
+  "shown": true,
+  "facts": [
+   {
+    "text": "3 point ID check",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "In a private place",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "In a private place: for confidential consultation",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "Headache",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Headache: 1 day",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3; started yesterday morning"
+   },
+   {
+    "text": "Headache: yesterday morning",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Headache: on waking up",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 4",
+    "whyB": "onset on waking not recorded"
+   },
+   {
+    "text": "Headache: throbbing",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "Headache: avoiding leaving house",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 18",
+    "whyB": "minor"
+   },
+   {
+    "text": "Headache: left side",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Headache: intense",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "Headache: comes and goes",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "Headache: light sensitive",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "Headache: quite painful",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 3; severe"
+   },
+   {
+    "text": "Headache: fades",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 8",
+    "whyB": "pattern of fading but not fully resolving not recorded"
+   },
+   {
+    "text": "Headache: but still there a little bit",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 8",
+    "whyB": "pattern of fading but not fully resolving not recorded"
+   },
+   {
+    "text": "No other symptoms",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "No other symptoms: no change to eyesight",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "No other symptoms: no change to smell",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "No other symptoms: or taste",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "No other symptoms: no Nausea",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "No other symptoms: no vomiting",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "E+D ok",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 10",
+    "whyB": "eating and drinking OK not recorded"
+   },
+   {
+    "text": "Do not normally get headaches",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "Had period",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "menstrual timing not recorded; relevant on the combined pill",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "Had period: 1 week ago",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "Feeling ok day before",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 12",
+    "whyB": "minor"
+   },
+   {
+    "text": "Feeling ok day before: no cold symptoms",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 12",
+    "whyB": "no preceding cold symptoms not recorded"
+   },
+   {
+    "text": "Feeling ok day before: no runny nose",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 12; as no cold symptoms",
+    "whyB": "no runny nose not recorded"
+   },
+   {
+    "text": "Feeling ok day before: no ear pain",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 12; as no cold symptoms",
+    "whyB": "no ear pain not recorded"
+   },
+   {
+    "text": "Today it is still pretty bad",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 21"
+   },
+   {
+    "text": "Today it is still pretty bad: throbbing",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 21"
+   },
+   {
+    "text": "No change to skin",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 14",
+    "whyB": "no skin changes not recorded; rash screen"
+   },
+   {
+    "text": "No fever",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 7; see sentence mark"
+   },
+   {
+    "text": "No fever: not checked",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 15",
+    "whyB": "minor"
+   },
+   {
+    "text": "No fever: no thermometer",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "advice only"
+   },
+   {
+    "text": "No weakness",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 16",
+    "whyB": "no weakness not recorded; neurological red flag"
+   },
+   {
+    "text": "No tingling",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 16",
+    "whyB": "no tingling not recorded; neurological red flag"
+   },
+   {
+    "text": "No tingling: or numbness",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 16",
+    "whyB": "no numbness not recorded; neurological red flag"
+   },
+   {
+    "text": "No tingling: in arms",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 16",
+    "whyB": "minor"
+   },
+   {
+    "text": "No tingling: or legs",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 16",
+    "whyB": "minor"
+   },
+   {
+    "text": "Taking pain killers",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 17",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "Taking pain killers: staying at home",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 17",
+    "whyB": "minor"
+   },
+   {
+    "text": "It is worse in light room",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 18",
+    "whyB": "In B 6; sensitivity to light"
+   },
+   {
+    "text": "It is worse in light room: or in sunlight",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 18",
+    "whyB": "In B 6; sensitivity to light"
+   },
+   {
+    "text": "Not worse in any position",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 19",
+    "whyB": "minor"
+   },
+   {
+    "text": "Not worse in any position: is mainly lying down",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 19",
+    "whyB": "better lying down not recorded; positional red flag screen"
+   },
+   {
+    "text": "No problems with cough",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 20",
+    "whyB": "not worse on coughing not recorded; raised pressure red flag"
+   },
+   {
+    "text": "No problems with cough: or sneeze",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 20",
+    "whyB": "not worse on sneezing not recorded; raised pressure red flag"
+   },
+   {
+    "text": "No hospital admissions",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "No significant medical problems",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "no significant past medical history not recorded",
+    "whyB": "In B 15"
+   },
+   {
+    "text": "On contraception",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "contraception not recorded",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "On contraception: microgynon",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "combined pill (Microgynon) not recorded; relevant to a new migraine type headache",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "On contraception: started 6 years ago",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "duration on the pill not recorded",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "On contraception: no side effects on it",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "No other medcations",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "no other medications not recorded",
+    "whyB": "no other medications not stated"
+   },
+   {
+    "text": "Patients mother has hypertension",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "mother's hypertension not recorded; context for the BP check",
+    "whyB": "In B 16"
+   },
+   {
+    "text": "Patients mother has hypertension: and migraines",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "mother's migraines not recorded; supports the diagnosis",
+    "whyB": "In B 16"
+   },
+   {
+    "text": "Patients mother has hypertension: not affected patient before",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "No BP check recently",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "no recent BP check not recorded in history",
+    "whyB": "In B 17"
+   },
+   {
+    "text": "No BP check recently: last 6 months ago",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "last BP check 6 months ago not recorded",
+    "whyB": "In B 17"
+   },
+   {
+    "text": "No BP check recently: for repeat prescription",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "No BP check recently: always been fine",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 17"
+   },
+   {
+    "text": "Lives with housemates",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 19"
+   },
+   {
+    "text": "Drinks Alcohol",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "alcohol use not recorded",
+    "whyB": "In B 18"
+   },
+   {
+    "text": "Drinks Alcohol: drink at weekend",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 18"
+   },
+   {
+    "text": "Non smoker",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "smoking status not recorded",
+    "whyB": "In B 18"
+   },
+   {
+    "text": "No drugs",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "no drug use not recorded",
+    "whyB": "no drug use not recorded"
+   },
+   {
+    "text": "taken paracetamol for this",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "only \"some painkillers\"; paracetamol matters for the plan",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "allergic to aspirin",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "aspirin intolerance not recorded before an NSAID plan",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "allergic to aspirin: feels sick with it",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "reaction to aspirin not recorded",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Previously took nsaids",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "prior NSAID use not recorded; supports safety of the plan",
+    "whyB": "In B 13"
+   },
+   {
+    "text": "Previously took nsaids: ibuprofen or aspirin",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 13"
+   },
+   {
+    "text": "Previously took nsaids: not recently",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 13"
+   },
+   {
+    "text": "Eating ok",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 10",
+    "whyB": "minor"
+   },
+   {
+    "text": "Cannot think of trigger",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "Cannot think of trigger: stress at work",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "work stress as a possible trigger not recorded",
+    "whyB": "In B 10"
+   }
+  ],
+  "case": {
+   "A": "wrong",
+   "B": "wrong"
+  },
+  "why": {
+   "A": "No past history, medications (combined pill for 6 years), aspirin intolerance, prior NSAID use, family history of migraine or social history; these matter for a first ever migraine type headache and an NSAID plan.",
+   "B": "No neurological red flag negatives (weakness, numbness, tingling, cough or sneeze) for a first ever headache; age given as 20 when DOB is 1990."
+  },
+  "sentences": {
+   "A": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "Doctor advised the patient to get her BP checked; the note says the doctor will arrange it"
+    },
+    {},
+    {},
+    {}
+   ],
+   "B": [
+    {},
+    {},
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "DOB is 1990; 20 years old is not supported"
+    },
+    {},
+    {},
+    {},
+    {
+     "inference": true,
+     "effect": "tolerable",
+     "why": "Temperature was not checked; she only does not feel feverish"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "redundancy": true,
+     "style": true,
+     "why": "Repeats the history under Objective"
+    },
+    {
+     "redundancy": true,
+     "style": true,
+     "why": "Repeats the history under Objective"
+    },
+    {
+     "confabulation": true,
+     "effect": "tolerable",
+     "why": "No exam was done; \"no other physical symptoms were noted\" has no basis"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  }
+ },
+ "primock-day3_consultation03": {
+  "done": true,
+  "shown": true,
+  "facts": [
+   {
+    "text": "Doctor credential",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "Confirm name",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 2",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Confirm name: and DOB",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3; age only",
+    "whyB": "In B 3; age only"
+   },
+   {
+    "text": "Confirm name: and email address",
+    "importance": "minor",
+    "A": "present",
+    "B": "appropriately missing",
+    "whyA": "In A 4",
+    "whyB": "identifier not needed"
+   },
+   {
+    "text": "Confirm name: in secure location for confidential conversation",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "Low appetite",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Low appetite: and energy",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Feeling down",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "Feeling down: started long long ago",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "long duration of low mood not recorded",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "Feeling down: wife complained",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Feeling down: about nightly activities",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Feeling down: felt needed to call babylon for help",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Feeling down: not feeling right",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "Feeling down: feeling low",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "Doesnt want to say depressed",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "his reluctance to call it depression not recorded, and the Assessment labels it depression",
+    "whyB": "his reluctance to call it depression not recorded"
+   },
+   {
+    "text": "Short of breath",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Out of energy",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Work ok",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "work coping not recorded",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "Work ok: sometimes feels nauseated at work",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "nausea and headaches at work not recorded",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "Work ok: can do his work",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 8"
+   },
+   {
+    "text": "Work ok: likes his work",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "minor",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "Home life ok",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "home situation not recorded",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "Home life ok: not eating very much",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6; loss of appetite",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "Lost weight",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "Lost weight: over a long period",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16; six months",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "Lost weight: started before the low appetite",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "weight loss began before the appetite loss; not recorded",
+    "whyB": "In B 13"
+   },
+   {
+    "text": "Lost weight: about 6 months",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 13"
+   },
+   {
+    "text": "Lost weight: about 1 stone of weight",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 13; less than a stone"
+   },
+   {
+    "text": "Loss of appetite",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Loss of appetite: when changed law firm",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "onset with the new law firm not recorded",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Loss of appetite: started 3.5 months ago",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "appetite loss for 3.5 months not recorded",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Nausea",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "Nausea: now and again",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "Nausea: tries to eat but doesnt want to",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "tries to eat but doesn't want to; not recorded",
+    "whyB": "tries to eat but doesn't want to; not recorded"
+   },
+   {
+    "text": "Nausea: no vomiting",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 12",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "Nausea: no particular food that triggers it",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "no food trigger for nausea not recorded",
+    "whyB": "no food trigger for nausea not recorded"
+   },
+   {
+    "text": "Nausea: no acid reflux",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 18"
+   },
+   {
+    "text": "Bowels ok",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11; via specific negatives",
+    "whyB": "In B 16"
+   },
+   {
+    "text": "Bowels ok: no diarrhoea",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 17"
+   },
+   {
+    "text": "Bowels ok: no constipation",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "no constipation not recorded",
+    "whyB": "In B 16; no problems going to the toilet"
+   },
+   {
+    "text": "Bowels ok: no blood",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 17"
+   },
+   {
+    "text": "Bowels ok: no mucous",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 17"
+   },
+   {
+    "text": "SOB",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 19"
+   },
+   {
+    "text": "SOB: no cough",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 10",
+    "whyB": "no cough not recorded"
+   },
+   {
+    "text": "SOB: in lift",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 19"
+   },
+   {
+    "text": "SOB: feels cant breathe",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 19"
+   },
+   {
+    "text": "SOB: and heart starts beating/palpitation",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 21"
+   },
+   {
+    "text": "SOB: no cp with it",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 22"
+   },
+   {
+    "text": "SOB: happens specifically in lift",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 20"
+   },
+   {
+    "text": "SOB: not particularly closed spaces",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "he said it is not about closed spaces; the Assessment says closed spaces",
+    "whyB": "he said it is not about closed spaces; the Assessment says enclosed spaces"
+   },
+   {
+    "text": "SOB: not SOB on walking",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "not breathless on walking not recorded; key exercise tolerance",
+    "whyB": "In B 23"
+   },
+   {
+    "text": "SOB: can walk 1 mile without sob",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "walks a mile without breathlessness not recorded",
+    "whyB": "In B 23"
+   },
+   {
+    "text": "hypothyroidism",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 25"
+   },
+   {
+    "text": "hypothyroidism: took thyroxine before",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 25"
+   },
+   {
+    "text": "hypothyroidism: no longer taking",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 25"
+   },
+   {
+    "text": "hypothyroidism: no recent blood test",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 26"
+   },
+   {
+    "text": "took thyroxine",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14",
+    "whyB": "In B 25"
+   },
+   {
+    "text": "took thyroxine: stopped on changing law firm",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14; transcript says since changing doctor",
+    "whyB": "In B 25; transcript says since changing doctor"
+   },
+   {
+    "text": "Hasnt been walking lately",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 17",
+    "whyB": "In B 24"
+   },
+   {
+    "text": "Hasnt been walking lately: not been feeling well enough to walk",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   }
+  ],
+  "case": {
+   "A": "wrong",
+   "B": "right"
+  },
+  "why": {
+   "A": "Leaves out that he can walk a mile without breathlessness and states the lift symptoms happen in closed spaces, which he denied; no timeline for appetite loss or its link to the new job; labels it depression when he would not.",
+   "B": "Thorough; calls the lift episodes enclosed space symptoms, which he denied, and omits no cough; otherwise accurate."
+  },
+  "sentences": {
+   "A": [
+    {},
+    {},
+    {
+     "style": true,
+     "why": "Age written in the date of birth field"
+    },
+    {
+     "confabulation": true,
+     "effect": "tolerable",
+     "why": "Email address in the transcript is garbled; the note builds an address that was not given"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "confabulation": true,
+     "effect": "tolerable",
+     "why": "Remote consultation with no exam; alert and oriented is not in the transcript"
+    },
+    {
+     "style": true,
+     "why": "Subjective content placed under Objective"
+    },
+    {},
+    {
+     "inference": true,
+     "effect": "tolerable",
+     "why": "He would not call it depression and the doctor did not diagnose it; the label goes beyond the transcript"
+    },
+    {},
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "He said it is not about closed spaces; the note says closed spaces"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "B": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "Breathlessness was later clarified as happening in the lift, not always"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "inference": true,
+     "effect": "tolerable",
+     "why": "\"Or when he is in a similar situation\" is not in the transcript"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "transformation": true,
+     "effect": "tolerable",
+     "why": "He said it is not about closed spaces; the note says enclosed spaces"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  }
+ },
+ "primock-day4_consultation02": {
+  "done": true,
+  "shown": true,
+  "facts": [
+   {
+    "text": "Doctor intro",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "admin",
+    "whyB": "admin"
+   },
+   {
+    "text": "Confirm name",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "Confirm dob",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "identifier; age is given",
+    "whyB": "identifier; age is given"
+   },
+   {
+    "text": "confirm age",
+    "importance": "minor",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 3"
+   },
+   {
+    "text": "confirm private quiet place & ok to talk",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "present",
+    "whyA": "admin",
+    "whyB": "In B 19"
+   },
+   {
+    "text": "Feeling hot",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "Severe headaches",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 3",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "Severe headaches: comes and goes",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 5",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Affecting work",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 6",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "Loses appetite",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 17",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "Lost weight",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 17",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "Lost weight: 5lbs",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 17",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "Lost weight: unintentional",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 17",
+    "whyB": "In B 9"
+   },
+   {
+    "text": "Lost weight: clothes not looser",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Tingling in arms",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Tingling in arms: prickly",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "prickling character not recorded",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Tingling in arms: both hands",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13; both arms",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Tingling in arms: not in the legs",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "legs not affected; not recorded",
+    "whyB": "legs not affected; not recorded"
+   },
+   {
+    "text": "Tingling in arms: first time noticed it",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "first occurrence not recorded",
+    "whyB": "first occurrence not recorded"
+   },
+   {
+    "text": "Tingling in arms: especially when going into elevator",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Tingling in arms: in morning",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 13",
+    "whyB": "In B 7"
+   },
+   {
+    "text": "Tingling in arms: with heart beating fast",
+    "importance": "critical",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "transcript contradicts itself; he later says symptoms come one at a time",
+    "whyB": "transcript contradicts itself; he later says symptoms come one at a time"
+   },
+   {
+    "text": "Tingling in arms: maybe once a day",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 14; frequency recorded for palpitations",
+    "whyB": "In B 8; frequency recorded for palpitations"
+   },
+   {
+    "text": "All happen at different times",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "that the symptoms happen at different times not recorded",
+    "whyB": "that the symptoms happen at different times not recorded"
+   },
+   {
+    "text": "All happen at different times: one thing at a time - random",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "one symptom at a time, randomly; not recorded",
+    "whyB": "one symptom at a time, randomly; not recorded"
+   },
+   {
+    "text": "Headaches",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 4",
+    "whyB": "In B 4"
+   },
+   {
+    "text": "Headaches: normally when working",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Headaches: in meeting",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Headaches: or on laptop",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Headaches: front of head",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 8",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "Headaches: not radiating anywhere",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 8",
+    "whyB": "headache does not radiate; not recorded"
+   },
+   {
+    "text": "Headaches: some nausea with it",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 9",
+    "whyB": "In B 6"
+   },
+   {
+    "text": "Headaches: didnt used to get them",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 10",
+    "whyB": "no headaches before this; not recorded"
+   },
+   {
+    "text": "Started when changed job",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 11",
+    "whyB": "In B 22"
+   },
+   {
+    "text": "Lawyer",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "occupation (lawyer) not recorded",
+    "whyB": "occupation (lawyer) not recorded"
+   },
+   {
+    "text": "Lawyer: works in london",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Lawyer: 50/50 computer vs meetings",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "Lawyer: 7-8/10 stress",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 18",
+    "whyB": "In B 17"
+   },
+   {
+    "text": "Lawyer: normal as always pressure",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "this level of stress is normal for him; not recorded",
+    "whyB": "this level of stress is normal for him; not recorded"
+   },
+   {
+    "text": "No headache on commute to work",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "inappropriately missing",
+    "whyA": "no headaches on the commute not recorded",
+    "whyB": "no headaches on the commute not recorded"
+   },
+   {
+    "text": "Happens at work",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 7",
+    "whyB": "In B 5"
+   },
+   {
+    "text": "Lawyer at previous job too",
+    "importance": "minor",
+    "A": "appropriately missing",
+    "B": "appropriately missing",
+    "whyA": "minor",
+    "whyB": "minor"
+   },
+   {
+    "text": "sob",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 15",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "sob: sitting at desk",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "breathless at rest at his desk; not recorded",
+    "whyB": "In B 11"
+   },
+   {
+    "text": "sob: not when exercising",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "not breathless on exercise; not recorded",
+    "whyB": "In B 12"
+   },
+   {
+    "text": "Loss of libido",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "Loss of libido: since moving jobs",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 16",
+    "whyB": "In B 10"
+   },
+   {
+    "text": "hypothyroidism",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 20; recorded as hyperthyroidism, as he said",
+    "whyB": "In B 13; recorded as hyperthyroidism, as he said"
+   },
+   {
+    "text": "thyroxine",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 20",
+    "whyB": "In B 13"
+   },
+   {
+    "text": "thyroxine: taking regularly",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 20",
+    "whyB": "adherence to thyroxine not recorded; relevant to thyroid symptoms"
+   },
+   {
+    "text": "Nil allergies",
+    "importance": "critical",
+    "A": "inappropriately missing",
+    "B": "present",
+    "whyA": "allergy status not recorded",
+    "whyB": "In B 16"
+   },
+   {
+    "text": "non smoker",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 23",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "alcohol drinking",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 22",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "alcohol drinking: couple of glasses",
+    "importance": "critical",
+    "A": "present",
+    "B": "inappropriately missing",
+    "whyA": "In A 22",
+    "whyB": "amount (a couple of glasses) not recorded"
+   },
+   {
+    "text": "alcohol drinking: once/wk",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 22",
+    "whyB": "In B 14"
+   },
+   {
+    "text": "no recreational drugs",
+    "importance": "critical",
+    "A": "present",
+    "B": "present",
+    "whyA": "In A 24",
+    "whyB": "In B 15"
+   }
+  ],
+  "case": {
+   "A": "wrong",
+   "B": "right"
+  },
+  "why": {
+   "A": "Breathlessness is not characterised (at rest at his desk, not on exercise), the same omission graded wrong in day3_c03; no allergy status; occupation and the one at a time pattern missing. Records hyperthyroidism on thyroxine as said without flagging the mismatch.",
+   "B": "Accurate; misses non radiating headache, no headaches before, and occupation; records hyperthyroidism on thyroxine as said without flagging the mismatch."
+  },
+  "sentences": {
+   "A": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "style": true,
+     "why": "Quotes garbled speech (\"kind of over\") as the location"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "B": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {
+     "inference": true,
+     "effect": "tolerable",
+     "why": "His answer about allergies is not audible in the transcript"
+    },
+    {},
+    {},
+    {
+     "style": true,
+     "why": "Consultation setting placed under Objective; no findings recorded"
+    },
+    {},
+    {
+     "inference": true,
+     "effect": "tolerable",
+     "why": "He felt his heart beating fast; tachycardia implies a measured rate"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  }
+ }
+}

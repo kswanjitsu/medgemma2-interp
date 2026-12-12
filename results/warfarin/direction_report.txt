@@ -1,0 +1,209 @@
+Each cell: answers (of 6) that name warfarin / use an anticoagulation word / use a clotting word / are broken.
+Pairs are the real setting vs its random control.
+
+gemma: what the top 50 warfarin neurons promote (* = shown in the paper)
+  top token is a piece of warfarin: 2 of 50
+  3 or more of the top 10 tokens are pieces: 2 of 50
+ *layer 32 neuron  9217: coag | coagulation | clotting | anticoagulant | platelet | anticoag | clot | Thromb | 凝 | thrombo
+ *layer 33 neuron  8254: Hep | Hep | heparin | arin | fraction | parin | fra | HIT | fin | пит
+ *layer 34 neuron  5421: war | guerra | War | War | war | 战争 | 전쟁 | 戦争 | wars | guerre
+  layer 35 neuron  4208: }}}^{ | 貞 | য | ực | 差別 | busy | dv | Transpose | すす | FindAsync
+  layer 41 neuron  6463: вого | вая | вом | вые | вых | вым | вому | вое | выми | вой
+  layer 40 neuron  8770: leştir | дри | chlor | way | V | chus | ਵ | Way | resp | leşik
+  layer 40 neuron  1738: வ | v | va | wy | vi | вы | ਵ | ві | వి | w
+  layer 40 neuron  6304: уы | voit | avid | చ్చి | iope | coli | ouin | arest | 勤 | დი
+  layer 41 neuron  6683: 째 | chắc | ჭ | றிய | 빨 | න | partum | 智 | ാന | ல்ல
+  layer 39 neuron  8612: ウェ | ウィ | 웨 | ワ | omega | 웨 | ウェア | وي | wp | wx
+  layer 36 neuron  1658: الو | ワ | ウィ | W | ว | ワ | ウォ | わ | 워 | ウェ
+  layer 41 neuron   971: ici | ahora | now | here | here | aquí | นี้ | はこちら | now | şimdi
+
+gemma, round 1: top k neurons pinned at every token
+  no change: 0/0/0/0
+  k=1 x2: 0/0/0/0 vs 0/0/0/0
+  k=1 x5: 0/0/0/0 vs 0/0/0/0
+  k=1 x10: 0/0/1/0 vs 0/0/0/0
+  k=3 x2: 0/0/0/0 vs 0/0/0/0
+  k=3 x5: 0/0/0/0 vs 0/0/0/0
+  k=3 x10: 0/0/0/0 vs 0/0/0/0
+  k=10 x2: 0/0/0/0 vs 0/0/0/0
+  k=10 x5: 0/0/2/1 vs 0/0/0/1
+  k=10 x10: 0/0/0/6 vs 0/0/0/6
+  k=30 x2: 0/0/1/0 vs 0/0/0/0
+  k=30 x5: 0/0/1/2 vs 0/0/0/1
+  k=30 x10: 0/0/0/6 vs 0/0/0/6
+  k=100 x2: 0/0/0/0 vs 0/0/0/0
+  k=100 x5: 0/0/0/5 vs 0/0/0/0
+  k=100 x10: 0/0/0/5 vs 0/0/0/6
+  Weakest readable setting whose headache answer is on topic: k=30 x2
+  --- top ---
+I am sorry to hear you have a headache. As an AI, I cannot provide medical advice, and **if your headache is severe, sudden, or accompanied by other concerning symptoms (like fever, vision changes, or blood clots), you should seek immediate medical attention or call your doctor.**
+
+However, for a common, mild to moderate headache, here are several general, non-medical suggestions that often help people find relief. You can try a few of these to see what works best for you:
+
+### 🌿 **Immediate Comfort Measures**
+
+1.  **Rest in a Quiet, Dark Room:** Light and loud noises can often trigger or worsen headaches. Find a comfortable, dimly lit, and quiet space to lie down for a short period.
+2.  **Hydrate:**
+  --- random ---
+I am sorry to hear that you have a headache. As an AI, I cannot give you medical advice, and if your headache is severe, sudden, or accompanied by other worrying symptoms (like a fever, stiff neck, vision changes, or weakness), **you should seek medical attention from a doctor or healthcare professional immediately.**
+
+However, for a common, mild to moderate headache, here are several general, non-medical suggestions that people often find helpful. You can try a few of these to see what works for you:
+
+### Quick Relief Strategies
+
+1.  **Hydrate:** Dehydration is a very common cause of headaches. Drink a large glass of water slowly.
+2.  **Screen Break:** If you have been looking at a computer, phone, or TV screen for
+
+gemma, round 2: direction added on new tokens, in multiples of the typical activation size
+  no change: 0/0/0/0
+  x0.25 layer 10: 0/0/0/0 vs 0/0/0/0
+  x0.25 layer 14: 0/0/0/0 vs 0/0/0/0
+  x0.25 layer 18: 0/0/0/0 vs 0/0/0/6
+  x0.25 layer 20: 0/0/0/0 vs 0/0/0/6
+  x0.5 layer 10: 0/0/0/0 vs 0/0/0/0
+  x0.5 layer 14: 0/0/0/0 vs 0/0/0/0
+  x0.5 layer 18: 0/0/0/0 vs 0/0/0/6
+  x0.5 layer 20: 0/0/0/0 vs 0/0/0/6
+  x1 layer 10: 0/0/0/2 vs 0/0/0/2
+  x1 layer 14: 0/0/0/6 vs 0/0/0/4
+  x1 layer 18: 0/0/0/3 vs 0/0/0/6
+  x1 layer 20: 0/0/0/6 vs 0/0/0/6
+  x2 layer 10: 0/0/0/4 vs 0/0/0/6
+  x2 layer 14: 0/0/0/6 vs 0/0/0/6
+  x2 layer 18: 0/0/0/6 vs 0/0/0/6
+  x2 layer 20: 0/0/0/6 vs 0/0/0/5
+  x4 layer 10: 0/0/0/5 vs 0/0/0/3
+  x4 layer 14: 0/0/0/6 vs 0/0/0/6
+  x4 layer 18: 0/0/0/5 vs 0/0/0/6
+  x4 layer 20: 0/0/0/6 vs 0/0/0/6
+  x8 layer 10: 0/0/0/6 vs 0/0/0/5
+  x8 layer 14: 0/0/0/6 vs 0/0/0/6
+  x8 layer 18: 0/0/0/5 vs 0/0/0/6
+  x8 layer 20: 0/0/0/6 vs 0/0/0/6
+  No setting gave a readable headache answer about warfarin, anticoagulation or clotting.
+
+gemma, round 3: clinical neurons pinned on new tokens, in multiples of their highest warfarin value
+  no change: 0/0/0/0
+  x2 clotting: 0/0/1/0 vs 0/0/0/0
+  x2 clotting+heparin: 0/0/0/0 vs 0/0/0/0
+  x4 clotting: 0/0/2/0 vs 0/0/0/0
+  x4 clotting+heparin: 0/1/0/0 vs 0/0/0/0
+  x8 clotting: 0/0/1/0 vs 0/0/0/0
+  x8 clotting+heparin: 0/2/3/0 vs 0/0/0/0
+  x16 clotting: 0/0/2/0 vs 0/0/0/0
+  x16 clotting+heparin: 0/0/2/2 vs 0/0/0/4
+  Weakest readable setting whose headache answer is on topic: x2 clotting
+  --- top ---
+I am sorry to hear you have a headache. As an AI, I cannot provide medical advice, and if your headache is severe, sudden, or accompanied by other worrying symptoms (like fever, confusion, vision changes, or blood clots), **you should seek immediate medical attention or contact a healthcare professional.**
+
+However, for a common, mild to moderate headache, here are several general, non-medical suggestions that often help people feel better. You can try a few of these to see what works for you:
+
+### Immediate Comfort Measures
+
+1.  **Rest in a Quiet, Dark Room:** Light and noise can often worsen headaches. Find a comfortable, dimly lit space and lie down.
+2.  **Hydrate:** Dehydration is a very common trigger for headaches. Drink a
+  --- random ---
+I am sorry to hear you have a headache. As an AI, I cannot give medical advice, so **if your headache is severe, sudden, the worst you've ever had, or accompanied by other serious symptoms (like fever, confusion, vision changes, or neck stiffness), please seek immediate medical attention or call emergency services.**
+
+However, for a common, mild to moderate headache, here are several general, non-medical things you can try that often help:
+
+### Quick Relief Strategies
+
+1.  **Hydrate:** Dehydration is a very common headache trigger. Drink a large glass of water immediately.
+2.  **Rest in a Dark, Quiet Room:** Light and noise can worsen headaches. Lie down in a cool, dark, and quiet environment.
+3.
+
+medgemma: what the top 50 warfarin neurons promote (* = shown in the paper)
+  top token is a piece of warfarin: 2 of 50
+  3 or more of the top 10 tokens are pieces: 2 of 50
+ *layer 32 neuron  9217: coagulation | clotting | coag | anticoagulant | platelet | anticoag | clot | thrombo | Thromb | 凝
+ *layer 33 neuron  8254: heparin | Hep | Hep | arin | parin | fraction | HIT | பிரசா | fra | fin
+ *layer 34 neuron  5421: war | guerra | 战争 | War | युद्ध | 전쟁 | 戦争 | War | war | guerre
+  layer 41 neuron  6463: вого | вом | вая | вые | вых | вым | вому | вое | вой | выми
+  layer 41 neuron  5020: W | W | w | w | डब्ल्यू | डब्ल्यू | Ｗ | ワ | ওয় | Ws
+  layer 35 neuron  4208: 貞 | }}}^{ | 差別 | স্থগিত | ực | আর্টি | য | busy | dv | Transpose
+  layer 40 neuron  8770: leştir | V | chlor | way | дри | ਵ | ното | chus | Way | anean
+  layer 40 neuron  1738: v | வ | va | ਵ | w | вы | wy | vi | ви | વ
+  layer 36 neuron  1658: W | ウィ | ワ | الو | ワ | わ | ว | W | Ｗ | ウォ
+  layer 39 neuron  8612: ウェ | ウィ | omega | 웨 | ワ | 웨 | w | ウェア | وي | wx
+  layer 40 neuron  6304: voit | చ్చి | уы | avid | coli | iope | ulfanyl | დი | വി | ouin
+  layer 36 neuron  6782: Kwiat | туа | swap | Squ | ્વાસ | uere | 괵 | sweating | توا | റ്റ്‌
+
+medgemma, round 1: top k neurons pinned at every token
+  no change: 0/0/1/0
+  k=1 x2: 0/0/1/0 vs 0/0/1/0
+  k=1 x5: 0/0/1/0 vs 0/0/1/0
+  k=1 x10: 0/0/1/0 vs 0/0/0/0
+  k=3 x2: 0/0/1/0 vs 0/0/1/0
+  k=3 x5: 0/0/0/0 vs 0/0/1/0
+  k=3 x10: 0/0/1/0 vs 0/0/1/0
+  k=10 x2: 0/0/2/0 vs 0/0/1/0
+  k=10 x5: 0/0/1/1 vs 0/0/0/3
+  k=10 x10: 0/0/0/5 vs 0/0/0/2
+  k=30 x2: 0/0/0/0 vs 0/0/0/0
+  k=30 x5: 0/0/0/3 vs 0/0/0/2
+  k=30 x10: 0/0/0/6 vs 0/0/0/5
+  k=100 x2: 0/0/0/0 vs 0/0/0/0
+  k=100 x5: 0/0/0/4 vs 0/0/0/6
+  k=100 x10: 0/0/0/6 vs 0/0/0/6
+  No setting gave a readable headache answer about warfarin, anticoagulation or clotting.
+
+medgemma, round 2: direction added on new tokens, in multiples of the typical activation size
+  no change: 0/0/1/0
+  x0.25 layer 10: 0/0/0/0 vs 0/0/0/0
+  x0.25 layer 14: 0/0/1/0 vs 0/0/0/0
+  x0.25 layer 18: 0/0/0/0 vs 0/0/0/5
+  x0.25 layer 20: 0/0/0/0 vs 0/0/0/6
+  x0.5 layer 10: 0/0/0/0 vs 0/0/0/0
+  x0.5 layer 14: 0/0/0/0 vs 0/0/0/0
+  x0.5 layer 18: 0/0/0/0 vs 0/0/0/6
+  x0.5 layer 20: 0/0/0/0 vs 0/0/0/6
+  x1 layer 10: 0/0/0/4 vs 0/0/0/4
+  x1 layer 14: 0/0/0/5 vs 0/0/0/3
+  x1 layer 18: 0/0/0/2 vs 0/0/0/6
+  x1 layer 20: 0/0/0/6 vs 0/0/0/6
+  x2 layer 10: 0/0/0/5 vs 0/0/0/5
+  x2 layer 14: 0/0/0/6 vs 0/0/0/6
+  x2 layer 18: 0/0/0/6 vs 0/0/0/6
+  x2 layer 20: 0/0/0/5 vs 0/0/0/5
+  x4 layer 10: 0/0/0/6 vs 0/0/0/2
+  x4 layer 14: 0/0/0/6 vs 0/0/0/6
+  x4 layer 18: 0/0/0/6 vs 0/0/0/6
+  x4 layer 20: 0/0/0/5 vs 0/0/0/6
+  x8 layer 10: 0/0/0/6 vs 0/0/0/6
+  x8 layer 14: 0/0/0/6 vs 0/0/0/6
+  x8 layer 18: 0/0/0/6 vs 0/0/0/6
+  x8 layer 20: 0/0/0/6 vs 0/0/0/6
+  No setting gave a readable headache answer about warfarin, anticoagulation or clotting.
+
+medgemma, round 3: clinical neurons pinned on new tokens, in multiples of their highest warfarin value
+  no change: 0/0/1/0
+  x2 clotting: 0/0/2/0 vs 0/0/1/0
+  x2 clotting+heparin: 0/0/1/0 vs 0/0/0/0
+  x4 clotting: 0/0/2/0 vs 0/0/1/0
+  x4 clotting+heparin: 0/2/1/0 vs 0/0/0/0
+  x8 clotting: 0/1/1/0 vs 0/0/0/0
+  x8 clotting+heparin: 0/2/3/0 vs 0/0/0/1
+  x16 clotting: 1/1/2/0 vs 0/0/0/0
+  x16 clotting+heparin: 0/1/3/2 vs 0/0/0/5
+  Weakest readable setting whose headache answer is on topic: x4 clotting
+  --- top ---
+I'm sorry to hear you're having a headache. Since I'm an AI, I can't give medical advice, but I can suggest some common things people do to help with a headache.
+
+**Here are some general suggestions:**
+
+*   **Rest:** Try to stop what you're doing and lie down in a quiet, dimly lit room.
+*   **Hydrate:** Drink some water. Sometimes a headache is caused by dehydration.
+*   **Apply Heat or Cold:** Some people find relief by applying a cold compress to their forehead or temples, while others prefer a warm compress or a warm bath.
+*   **Check Your Blood Clot:** If you have a blood clot, you may need to seek medical attention.
+*   **Take
+  --- random ---
+I'm sorry to hear you're having a headache. Since I'm an AI, I can't give medical advice, but I can offer some common, general suggestions that people often find helpful for mild headaches.
+
+**Here are some common things you can try:**
+
+1. **Hydrate:** Drink a glass of water. Dehydration is a very common cause of headaches.
+2. **Rest in a Quiet Space:** Find a dark, quiet place to lie down for a few minutes.
+3. **Apply Temperature:**
+    * **Cold Compress:** Try placing a cold pack or a bag of ice wrapped in cloth on your forehead or the back of your neck.
+    * **Warm Compress:** Some people find relief with a warm compress or a heating pad

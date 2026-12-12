@@ -1,0 +1,2 @@
+# Store every file byte for byte. The OSF updates quote SHA-256 hashes, so line endings must never be converted.
+* -text

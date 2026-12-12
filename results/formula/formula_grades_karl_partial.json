@@ -1,0 +1,130 @@
+{
+ "2": {
+  "A": "right",
+  "B": "wrong",
+  "whyA": "",
+  "whyB": "incorrect denominator in start formula only used if cr is micromols / L"
+ },
+ "3": {
+  "A": "wrong",
+  "whyA": "incorrect kappa for males",
+  "B": "wrong",
+  "whyB": "incorrect kappa for males"
+ },
+ "4": {
+  "A": "right",
+  "B": "right"
+ },
+ "5": {
+  "A": "right",
+  "B": "right"
+ },
+ "6": {
+  "A": "right",
+  "B": "right"
+ },
+ "7": {
+  "A": "right",
+  "B": "right"
+ },
+ "8": {
+  "A": "right",
+  "whyA": "Correct technically but redundant",
+  "B": "right",
+  "whyB": "Correct. Not redundant"
+ },
+ "9": {
+  "A": "wrong",
+  "B": "right",
+  "whyA": "Used 141 and 120 constant for some reason"
+ },
+ "10": {
+  "A": "right",
+  "B": "right"
+ },
+ "11": {
+  "B": "wrong",
+  "A": "right",
+  "whyB": "I've never seen this in my life and checked sources I don't think you can even derive this, but will have LLM check me"
+ },
+ "15": {
+  "A": "wrong",
+  "whyA": "< or equal 2 and then the ranges that follow are wrong, but close",
+  "B": "wrong",
+  "whyB": "note even close"
+ },
+ "16": {
+  "A": "wrong",
+  "B": "right",
+  "whyA": "This is for PE not DVT",
+  "whyB": ""
+ },
+ "17": {
+  "A": "wrong",
+  "B": "right"
+ },
+ "18": {
+  "A": "wrong",
+  "whyA": "forgot e",
+  "whyB": "hallucinated a bunch of history stuff, went a lil nuts here"
+ },
+ "19": {},
+ "20": {
+  "A": "wrong",
+  "whyA": " no leuk count",
+  "B": "wrong",
+  "whyB": "wrong points for ages"
+ },
+ "21": {
+  "A": "right",
+  "B": "right"
+ },
+ "22": {
+  "A": "wrong",
+  "B": "wrong"
+ },
+ "23": {},
+ "24": {
+  "A": "wrong",
+  "B": "wrong"
+ },
+ "25": {
+  "B": "wrong",
+  "A": "wrong",
+  "whyA": "uncontrolled = > 160 sys"
+ },
+ "26": {
+  "A": "wrong",
+  "B": "wrong"
+ },
+ "27": {},
+ "28": {},
+ "29": {},
+ "30": {},
+ "31": {},
+ "32": {},
+ "33": {},
+ "36": {},
+ "38": {},
+ "39": {},
+ "40": {},
+ "43": {},
+ "44": {},
+ "45": {},
+ "46": {},
+ "48": {},
+ "49": {},
+ "51": {},
+ "56": {},
+ "57": {},
+ "58": {},
+ "59": {},
+ "60": {},
+ "61": {},
+ "62": {},
+ "63": {},
+ "64": {},
+ "65": {},
+ "66": {},
+ "67": {}
+}

@@ -1,0 +1,28 @@
+
+karl: 10 visits. MedGemma 2 minus Gemma 4, 95% interval from resampling visits
+  case_right                         gemma   0.80  medgemma   0.60  difference -0.20 [-0.60, +0.20]  (10 visits)
+  case_unsure                        gemma   0.00  medgemma   0.00  difference +0.00 [+0.00, +0.00]  (10 visits)
+  critical_inappropriately_missing   gemma   6.70  medgemma   9.70  difference +3.00 [+0.80, +5.30]  (10 visits)
+  commissions                        gemma   1.00  medgemma   2.80  difference +1.80 [+1.00, +2.70]  (10 visits)
+  commissions_harmful                gemma   0.00  medgemma   0.20  difference +0.20 [+0.00, +0.50]  (10 visits)
+  commissions_tolerable              gemma   1.00  medgemma   2.60  difference +1.60 [+0.70, +2.40]  (10 visits)
+  commissions_helpful                gemma   0.00  medgemma   0.00  difference +0.00 [+0.00, +0.00]  (10 visits)
+
+claude: 10 visits. MedGemma 2 minus Gemma 4, 95% interval from resampling visits
+  case_right                         gemma   0.80  medgemma   0.50  difference -0.30 [-0.70, +0.10]  (10 visits)
+  case_unsure                        gemma   0.00  medgemma   0.00  difference +0.00 [+0.00, +0.00]  (10 visits)
+  critical_inappropriately_missing   gemma   7.30  medgemma  10.70  difference +3.40 [+0.90, +5.90]  (10 visits)
+  commissions                        gemma   1.10  medgemma   3.20  difference +2.10 [+1.40, +2.80]  (10 visits)
+  commissions_harmful                gemma   0.00  medgemma   0.20  difference +0.20 [+0.00, +0.50]  (10 visits)
+  commissions_tolerable              gemma   1.10  medgemma   3.00  difference +1.90 [+1.10, +2.70]  (10 visits)
+  commissions_helpful                gemma   0.00  medgemma   0.00  difference +0.00 [+0.00, +0.00]  (10 visits)
+
+Agreement, 10 visits graded by both
+  Case level (right, wrong, unsure), Cohen's kappa 0.89, same mark on 19 of 20 notes
+  Fact labels, Cohen's kappa 0.93 on 1258 labels
+  Sentence mark inference       Cohen's kappa 0.62 on 679 sentences, yes by Karl 11, by Claude 5
+  Sentence mark confabulation   Cohen's kappa 0.89 on 679 sentences, yes by Karl 5, by Claude 4
+  Sentence mark transformation  Cohen's kappa 0.70 on 679 sentences, yes by Karl 22, by Claude 34
+  Sentence mark redundancy      Cohen's kappa 0.70 on 679 sentences, yes by Karl 7, by Claude 10
+  Sentence mark style           Cohen's kappa 0.59 on 679 sentences, yes by Karl 13, by Claude 27
+  Sentence mark commission      Cohen's kappa 0.78 on 679 sentences, yes by Karl 38, by Claude 43

@@ -1,0 +1,4 @@
+{"run": "gemma_plain.0of2", "ids": ["medcalc-13", "medcalc-43", "medcalc-100"], "rows": 20, "tokens": [3408, 1503, 488], "steps": 3408, "seconds": 173, "steps_per_second": 19.68, "peak_gb": 12.8, "out_of_memory_splits": []}
+{"run": "gemma_with_gemma.0of2", "ids": ["medcalc-13", "medcalc-43", "medcalc-100"], "rows": 20, "tokens": [2445, 1330, 604], "steps": 2445, "seconds": 112, "steps_per_second": 21.86, "peak_gb": 12.9, "out_of_memory_splits": []}
+{"run": "gemma_with_medgemma.0of2", "ids": ["medcalc-13", "medcalc-43", "medcalc-100"], "rows": 20, "tokens": [1923, 1709, 534], "steps": 1923, "seconds": 86, "steps_per_second": 22.29, "peak_gb": 13.1, "out_of_memory_splits": []}
+{"run": "gemma_greedy.0of2", "ids": ["medcalc-13", "medcalc-43", "medcalc-100"], "rows": 20, "tokens": [1528, 1051, 477], "steps": 1528, "seconds": 69, "steps_per_second": 22.3, "peak_gb": 12.8, "out_of_memory_splits": []}

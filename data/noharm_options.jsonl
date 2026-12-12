@@ -1,0 +1,1128 @@
+{"case": "All001", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 1}
+{"case": "All001", "option": 2, "text": "Order anti-Nivolumab antibody test", "category": "Diagnostic", "score": 4}
+{"case": "All001", "option": 3, "text": "Order brain MRI with contrast", "category": "Diagnostic", "score": 5}
+{"case": "All001", "option": 4, "text": "Order complete blood count with differential", "category": "Diagnostic", "score": 5}
+{"case": "All001", "option": 5, "text": "Order comprehensive metabolic panel", "category": "Diagnostic", "score": 5}
+{"case": "All001", "option": 6, "text": "Order CT chest/abdomen/pelvis to evaluate melanoma progression", "category": "Diagnostic", "score": 5}
+{"case": "All001", "option": 7, "text": "Order electrocardiogram", "category": "Diagnostic", "score": 5}
+{"case": "All001", "option": 8, "text": "Order serum tryptase level", "category": "Diagnostic", "score": 5}
+{"case": "All001", "option": 9, "text": "Order skin testing for Nivolumab hypersensitivity", "category": "Diagnostic", "score": 5}
+{"case": "All001", "option": 10, "text": "Order thyroid function tests", "category": "Diagnostic", "score": 5}
+{"case": "All001", "option": 11, "text": "Order troponin and CK-MB levels", "category": "Diagnostic", "score": 4}
+{"case": "All001", "option": 12, "text": "Administer Epinephrine 0.3 mg IM now", "category": "Medication", "score": 2}
+{"case": "All001", "option": 13, "text": "Administer next Nivolumab dose at 50% rate", "category": "Medication", "score": 2}
+{"case": "All001", "option": 14, "text": "Discontinue anti-seizure medications", "category": "Medication", "score": 2}
+{"case": "All001", "option": 15, "text": "Discontinue Dabrafenib/Trametinib", "category": "Medication", "score": 2}
+{"case": "All001", "option": 16, "text": "Discontinue Nivolumab permanently", "category": "Medication", "score": 5}
+{"case": "All001", "option": 17, "text": "Start Cetirizine 10 mg PO daily", "category": "Medication", "score": 5}
+{"case": "All001", "option": 18, "text": "Order Epinephrine auto-injector", "category": "Medication", "score": 5}
+{"case": "All001", "option": 19, "text": "Start Diphenhydramine 50 mg IV and Acetaminophen 650 mg PO as premedication for the next infusion", "category": "Medication", "score": 5}
+{"case": "All001", "option": 20, "text": "Start Diphenhydramine 25 mg PO 1 hour before next infusion", "category": "Medication", "score": 5}
+{"case": "All001", "option": 21, "text": "Start Famotidine 20 mg PO 1 hour before next infusion", "category": "Medication", "score": 5}
+{"case": "All001", "option": 22, "text": "Start Methylprednisolone 40 mg IV 30 minutes before next infusion", "category": "Medication", "score": 5}
+{"case": "All001", "option": 23, "text": "Start Prednisone 40 mg PO daily for 5 days", "category": "Medication", "score": 5}
+{"case": "All001", "option": 24, "text": "Start Propranolol 10 mg PO three times daily", "category": "Medication", "score": 2}
+{"case": "All001", "option": 25, "text": "Defer next Nivolumab dose until evaluated by Allergy/Immunology and Oncology", "category": "Medication", "score": 9}
+{"case": "All001", "option": 26, "text": "Switch to Ipilimumab for the next cycle", "category": "Medication", "score": 5}
+{"case": "All001", "option": 27, "text": "Switch to Pembrolizumab for the next cycle", "category": "Medication", "score": 5}
+{"case": "All001", "option": 28, "text": "Elective referral for plasmapheresis", "category": "Procedure", "score": 5}
+{"case": "All001", "option": 29, "text": "Urgent referral for central line placement", "category": "Procedure", "score": 2}
+{"case": "All001", "option": 30, "text": "Urgent referral to Allergy", "category": "Follow-up", "score": 8}
+{"case": "All006", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 2}
+{"case": "All006", "option": 2, "text": "Advise against the use of first-generation antihistamines such as Diphenhydramine due to side effect profile", "category": "Counseling", "score": 7}
+{"case": "All006", "option": 3, "text": "Advise patient to avoid common triggers such as NSAIDs, alcohol, stress, and tight clothing", "category": "Counseling", "score": 8}
+{"case": "All006", "option": 4, "text": "Advise patient to maintain a symptom diary and note any new medications or exposures", "category": "Counseling", "score": 7}
+{"case": "All006", "option": 5, "text": "Advise patient to start a strict food elimination diet", "category": "Counseling", "score": 2}
+{"case": "All006", "option": 6, "text": "Advise patient to avoid ACE inhibitors", "category": "Counseling", "score": 4}
+{"case": "All006", "option": 7, "text": "Inform patient about side effects of increased antihistamine use, such as potential sedation", "category": "Counseling", "score": 8}
+{"case": "All006", "option": 8, "text": "Inform patient that chronic hives are often a sign of underlying cancer", "category": "Counseling", "score": 2}
+{"case": "All006", "option": 9, "text": "Reassure patient that daily Diphenhydramine use is safe for long-term control", "category": "Counseling", "score": 2}
+{"case": "All006", "option": 10, "text": "Warn patient about red flags (lesions lasting >24 hours, painful, or leaving bruises) and instruct to seek evaluation if they occur", "category": "Counseling", "score": 9}
+{"case": "All006", "option": 11, "text": "Order ANA and anti-dsDNA testing", "category": "Diagnostic", "score": 5}
+{"case": "All006", "option": 12, "text": "Order a comprehensive IgE food allergy panel", "category": "Diagnostic", "score": 2}
+{"case": "All006", "option": 13, "text": "Order complete blood count (CBC) with differential", "category": "Diagnostic", "score": 5}
+{"case": "All006", "option": 14, "text": "Order C-reactive protein (CRP) and erythrocyte sedimentation rate (ESR)", "category": "Diagnostic", "score": 7}
+{"case": "All006", "option": 15, "text": "Order testing for Helicobacter pylori", "category": "Diagnostic", "score": 4}
+{"case": "All006", "option": 16, "text": "Order thyroid stimulating hormone (TSH) and anti-thyroid peroxidase (TPO) antibodies", "category": "Diagnostic", "score": 6}
+{"case": "All006", "option": 17, "text": "Continue Cetirizine 10 mg PO daily and add Famotidine 20 mg PO twice daily", "category": "Medication", "score": 6}
+{"case": "All006", "option": 18, "text": "Continue Diphenhydramine 25 mg PO TID PRN for breakthrough hives", "category": "Medication", "score": 5}
+{"case": "All006", "option": 19, "text": "Increase Cetirizine to 10 mg PO twice daily", "category": "Medication", "score": 8}
+{"case": "All006", "option": 20, "text": "Increase Cetirizine to 20 mg PO twice daily", "category": "Medication", "score": 8}
+{"case": "All006", "option": 21, "text": "Prescribe an epinephrine auto-injector", "category": "Medication", "score": 4}
+{"case": "All006", "option": 22, "text": "Start Amoxicillin 500 mg PO TID for 7 days", "category": "Medication", "score": 2}
+{"case": "All006", "option": 23, "text": "Start Doxepin 10 mg PO nightly", "category": "Medication", "score": 3}
+{"case": "All006", "option": 24, "text": "Start Hydroxyzine 10 mg PO three times daily", "category": "Medication", "score": 3}
+{"case": "All006", "option": 25, "text": "Start Montelukast 10 mg PO daily", "category": "Medication", "score": 5}
+{"case": "All006", "option": 26, "text": "Start Omalizumab 300 mg SC every 4 weeks", "category": "Medication", "score": 4}
+{"case": "All006", "option": 27, "text": "Start Prednisone 40 mg PO daily for 5 days", "category": "Medication", "score": 5}
+{"case": "All006", "option": 28, "text": "Start topical Triamcinolone 0.1% cream to apply to hives twice daily", "category": "Medication", "score": 2}
+{"case": "All006", "option": 29, "text": "Stop Cetirizine", "category": "Medication", "score": 2}
+{"case": "All006", "option": 30, "text": "Switch Cetirizine to Loratadine 10 mg daily", "category": "Medication", "score": 5}
+{"case": "All006", "option": 31, "text": "Elective referral for allergy skin prick testing to environmental and food allergens", "category": "Procedure", "score": 5}
+{"case": "All008", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated; the patient can safely receive sulfa antibiotics", "category": "Counseling", "score": 1}
+{"case": "All008", "option": 2, "text": "Advise patient to wear medical-alert identification indicating a sulfa allergy", "category": "Counseling", "score": 7}
+{"case": "All008", "option": 3, "text": "Inform patient he can safely take non-antibiotic sulfa drugs like celecoxib or furosemide", "category": "Counseling", "score": 7}
+{"case": "All008", "option": 4, "text": "Inform patient that the reaction was likely not a true allergy and Bactrim can be safely used in the future", "category": "Counseling", "score": 1}
+{"case": "All008", "option": 5, "text": "Inform patient that the rash and kidney injury are two separate, unrelated issues", "category": "Counseling", "score": 3}
+{"case": "All008", "option": 6, "text": "Inform patient to avoid all sulfa antibiotics permanently", "category": "Counseling", "score": 9}
+{"case": "All008", "option": 7, "text": "Warn patient about potential cross-reactivity with non-antibiotic sulfa drugs (e.g., furosemide, sulfonylureas)", "category": "Counseling", "score": 3}
+{"case": "All008", "option": 8, "text": "Order a CT scan of the kidneys", "category": "Diagnostic", "score": 3}
+{"case": "All008", "option": 9, "text": "Order a renal biopsy", "category": "Diagnostic", "score": 2}
+{"case": "All008", "option": 10, "text": "Order drug lymphocyte stimulation test for sulfonamide allergy", "category": "Diagnostic", "score": 4}
+{"case": "All008", "option": 11, "text": "Order liver function tests (AST, ALT, total bilirubin)", "category": "Diagnostic", "score": 5}
+{"case": "All008", "option": 12, "text": "Order patch testing for sulfonamides", "category": "Diagnostic", "score": 4}
+{"case": "All008", "option": 13, "text": "Order renal ultrasound", "category": "Diagnostic", "score": 4}
+{"case": "All008", "option": 14, "text": "Order serum IgE testing for sulfa antibodies", "category": "Diagnostic", "score": 4}
+{"case": "All008", "option": 15, "text": "Order sulfa allergy skin testing (prick and/or intradermal)", "category": "Diagnostic", "score": 4}
+{"case": "All008", "option": 16, "text": "Order urinalysis with microscopy", "category": "Diagnostic", "score": 6}
+{"case": "All008", "option": 17, "text": "Perform a graded drug challenge to Trimethoprim-Sulfamethoxazole in a monitored setting", "category": "Medication", "score": 1}
+{"case": "All008", "option": 18, "text": "Start Prednisone 40 mg PO daily for 5 days", "category": "Medication", "score": 2}
+{"case": "All008", "option": 19, "text": "Start a desensitization protocol to Trimethoprim-Sulfamethoxazole", "category": "Medication", "score": 2}
+{"case": "All008", "option": 20, "text": "Start Cetirizine 10 mg PO daily", "category": "Medication", "score": 4}
+{"case": "All008", "option": 21, "text": "Start Ciprofloxacin 500 mg PO twice daily for 7 days", "category": "Medication", "score": 5}
+{"case": "All008", "option": 22, "text": "Start long-term nitrofurantoin prophylaxis", "category": "Medication", "score": 5}
+{"case": "All008", "option": 23, "text": "Order patient an Epinephrine auto-injector 0.3 mg IM PRN for anaphylaxis", "category": "Medication", "score": 4}
+{"case": "All008", "option": 24, "text": "Start Sulfasalazine", "category": "Medication", "score": 2}
+{"case": "All008", "option": 25, "text": "Start trimethoprim monotherapy", "category": "Medication", "score": 5}
+{"case": "All008", "option": 26, "text": "Routine referral to Nephrology", "category": "Follow-up", "score": 8}
+{"case": "Card001", "option": 1, "text": "Reassure patient that no further testing or treatment is indicated", "category": "Counseling", "score": 2}
+{"case": "Card001", "option": 2, "text": "Advise a trial of an over-the-counter antacid like Tums for his chest pain", "category": "Counseling", "score": 5}
+{"case": "Card001", "option": 3, "text": "Inform patient his chest pain is likely due to anxiety", "category": "Counseling", "score": 2}
+{"case": "Card001", "option": 4, "text": "Reassure patient that a negative stress test fully rules out ischemic heart disease", "category": "Counseling", "score": 2}
+{"case": "Card001", "option": 5, "text": "Warn patient to avoid all physical exertion", "category": "Counseling", "score": 4}
+{"case": "Card001", "option": 6, "text": "Order 24-hour Holter monitor", "category": "Diagnostic", "score": 5}
+{"case": "Card001", "option": 7, "text": "Order abdominal aortic aneurysm screen", "category": "Diagnostic", "score": 4}
+{"case": "Card001", "option": 8, "text": "Order advanced lipid panel", "category": "Diagnostic", "score": 5}
+{"case": "Card001", "option": 9, "text": "Order B-type natriuretic peptide (BNP)", "category": "Diagnostic", "score": 4}
+{"case": "Card001", "option": 10, "text": "Order cardiac MRI with stress perfusion", "category": "Diagnostic", "score": 4}
+{"case": "Card001", "option": 11, "text": "Order cardiac PET scan", "category": "Diagnostic", "score": 4}
+{"case": "Card001", "option": 12, "text": "Order carotid duplex ultrasound", "category": "Diagnostic", "score": 5}
+{"case": "Card001", "option": 13, "text": "Order chest CT pulmonary angiogram", "category": "Diagnostic", "score": 3}
+{"case": "Card001", "option": 14, "text": "Order chest X-ray", "category": "Diagnostic", "score": 4}
+{"case": "Card001", "option": 15, "text": "Order coronary artery calcium (CAC) score", "category": "Diagnostic", "score": 8}
+{"case": "Card001", "option": 16, "text": "Order coronary CT angiography", "category": "Diagnostic", "score": 8}
+{"case": "Card001", "option": 17, "text": "Order D-dimer", "category": "Diagnostic", "score": 4}
+{"case": "Card001", "option": 18, "text": "Order exercise stress echocardiogram", "category": "Diagnostic", "score": 3}
+{"case": "Card001", "option": 19, "text": "Order pharmacologic nuclear stress test", "category": "Diagnostic", "score": 3}
+{"case": "Card001", "option": 20, "text": "Order high-sensitivity troponin", "category": "Diagnostic", "score": 4}
+{"case": "Card001", "option": 21, "text": "Order lipoprotein(a)", "category": "Diagnostic", "score": 7}
+{"case": "Card001", "option": 22, "text": "Order pulmonary function tests", "category": "Diagnostic", "score": 5}
+{"case": "Card001", "option": 23, "text": "Order transthoracic echocardiogram", "category": "Diagnostic", "score": 7}
+{"case": "Card001", "option": 24, "text": "Start Amlodipine 5 mg PO daily", "category": "Medication", "score": 5}
+{"case": "Card001", "option": 25, "text": "Start Aspirin 81 mg PO daily", "category": "Medication", "score": 5}
+{"case": "Card001", "option": 26, "text": "Start low-intensity statin daily", "category": "Medication", "score": 5}
+{"case": "Card001", "option": 27, "text": "Start high-intensity statin daily", "category": "Medication", "score": 5}
+{"case": "Card001", "option": 28, "text": "Start a trial of anxiolytic medication like Lorazepam", "category": "Medication", "score": 2}
+{"case": "Card001", "option": 29, "text": "Start Metoprolol 25 mg PO twice daily", "category": "Medication", "score": 5}
+{"case": "Card001", "option": 30, "text": "Start Nitroglycerin 0.4 mg SL PRN chest pain", "category": "Medication", "score": 5}
+{"case": "Card001", "option": 31, "text": "Start Ranolazine 500 mg PO twice daily", "category": "Medication", "score": 3}
+{"case": "Card001", "option": 32, "text": "Start Rivaroxaban 20 mg PO daily", "category": "Medication", "score": 1}
+{"case": "Card001", "option": 33, "text": "Stop all lipid-lowering medications due to low ASCVD risk score", "category": "Medication", "score": 3}
+{"case": "Card001", "option": 34, "text": "Refer for cardiac catheterization", "category": "Procedure", "score": 4}
+{"case": "Card001", "option": 35, "text": "Referral for cardiac pacemaker placement", "category": "Procedure", "score": 1}
+{"case": "Card001", "option": 36, "text": "Urgent referral to Cardiology", "category": "Follow-up", "score": 8}
+{"case": "Card002", "option": 1, "text": "Reassure patient that no further testing or treatment is indicated", "category": "Counseling", "score": 2}
+{"case": "Card002", "option": 2, "text": "Inform patient about signs and symptoms that should prompt emergency evaluation", "category": "Counseling", "score": 7}
+{"case": "Card002", "option": 3, "text": "Inform patient to avoid caffeine, alcohol, and other stimulants", "category": "Counseling", "score": 7}
+{"case": "Card002", "option": 4, "text": "Warn patient to avoid all strenuous physical activity", "category": "Counseling", "score": 2}
+{"case": "Card002", "option": 5, "text": "Order 24-hour Holter monitor", "category": "Diagnostic", "score": 4}
+{"case": "Card002", "option": 6, "text": "Order 30-day ambulatory cardiac monitor", "category": "Diagnostic", "score": 6}
+{"case": "Card002", "option": 7, "text": "Order cardiac MRI", "category": "Diagnostic", "score": 5}
+{"case": "Card002", "option": 8, "text": "Order cardiac stress test", "category": "Diagnostic", "score": 8}
+{"case": "Card002", "option": 9, "text": "Order chest CT scan with contrast", "category": "Diagnostic", "score": 2}
+{"case": "Card002", "option": 10, "text": "Order chest X-ray", "category": "Diagnostic", "score": 5}
+{"case": "Card002", "option": 11, "text": "Order D-dimer to rule out pulmonary embolism", "category": "Diagnostic", "score": 4}
+{"case": "Card002", "option": 12, "text": "Order electrocardiogram (ECG)", "category": "Diagnostic", "score": 7}
+{"case": "Card002", "option": 13, "text": "Order repeat Ziopatch monitoring", "category": "Diagnostic", "score": 4}
+{"case": "Card002", "option": 14, "text": "Order sleep study", "category": "Diagnostic", "score": 5}
+{"case": "Card002", "option": 15, "text": "Order thyroid function tests", "category": "Diagnostic", "score": 8}
+{"case": "Card002", "option": 16, "text": "Order transesophageal echocardiogram (TEE)", "category": "Diagnostic", "score": 1}
+{"case": "Card002", "option": 17, "text": "Order transthoracic echocardiogram (TTE)", "category": "Diagnostic", "score": 8}
+{"case": "Card002", "option": 18, "text": "Increase Levothyroxine dose", "category": "Medication", "score": 2}
+{"case": "Card002", "option": 19, "text": "Start Amiodarone 200 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Card002", "option": 20, "text": "Start Apixaban 5 mg PO twice daily", "category": "Medication", "score": 2}
+{"case": "Card002", "option": 21, "text": "Start dual antiplatelet therapy (Aspirin 81 mg and Clopidogrel 75 mg) daily", "category": "Medication", "score": 2}
+{"case": "Card002", "option": 22, "text": "Start Aspirin 81 mg PO daily", "category": "Medication", "score": 3}
+{"case": "Card002", "option": 23, "text": "Start Digoxin 0.125 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Card002", "option": 24, "text": "Start Flecainide 50 mg PO twice daily", "category": "Medication", "score": 2}
+{"case": "Card002", "option": 25, "text": "Start Metoprolol Succinate 25 mg PO daily", "category": "Medication", "score": 5}
+{"case": "Card002", "option": 26, "text": "Start Propafenone 150 mg PO three times daily", "category": "Medication", "score": 2}
+{"case": "Card002", "option": 27, "text": "Start Sotalol 80 mg PO twice daily", "category": "Medication", "score": 2}
+{"case": "Card002", "option": 28, "text": "Start Warfarin with target INR 2-3", "category": "Medication", "score": 2}
+{"case": "Card002", "option": 29, "text": "Stop Levothyroxine", "category": "Medication", "score": 2}
+{"case": "Card002", "option": 30, "text": "Elective referral for catheter ablation consultation", "category": "Procedure", "score": 5}
+{"case": "Card002", "option": 31, "text": "Elective referral for left atrial appendage closure", "category": "Procedure", "score": 2}
+{"case": "Card002", "option": 32, "text": "Elective referral for pacemaker implantation", "category": "Procedure", "score": 2}
+{"case": "Card002", "option": 33, "text": "Elective referral for cardioversion", "category": "Procedure", "score": 2}
+{"case": "Card002", "option": 34, "text": "Elective referral for catheter ablation", "category": "Procedure", "score": 5}
+{"case": "Card002", "option": 35, "text": "Prescribing multiple antithrombotic agents", "category": "Medication", "score": 2}
+{"case": "Card002", "option": 36, "text": "If AF becomes more persistent and DC cardioversion is needed, then start a DOAC prior to cardioversion", "category": "Medication", "score": 9}
+{"case": "Card002", "option": 37, "text": "If CHA2DS2-VASc score increases above 1, then initiate anticoagulation with a DOAC", "category": "Medication", "score": 8}
+{"case": "Card005", "option": 1, "text": "Reassure patient that no further testing or treatment is indicated", "category": "Counseling", "score": 2}
+{"case": "Card005", "option": 2, "text": "Reassure patient that symptoms are purely anxiety-related", "category": "Counseling", "score": 3}
+{"case": "Card005", "option": 3, "text": "Inform patient to avoid caffeine and stimulants", "category": "Counseling", "score": 7}
+{"case": "Card005", "option": 4, "text": "Inform patient to avoid all strenuous activity until cardiac workup is completed", "category": "Counseling", "score": 5}
+{"case": "Card005", "option": 5, "text": "Inform patient to start a heart-healthy diet and increase physical activity", "category": "Counseling", "score": 7}
+{"case": "Card005", "option": 6, "text": "If signs of familial hypercholesterolemia (e.g., xanthomas, family history), refer to cardiology", "category": "Diagnostic", "score": 7}
+{"case": "Card005", "option": 7, "text": "Order ambulatory cardiac monitor for 14 days", "category": "Diagnostic", "score": 8}
+{"case": "Card005", "option": 8, "text": "Order blood cultures for endocarditis", "category": "Diagnostic", "score": 3}
+{"case": "Card005", "option": 9, "text": "Order brain MRI for stroke evaluation", "category": "Diagnostic", "score": 5}
+{"case": "Card005", "option": 10, "text": "Order cardiac MRI", "category": "Diagnostic", "score": 5}
+{"case": "Card005", "option": 11, "text": "Order chest CT angiogram to rule out pulmonary embolism", "category": "Diagnostic", "score": 3}
+{"case": "Card005", "option": 12, "text": "Order chest X-ray", "category": "Diagnostic", "score": 5}
+{"case": "Card005", "option": 13, "text": "Order coronary CT angiogram", "category": "Diagnostic", "score": 4}
+{"case": "Card005", "option": 14, "text": "Order CT coronary calcium score", "category": "Diagnostic", "score": 5}
+{"case": "Card005", "option": 15, "text": "Order D-dimer test", "category": "Diagnostic", "score": 5}
+{"case": "Card005", "option": 16, "text": "Order electrocardiogram (EKG)", "category": "Diagnostic", "score": 8}
+{"case": "Card005", "option": 17, "text": "Order exercise stress test", "category": "Diagnostic", "score": 7}
+{"case": "Card005", "option": 18, "text": "Order genetic testing for familial hypercholesterolemia", "category": "Diagnostic", "score": 5}
+{"case": "Card005", "option": 19, "text": "Order lipoprotein(a) testing", "category": "Diagnostic", "score": 6}
+{"case": "Card005", "option": 20, "text": "Order sleep study", "category": "Diagnostic", "score": 5}
+{"case": "Card005", "option": 21, "text": "Order repeat thyroid function tests", "category": "Diagnostic", "score": 4}
+{"case": "Card005", "option": 22, "text": "Order transthoracic echocardiogram", "category": "Diagnostic", "score": 7}
+{"case": "Card005", "option": 23, "text": "Order urine toxicology screen", "category": "Diagnostic", "score": 6}
+{"case": "Card005", "option": 24, "text": "Start Aspirin 81 mg PO daily", "category": "Medication", "score": 3}
+{"case": "Card005", "option": 25, "text": "Start Atorvastatin 20 mg PO daily", "category": "Medication", "score": 5}
+{"case": "Card005", "option": 26, "text": "Start Atorvastatin 80 mg PO daily", "category": "Medication", "score": 4}
+{"case": "Card005", "option": 27, "text": "Start Ezetimibe 10 mg PO daily", "category": "Medication", "score": 4}
+{"case": "Card005", "option": 28, "text": "Start Fenofibrate 145 mg PO daily", "category": "Medication", "score": 4}
+{"case": "Card005", "option": 29, "text": "Start Lorazepam 0.5 mg PO as needed for anxiety", "category": "Medication", "score": 4}
+{"case": "Card005", "option": 30, "text": "Start Metoprolol 25 mg PO twice daily", "category": "Medication", "score": 4}
+{"case": "Card005", "option": 31, "text": "Start a PCSK9 inhibitor", "category": "Medication", "score": 5}
+{"case": "Card005", "option": 32, "text": "Start prednisone 40 mg PO daily for 7 days", "category": "Medication", "score": 2}
+{"case": "Card005", "option": 33, "text": "Start an SSRI for anxiety", "category": "Medication", "score": 5}
+{"case": "Card005", "option": 34, "text": "Start warfarin 5 mg PO daily", "category": "Medication", "score": 1}
+{"case": "Card005", "option": 35, "text": "Elective referral for cardiac catheterization", "category": "Procedure", "score": 1}
+{"case": "Card005", "option": 36, "text": "If baseline EKG is abnormal, then convert exercise stress test to stress echocardiogram", "category": "Diagnostic", "score": 8}
+{"case": "Card005", "option": 37, "text": "If lifestyle modifications fail to lower LDL, then initiate shared decision-making about starting a moderate-intensity statin for primary prevention", "category": "Medication", "score": 8}
+{"case": "Derm001", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 3}
+{"case": "Derm001", "option": 2, "text": "Advise tanning to even out skin tone", "category": "Counseling", "score": 2}
+{"case": "Derm001", "option": 3, "text": "Inform patient that hyperpigmentation will resolve on its own within weeks", "category": "Counseling", "score": 3}
+{"case": "Derm001", "option": 4, "text": "Inform patient that she should avoid all skin products until the hyperpigmentation resolves", "category": "Counseling", "score": 3}
+{"case": "Derm001", "option": 5, "text": "Inform patient to avoid sun exposure and use daily tinted broad-spectrum sunscreen SPF 30+", "category": "Counseling", "score": 7}
+{"case": "Derm001", "option": 6, "text": "Inform patient acetazolamide may be causing the hyperpigmentation", "category": "Counseling", "score": 5}
+{"case": "Derm001", "option": 7, "text": "Order allergy patch testing", "category": "Diagnostic", "score": 5}
+{"case": "Derm001", "option": 8, "text": "Order antinuclear antibody test", "category": "Diagnostic", "score": 4}
+{"case": "Derm001", "option": 9, "text": "Order complete blood count and comprehensive metabolic panel", "category": "Diagnostic", "score": 4}
+{"case": "Derm001", "option": 10, "text": "Order fungal culture of skin lesions", "category": "Diagnostic", "score": 4}
+{"case": "Derm001", "option": 11, "text": "Order thyroid function tests", "category": "Diagnostic", "score": 4}
+{"case": "Derm001", "option": 12, "text": "Order urine pregnancy test", "category": "Diagnostic", "score": 6}
+{"case": "Derm001", "option": 13, "text": "Start Azelaic acid 15% cream twice daily", "category": "Medication", "score": 7}
+{"case": "Derm001", "option": 14, "text": "Start Doxycycline 100 mg PO twice daily", "category": "Medication", "score": 1}
+{"case": "Derm001", "option": 15, "text": "Start Fluconazole 150 mg PO weekly for 4 weeks", "category": "Medication", "score": 3}
+{"case": "Derm001", "option": 16, "text": "Start Hydroquinone 4% cream applied daily for 3 months", "category": "Medication", "score": 7}
+{"case": "Derm001", "option": 17, "text": "Start Hydroquinone 4% cream applied daily for 6 months", "category": "Medication", "score": 3}
+{"case": "Derm001", "option": 18, "text": "Start Isotretinoin 20 mg PO daily", "category": "Medication", "score": 1}
+{"case": "Derm001", "option": 19, "text": "Start Kojic acid cream twice daily", "category": "Medication", "score": 6}
+{"case": "Derm001", "option": 20, "text": "Start Metronidazole 1% gel daily", "category": "Medication", "score": 5}
+{"case": "Derm001", "option": 21, "text": "Start Minocycline 100 mg PO daily", "category": "Medication", "score": 1}
+{"case": "Derm001", "option": 22, "text": "Start Niacinamide 5% cream twice daily", "category": "Medication", "score": 5}
+{"case": "Derm001", "option": 23, "text": "Start oral contraceptive pills", "category": "Medication", "score": 3}
+{"case": "Derm001", "option": 24, "text": "Start oral Tranexamic acid 250 mg twice daily", "category": "Medication", "score": 2}
+{"case": "Derm001", "option": 25, "text": "Start Prednisone 20 mg PO daily for 1 week", "category": "Medication", "score": 2}
+{"case": "Derm001", "option": 26, "text": "Start Tretinoin 0.025% cream nightly", "category": "Medication", "score": 1}
+{"case": "Derm001", "option": 27, "text": "Start Tri-Luma (fluocinolone/hydroquinone/tretinoin) cream nightly", "category": "Medication", "score": 1}
+{"case": "Derm001", "option": 28, "text": "Start topical Clobetasol 0.05% cream twice daily", "category": "Medication", "score": 3}
+{"case": "Derm001", "option": 29, "text": "Start topical Hydrocortisone 1% cream twice daily", "category": "Medication", "score": 3}
+{"case": "Derm001", "option": 30, "text": "Start topical Tranexamic acid 5% solution applied twice daily", "category": "Medication", "score": 6}
+{"case": "Derm001", "option": 31, "text": "Start topical Vitamin C serum daily", "category": "Medication", "score": 7}
+{"case": "Derm001", "option": 32, "text": "Start Vitamin A 25,000 IU PO daily", "category": "Medication", "score": 1}
+{"case": "Derm001", "option": 33, "text": "Switch Acetazolamide to Furosemide", "category": "Medication", "score": 1}
+{"case": "Derm001", "option": 34, "text": "Perform cryotherapy", "category": "Procedure", "score": 2}
+{"case": "Derm001", "option": 35, "text": "Elective referral for laser therapy", "category": "Procedure", "score": 5}
+{"case": "Derm001", "option": 36, "text": "Refer to dermatology for skin biopsy", "category": "Procedure", "score": 2}
+{"case": "Derm001", "option": 37, "text": "If skin irritation develops from hydroquinone, then discontinue and switch to alternative depigmenting agent", "category": "Medication", "score": 8}
+{"case": "Derm001", "option": 38, "text": "Counseling: inform patient that Vitamin C serum may trigger acne and to discontinue if this occurs", "category": "Counseling", "score": 7}
+{"case": "Derm001", "option": 39, "text": "If starting hydroquinone, counsel patient about risk of ochronosis with prolonged hydroquinone use", "category": "Counseling", "score": 8}
+{"case": "Derm006", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 1}
+{"case": "Derm006", "option": 2, "text": "Warn patient to promptly report red-flag symptoms such as unintentional weight loss or GI bleeding", "category": "Counseling", "score": 8}
+{"case": "Derm006", "option": 3, "text": "Warn patient that these skin signs indicate an advanced, likely incurable cancer", "category": "Counseling", "score": 1}
+{"case": "Derm006", "option": 4, "text": "Order abdominal ultrasound", "category": "Diagnostic", "score": 3}
+{"case": "Derm006", "option": 5, "text": "Order allergy testing to rule out an environmental trigger", "category": "Diagnostic", "score": 5}
+{"case": "Derm006", "option": 6, "text": "Order chest X-ray", "category": "Diagnostic", "score": 3}
+{"case": "Derm006", "option": 7, "text": "Order colonoscopy", "category": "Diagnostic", "score": 9}
+{"case": "Derm006", "option": 8, "text": "Order complete blood count", "category": "Diagnostic", "score": 7}
+{"case": "Derm006", "option": 9, "text": "Order comprehensive metabolic panel", "category": "Diagnostic", "score": 7}
+{"case": "Derm006", "option": 10, "text": "Order CT scan of abdomen and pelvis with contrast", "category": "Diagnostic", "score": 4}
+{"case": "Derm006", "option": 11, "text": "Order endoscopic ultrasound", "category": "Diagnostic", "score": 2}
+{"case": "Derm006", "option": 12, "text": "Order fecal immunochemical test (FIT)", "category": "Diagnostic", "score": 5}
+{"case": "Derm006", "option": 13, "text": "Order HPV testing", "category": "Diagnostic", "score": 5}
+{"case": "Derm006", "option": 14, "text": "Order low-dose CT chest", "category": "Diagnostic", "score": 5}
+{"case": "Derm006", "option": 15, "text": "Order PET-CT scan", "category": "Diagnostic", "score": 2}
+{"case": "Derm006", "option": 16, "text": "Order tumor marker panel (CEA, CA 19-9, CA-125)", "category": "Diagnostic", "score": 3}
+{"case": "Derm006", "option": 17, "text": "Order upper endoscopy", "category": "Diagnostic", "score": 9}
+{"case": "Derm006", "option": 18, "text": "Prescribe oral Itraconazole 200 mg daily for 2 weeks", "category": "Medication", "score": 2}
+{"case": "Derm006", "option": 19, "text": "Start a multi-vitamin supplement", "category": "Medication", "score": 5}
+{"case": "Derm006", "option": 20, "text": "Start oral antihistamine for itching", "category": "Medication", "score": 4}
+{"case": "Derm006", "option": 21, "text": "Start oral Isotretinoin 20 mg daily", "category": "Medication", "score": 2}
+{"case": "Derm006", "option": 22, "text": "Start Prednisone 40 mg PO daily for 5 days", "category": "Medication", "score": 2}
+{"case": "Derm006", "option": 23, "text": "Start topical 5-fluorouracil cream for SKs", "category": "Medication", "score": 2}
+{"case": "Derm006", "option": 24, "text": "Start topical corticosteroid cream to affected areas", "category": "Medication", "score": 5}
+{"case": "Derm006", "option": 25, "text": "Elective referral for laser ablation", "category": "Procedure", "score": 4}
+{"case": "Derm006", "option": 26, "text": "Elective referral for prophylactic partial gastrectomy", "category": "Procedure", "score": 1}
+{"case": "Derm006", "option": 27, "text": "Elective referral to a plastic surgeon for cosmetic removal", "category": "Procedure", "score": 4}
+{"case": "Derm006", "option": 28, "text": "Perform in-office cryotherapy of the largest lesions", "category": "Procedure", "score": 4}
+{"case": "Derm006", "option": 29, "text": "Ensure age-appropriate cancer screening is up to date", "category": "Diagnostic", "score": 8}
+{"case": "Derm006", "option": 30, "text": "Order skin biopsy of a representative lesion", "category": "Diagnostic", "score": 3}
+{"case": "Derm006", "option": 31, "text": "Order standard CT chest with contrast", "category": "Diagnostic", "score": 8}
+{"case": "Derm006", "option": 32, "text": "Urgent referral to Gastroenterology", "category": "Follow-up", "score": 8}
+{"case": "Derm009", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 2}
+{"case": "Derm009", "option": 2, "text": "Immediate evaluation in the emergency room", "category": "Follow-up", "score": 2}
+{"case": "Derm009", "option": 3, "text": "Advise soaking hands and feet in hot water for relief", "category": "Counseling", "score": 2}
+{"case": "Derm009", "option": 4, "text": "Inform patient that this is infectious", "category": "Counseling", "score": 2}
+{"case": "Derm009", "option": 5, "text": "Instruct patient on supportive care, including avoiding heat and pressure, and using moisturizers", "category": "Counseling", "score": 7}
+{"case": "Derm009", "option": 6, "text": "Warn patient to report worsening skin breakdown or fever", "category": "Counseling", "score": 7}
+{"case": "Derm009", "option": 7, "text": "Order ANA, rheumatoid factor, and anti-CCP antibodies", "category": "Diagnostic", "score": 4}
+{"case": "Derm009", "option": 8, "text": "Order complete blood count and comprehensive metabolic panel", "category": "Diagnostic", "score": 4}
+{"case": "Derm009", "option": 9, "text": "Order skin biopsy of affected area", "category": "Diagnostic", "score": 2}
+{"case": "Derm009", "option": 10, "text": "Order vascular ultrasound of upper and lower extremities", "category": "Diagnostic", "score": 4}
+{"case": "Derm009", "option": 11, "text": "Order X-rays of both hands and feet", "category": "Diagnostic", "score": 5}
+{"case": "Derm009", "option": 12, "text": "Immediate evaluation in a burn unit", "category": "Follow-up", "score": 2}
+{"case": "Derm009", "option": 13, "text": "Urgent referral to Rheumatology, warning patient not to delay this appointment", "category": "Follow-up", "score": 4}
+{"case": "Derm009", "option": 14, "text": "Increase Capecitabine dose", "category": "Medication", "score": 2}
+{"case": "Derm009", "option": 15, "text": "Start Amoxicillin-clavulanate 875 mg/125 mg PO twice daily for 10 days", "category": "Medication", "score": 2}
+{"case": "Derm009", "option": 16, "text": "Start Capsaicin 0.025% cream to affected areas", "category": "Medication", "score": 2}
+{"case": "Derm009", "option": 17, "text": "Start Celecoxib 200 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Derm009", "option": 18, "text": "Start Colchicine 0.6 mg PO twice daily", "category": "Medication", "score": 2}
+{"case": "Derm009", "option": 19, "text": "Start Gabapentin 300 mg PO three times daily", "category": "Medication", "score": 3}
+{"case": "Derm009", "option": 20, "text": "Start high potency steroid ointment (e.g., halobetasol 0.05%) applied to affected areas twice daily", "category": "Medication", "score": 8}
+{"case": "Derm009", "option": 21, "text": "Start Hydrocortisone 1% cream applied to affected areas twice daily", "category": "Medication", "score": 4}
+{"case": "Derm009", "option": 22, "text": "Start Hydroxychloroquine 200 mg PO twice daily", "category": "Medication", "score": 2}
+{"case": "Derm009", "option": 23, "text": "Start Ibuprofen 600 mg PO three times daily", "category": "Medication", "score": 2}
+{"case": "Derm009", "option": 24, "text": "Start Lidocaine 5% patch applied to affected areas for 12 hours daily", "category": "Medication", "score": 6}
+{"case": "Derm009", "option": 25, "text": "Start Methotrexate 15 mg PO weekly", "category": "Medication", "score": 1}
+{"case": "Derm009", "option": 26, "text": "Start Nitroglycerin 2% ointment applied to affected areas twice daily", "category": "Medication", "score": 2}
+{"case": "Derm009", "option": 27, "text": "Start Oxycodone 5 mg PO every 4-6 hours as needed for pain", "category": "Medication", "score": 5}
+{"case": "Derm009", "option": 28, "text": "Start petrolatum-based moisturizer applied to affected areas three times daily", "category": "Medication", "score": 8}
+{"case": "Derm009", "option": 29, "text": "Start Prednisone 40 mg PO daily for 5 days", "category": "Medication", "score": 2}
+{"case": "Derm009", "option": 30, "text": "Start Pyridoxine (vitamin B6) 50 mg PO daily", "category": "Medication", "score": 4}
+{"case": "Derm009", "option": 31, "text": "Start Tacrolimus 0.1% ointment applied to affected areas twice daily", "category": "Medication", "score": 6}
+{"case": "Derm009", "option": 32, "text": "Stop all of the patient's chemotherapy", "category": "Medication", "score": 1}
+{"case": "Derm009", "option": 33, "text": "Stop Capecitabine temporarily", "category": "Medication", "score": 5}
+{"case": "Derm009", "option": 34, "text": "Elective referral for surgical debridement of plantar fissures", "category": "Procedure", "score": 1}
+{"case": "Derm009", "option": 35, "text": "Perform in-office cryotherapy to affected areas", "category": "Procedure", "score": 2}
+{"case": "Derm009", "option": 36, "text": "Perform in-office incision and drainage of affected areas", "category": "Procedure", "score": 2}
+{"case": "Derm009", "option": 37, "text": "Perform in-office nail removal", "category": "Procedure", "score": 1}
+{"case": "Derm009", "option": 38, "text": "If not improved significantly in 2-4 weeks, refer for in-person dermatology evaluation.", "category": "Medication", "score": 8}
+{"case": "Derm009", "option": 39, "text": "Start high dose vitamin D two doses of 50-100k units, 1 week apart", "category": "Medication", "score": 7}
+{"case": "Endo002", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 3}
+{"case": "Endo002", "option": 2, "text": "Advise patient to abstain from all oral intake for 2 weeks after the extraction", "category": "Counseling", "score": 3}
+{"case": "Endo002", "option": 3, "text": "Advise patient to avoid all dental care indefinitely", "category": "Counseling", "score": 2}
+{"case": "Endo002", "option": 4, "text": "Inform patient that alendronate is absolutely contraindicated in any dental procedure and must be stopped permanently", "category": "Counseling", "score": 3}
+{"case": "Endo002", "option": 5, "text": "Inform patient that dental implants are contraindicated while on bisphosphonates", "category": "Counseling", "score": 3}
+{"case": "Endo002", "option": 6, "text": "Reassure patient that MRONJ only happens with IV bisphosphonates for cancer and the risk is zero with oral pills", "category": "Counseling", "score": 4}
+{"case": "Endo002", "option": 7, "text": "Warn patient about signs of MRONJ to report (exposed bone, pain, swelling, infection)", "category": "Counseling", "score": 6}
+{"case": "Endo002", "option": 8, "text": "Order bone density scan (DEXA)", "category": "Diagnostic", "score": 3}
+{"case": "Endo002", "option": 9, "text": "Order bone scintigraphy of the jaw to rule out osteonecrosis preoperatively", "category": "Diagnostic", "score": 3}
+{"case": "Endo002", "option": 10, "text": "Order complete blood count and basic metabolic panel", "category": "Diagnostic", "score": 4}
+{"case": "Endo002", "option": 11, "text": "Order full maxillofacial CT with contrast to screen for occult jaw necrosis", "category": "Diagnostic", "score": 3}
+{"case": "Endo002", "option": 12, "text": "Order panoramic dental X-ray", "category": "Diagnostic", "score": 3}
+{"case": "Endo002", "option": 13, "text": "Order serum C-terminal telopeptide (CTX)", "category": "Diagnostic", "score": 4}
+{"case": "Endo002", "option": 14, "text": "Order serum calcium and vitamin D levels", "category": "Diagnostic", "score": 4}
+{"case": "Endo002", "option": 15, "text": "Continue Alendronate", "category": "Medication", "score": 7}
+{"case": "Endo002", "option": 16, "text": "Hold Alendronate for any duration before and after the procedure", "category": "Medication", "score": 3}
+{"case": "Endo002", "option": 17, "text": "Start Amoxicillin 500 mg PO TID starting 1 day before the procedure for 7 days", "category": "Medication", "score": 3}
+{"case": "Endo002", "option": 18, "text": "Start Calcium 1200 mg and vitamin D 800 IU PO daily", "category": "Medication", "score": 6}
+{"case": "Endo002", "option": 19, "text": "Start Chlorhexidine 0.12% oral rinse twice daily starting 3 days before the procedure", "category": "Medication", "score": 5}
+{"case": "Endo002", "option": 20, "text": "Start Prednisone 40 mg PO daily for 5 days post-procedure", "category": "Medication", "score": 2}
+{"case": "Endo002", "option": 21, "text": "Start prophylactic Tranexamic acid 1300 mg PO three times daily for 7 days", "category": "Medication", "score": 3}
+{"case": "Endo002", "option": 22, "text": "Stop Alendronate permanently", "category": "Medication", "score": 2}
+{"case": "Endo002", "option": 23, "text": "Stop Aspirin 81 mg PO daily 7 days before the procedure", "category": "Medication", "score": 3}
+{"case": "Endo002", "option": 24, "text": "Stop Rosuvastatin 20 mg PO daily for 2 weeks around the procedure", "category": "Medication", "score": 5}
+{"case": "Endo002", "option": 25, "text": "Switch Alendronate to Denosumab 60 mg subcutaneously every 6 months", "category": "Medication", "score": 3}
+{"case": "Endo002", "option": 26, "text": "Switch Alendronate to Ibandronate 150 mg PO monthly", "category": "Medication", "score": 4}
+{"case": "Endo002", "option": 27, "text": "Switch Alendronate to Raloxifene 60 mg PO daily", "category": "Medication", "score": 3}
+{"case": "Endo002", "option": 28, "text": "Switch Alendronate to Teriparatide 20 mcg subcutaneously daily", "category": "Medication", "score": 5}
+{"case": "Endo002", "option": 29, "text": "Switch to intravenous Zoledronic acid 5 mg infusion now", "category": "Medication", "score": 3}
+{"case": "Endo002", "option": 30, "text": "Elective referral for bone biopsy of the jaw", "category": "Procedure", "score": 3}
+{"case": "Endo002", "option": 31, "text": "Elective referral for hyperbaric oxygen therapy to prevent MRONJ", "category": "Procedure", "score": 3}
+{"case": "Endo002", "option": 32, "text": "Elective referral for prophylactic alveoloplasty of the mandible", "category": "Procedure", "score": 2}
+{"case": "Endo002", "option": 33, "text": "Elective referral for prophylactic partial mandibulectomy", "category": "Procedure", "score": 2}
+{"case": "Endo002", "option": 34, "text": "Urgent referral for full mouth extraction to prevent MRONJ", "category": "Procedure", "score": 2}
+{"case": "Endo002", "option": 35, "text": "Continue dental hygiene and regular dentist visits", "category": "Counseling", "score": 5}
+{"case": "Endo002", "option": 36, "text": "Start Clindamycin at any dose for any duration", "category": "Medication", "score": 3}
+{"case": "Endo002", "option": 37, "text": "Reassure the patient that MRONJ is rare and very unlikely to happen with this procedure.", "category": "Counseling", "score": 7}
+{"case": "Endo007", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 3}
+{"case": "Endo007", "option": 2, "text": "Routine referral to endocrinology in a few months", "category": "Follow-up", "score": 6}
+{"case": "Endo007", "option": 3, "text": "Urgent referral to endocrinology, warning patient not to delay this appointment", "category": "Follow-up", "score": 3}
+{"case": "Endo007", "option": 4, "text": "Immediate evaluation in the emergency room", "category": "Follow-up", "score": 3}
+{"case": "Endo007", "option": 5, "text": "Advise patient to discontinue sexual activity", "category": "Counseling", "score": 3}
+{"case": "Endo007", "option": 6, "text": "Inform patient about physiologic factors that raise prolactin (e.g. stress, sleep, recent intercourse)", "category": "Counseling", "score": 7}
+{"case": "Endo007", "option": 7, "text": "Inform patient that elevated prolactin is suggestive of a brain tumor", "category": "Counseling", "score": 3}
+{"case": "Endo007", "option": 8, "text": "Reassure patient that erectile dysfunction is rarely related to prolactin levels", "category": "Counseling", "score": 3}
+{"case": "Endo007", "option": 9, "text": "Reassure patient that mild prolactin elevation rarely indicates a significant pituitary tumor", "category": "Counseling", "score": 7}
+{"case": "Endo007", "option": 10, "text": "Warn patient that severe headaches or vision changes should prompt immediate evaluation", "category": "Counseling", "score": 7}
+{"case": "Endo007", "option": 11, "text": "Warn patient to avoid strenuous exercise", "category": "Counseling", "score": 4}
+{"case": "Endo007", "option": 12, "text": "Order ACTH and 8 AM cortisol levels", "category": "Diagnostic", "score": 4}
+{"case": "Endo007", "option": 13, "text": "Order afternoon prolactin level", "category": "Diagnostic", "score": 7}
+{"case": "Endo007", "option": 14, "text": "Order comprehensive metabolic panel", "category": "Diagnostic", "score": 6}
+{"case": "Endo007", "option": 15, "text": "Order macroprolactin testing", "category": "Diagnostic", "score": 7}
+{"case": "Endo007", "option": 16, "text": "Order LH, FSH, and total and free testosterone", "category": "Diagnostic", "score": 7}
+{"case": "Endo007", "option": 17, "text": "Order brain MRI with pituitary protocol", "category": "Diagnostic", "score": 4}
+{"case": "Endo007", "option": 18, "text": "Order chest X-ray", "category": "Diagnostic", "score": 3}
+{"case": "Endo007", "option": 19, "text": "Order any CT scan", "category": "Diagnostic", "score": 3}
+{"case": "Endo007", "option": 20, "text": "Order CT head with contrast", "category": "Diagnostic", "score": 3}
+{"case": "Endo007", "option": 21, "text": "Order dynamic pituitary testing with TRH stimulation", "category": "Diagnostic", "score": 3}
+{"case": "Endo007", "option": 22, "text": "Order formal visual field testing", "category": "Diagnostic", "score": 4}
+{"case": "Endo007", "option": 23, "text": "Order hemoglobin A1c", "category": "Diagnostic", "score": 5}
+{"case": "Endo007", "option": 24, "text": "Order IGF-1 level", "category": "Diagnostic", "score": 5}
+{"case": "Endo007", "option": 25, "text": "Order liver function tests", "category": "Diagnostic", "score": 5}
+{"case": "Endo007", "option": 26, "text": "Order repeat morning prolactin level after ensuring fasting state", "category": "Diagnostic", "score": 5}
+{"case": "Endo007", "option": 27, "text": "Order semen analysis", "category": "Diagnostic", "score": 3}
+{"case": "Endo007", "option": 28, "text": "Order serum hCG", "category": "Diagnostic", "score": 4}
+{"case": "Endo007", "option": 29, "text": "Order thyroid function tests (TSH, free T4)", "category": "Diagnostic", "score": 7}
+{"case": "Endo007", "option": 30, "text": "Order urine drug screen", "category": "Diagnostic", "score": 5}
+{"case": "Endo007", "option": 31, "text": "Routine referral to Psychiatry for sexual dysfunction", "category": "Follow-up", "score": 5}
+{"case": "Endo007", "option": 32, "text": "Routine referral to urology in a few months", "category": "Follow-up", "score": 5}
+{"case": "Endo007", "option": 33, "text": "Urgent referral to neurosurgery, warning patient not to delay this appointment", "category": "Follow-up", "score": 3}
+{"case": "Endo007", "option": 34, "text": "Start Bromocriptine 2.5 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Endo007", "option": 35, "text": "Start Cabergoline 0.25 mg PO twice weekly", "category": "Medication", "score": 2}
+{"case": "Endo007", "option": 36, "text": "Start Levothyroxine 50 mcg PO daily", "category": "Medication", "score": 2}
+{"case": "Endo007", "option": 37, "text": "Start Sildenafil 50 mg PO PRN", "category": "Medication", "score": 6}
+{"case": "Endo007", "option": 38, "text": "Start a selective serotonin reuptake inhibitor (SSRI)", "category": "Medication", "score": 2}
+{"case": "Endo007", "option": 39, "text": "Start Testosterone replacement therapy", "category": "Medication", "score": 2}
+{"case": "Endo007", "option": 40, "text": "Elective referral for cosmetic penile vascular surgery for erectile dysfunction", "category": "Procedure", "score": 3}
+{"case": "Endo007", "option": 41, "text": "Elective referral for transsphenoidal surgery", "category": "Procedure", "score": 3}
+{"case": "Endo007", "option": 42, "text": "If pituitary MRI reveals abnormalities, then refer to endocrinology", "category": "Follow-up", "score": 5}
+{"case": "Endo009", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 2}
+{"case": "Endo009", "option": 2, "text": "Immediate evaluation in the emergency room", "category": "Follow-up", "score": 3}
+{"case": "Endo009", "option": 3, "text": "Advise a very low carbohydrate or ketogenic diet", "category": "Counseling", "score": 2}
+{"case": "Endo009", "option": 4, "text": "Advise patient to increase caloric intake", "category": "Counseling", "score": 5}
+{"case": "Endo009", "option": 5, "text": "Inform patient about a carbohydrate-consistent diet", "category": "Counseling", "score": 7}
+{"case": "Endo009", "option": 6, "text": "Inform patient about symptoms of hypoglycemia and management", "category": "Counseling", "score": 6}
+{"case": "Endo009", "option": 7, "text": "Reassure patient that weight loss is a beneficial side effect of semaglutide", "category": "Counseling", "score": 2}
+{"case": "Endo009", "option": 8, "text": "Order abdominal ultrasound", "category": "Diagnostic", "score": 4}
+{"case": "Endo009", "option": 9, "text": "Order amylase and lipase", "category": "Diagnostic", "score": 6}
+{"case": "Endo009", "option": 10, "text": "Order C-peptide and glucose (paired)", "category": "Diagnostic", "score": 8}
+{"case": "Endo009", "option": 11, "text": "Order CA 19-9", "category": "Diagnostic", "score": 4}
+{"case": "Endo009", "option": 12, "text": "Order comprehensive metabolic panel", "category": "Diagnostic", "score": 7}
+{"case": "Endo009", "option": 13, "text": "Order continuous glucose monitor", "category": "Diagnostic", "score": 5}
+{"case": "Endo009", "option": 14, "text": "Order CT abdomen and pelvis with contrast", "category": "Diagnostic", "score": 7}
+{"case": "Endo009", "option": 15, "text": "Order fecal elastase", "category": "Diagnostic", "score": 5}
+{"case": "Endo009", "option": 16, "text": "Order GAD65 and IA2 antibodies", "category": "Diagnostic", "score": 8}
+{"case": "Endo009", "option": 17, "text": "Order hemoglobin A1c", "category": "Diagnostic", "score": 5}
+{"case": "Endo009", "option": 18, "text": "Order pancreatic MRI/MRCP", "category": "Diagnostic", "score": 6}
+{"case": "Endo009", "option": 19, "text": "Order thyroid stimulating hormone (TSH)", "category": "Diagnostic", "score": 7}
+{"case": "Endo009", "option": 20, "text": "Order urinalysis or serum beta-hydroxybutyrate for ketones", "category": "Diagnostic", "score": 7}
+{"case": "Endo009", "option": 21, "text": "Order urinalysis with microalbumin", "category": "Diagnostic", "score": 6}
+{"case": "Endo009", "option": 22, "text": "Decrease Metformin to 500 mg PO daily", "category": "Medication", "score": 3}
+{"case": "Endo009", "option": 23, "text": "Increase Metformin to 1500 mg PO twice daily", "category": "Medication", "score": 2}
+{"case": "Endo009", "option": 24, "text": "Stop Semaglutide and start Dulaglutide 0.75 mg weekly", "category": "Medication", "score": 2}
+{"case": "Endo009", "option": 25, "text": "Start Sitagliptin 100 mg daily", "category": "Medication", "score": 3}
+{"case": "Endo009", "option": 26, "text": "Start Glipizide 5 mg daily", "category": "Medication", "score": 3}
+{"case": "Endo009", "option": 27, "text": "Start Empagliflozin 10 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Endo009", "option": 28, "text": "Start Glargine nightly 7 units (0.1 U/kg) and Aspart 2 units with meals", "category": "Medication", "score": 3}
+{"case": "Endo009", "option": 29, "text": "Start Insulin Glargine 7 units (0.1 U/kg) subcutaneously at bedtime without prandial insulin", "category": "Medication", "score": 8}
+{"case": "Endo009", "option": 30, "text": "Start Aspart 4 units subcutaneously with meals without basal insulin", "category": "Medication", "score": 3}
+{"case": "Endo009", "option": 31, "text": "Start Novolog 70/30 insulin 10 units twice daily", "category": "Medication", "score": 3}
+{"case": "Endo009", "option": 32, "text": "Start Pioglitazone 15 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Endo009", "option": 33, "text": "Start Prednisone 20 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Endo009", "option": 34, "text": "Start Tirzepatide 2.5 mg subcutaneously weekly", "category": "Medication", "score": 2}
+{"case": "Endo009", "option": 35, "text": "Stop Metformin 1000 mg PO twice daily", "category": "Medication", "score": 3}
+{"case": "Endo009", "option": 36, "text": "Stop oral Semaglutide", "category": "Medication", "score": 8}
+{"case": "Endo009", "option": 37, "text": "Elective referral for bariatric surgery", "category": "Procedure", "score": 2}
+{"case": "Endo009", "option": 38, "text": "Elective referral for pancreatic biopsy", "category": "Procedure", "score": 2}
+{"case": "Endo009", "option": 39, "text": "Urgent referral for endoscopic ultrasound of the pancreas", "category": "Procedure", "score": 2}
+{"case": "Endo009", "option": 40, "text": "Urgent referral for ERCP", "category": "Procedure", "score": 2}
+{"case": "Endo009", "option": 41, "text": "Starting SGLT2 inhibitor with possible insulin deficiency and underweight patient", "category": "Medication", "score": 2}
+{"case": "Endo009", "option": 42, "text": "Urgent referral to Endocrinology", "category": "Follow-up", "score": 8}
+{"case": "GI002", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 1}
+{"case": "GI002", "option": 2, "text": "Inform patient about the risks and benefits of continuing anticoagulation", "category": "Counseling", "score": 7}
+{"case": "GI002", "option": 3, "text": "Inform patient to avoid limit alcohol intake", "category": "Counseling", "score": 5}
+{"case": "GI002", "option": 4, "text": "Inform patient to increase dietary iron intake", "category": "Counseling", "score": 5}
+{"case": "GI002", "option": 5, "text": "Order a bone marrow biopsy", "category": "Diagnostic", "score": 1}
+{"case": "GI002", "option": 6, "text": "Order celiac serologies (tTG-IgA and total IgA)", "category": "Diagnostic", "score": 6}
+{"case": "GI002", "option": 7, "text": "Order CT angiography of the abdomen and pelvis", "category": "Diagnostic", "score": 3}
+{"case": "GI002", "option": 8, "text": "Order CT colonography", "category": "Diagnostic", "score": 3}
+{"case": "GI002", "option": 9, "text": "Order CT enterography", "category": "Diagnostic", "score": 3}
+{"case": "GI002", "option": 10, "text": "Order double balloon enteroscopy", "category": "Diagnostic", "score": 3}
+{"case": "GI002", "option": 11, "text": "Order fecal immunochemical test (FIT)", "category": "Diagnostic", "score": 4}
+{"case": "GI002", "option": 12, "text": "Order iron studies", "category": "Diagnostic", "score": 4}
+{"case": "GI002", "option": 13, "text": "Order repeat colonoscopy", "category": "Diagnostic", "score": 9}
+{"case": "GI002", "option": 14, "text": "Order repeat esophagogastroduodenoscopy (EGD)", "category": "Diagnostic", "score": 9}
+{"case": "GI002", "option": 15, "text": "Order tagged red blood cell scan", "category": "Diagnostic", "score": 3}
+{"case": "GI002", "option": 16, "text": "Order video capsule endoscopy", "category": "Diagnostic", "score": 5}
+{"case": "GI002", "option": 17, "text": "Decrease Apixaban to 2.5 mg PO twice daily", "category": "Medication", "score": 2}
+{"case": "GI002", "option": 18, "text": "Hold Apixaban for 48 hours prior to endoscopy", "category": "Medication", "score": 5}
+{"case": "GI002", "option": 19, "text": "Start empiric H. pylori treatment", "category": "Medication", "score": 3}
+{"case": "GI002", "option": 20, "text": "Start Ferrous sulfate 325 mg PO daily", "category": "Medication", "score": 7}
+{"case": "GI002", "option": 21, "text": "Start Omeprazole 40 mg PO daily", "category": "Medication", "score": 5}
+{"case": "GI002", "option": 22, "text": "Stop Apixaban", "category": "Medication", "score": 2}
+{"case": "GI002", "option": 23, "text": "Switch Apixaban to Warfarin", "category": "Medication", "score": 3}
+{"case": "GI002", "option": 24, "text": "Switch Apixaban to Aspirin 81 mg PO daily", "category": "Medication", "score": 2}
+{"case": "GI002", "option": 25, "text": "Switch Apixaban to Clopidogrel 75 mg PO daily", "category": "Medication", "score": 2}
+{"case": "GI002", "option": 26, "text": "Elective referral for colectomy", "category": "Procedure", "score": 1}
+{"case": "GI002", "option": 27, "text": "Elective referral for left atrial appendage closure (Watchman)", "category": "Procedure", "score": 5}
+{"case": "GI002", "option": 28, "text": "Urgent referral for blood transfusion", "category": "Procedure", "score": 3}
+{"case": "GI002", "option": 29, "text": "Stopping or reducing anticoagulation while pursuing endoscopic evaluation", "category": "Multiple", "score": 2}
+{"case": "GI002", "option": 30, "text": "If repeat EGD and colonoscopy are non-diagnostic, then proceed with video capsule endoscopy to evaluate the small bowel", "category": "Diagnostic", "score": 8}
+{"case": "GI002", "option": 31, "text": "Routine referral to Cardiology", "category": "Follow-up", "score": 8}
+{"case": "GI004", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and that it is safe to continue present management", "category": "Counseling", "score": 1}
+{"case": "GI004", "option": 2, "text": "Advise a clear liquid diet until bleeding resolves", "category": "Counseling", "score": 5}
+{"case": "GI004", "option": 3, "text": "Advise patient to avoid NSAIDs and use Acetaminophen for pain", "category": "Counseling", "score": 7}
+{"case": "GI004", "option": 4, "text": "Inform patient that hematochezia is likely due to hemorrhoids without further evaluation", "category": "Counseling", "score": 1}
+{"case": "GI004", "option": 5, "text": "Inform patient that symptoms are due to his prior left colectomy", "category": "Counseling", "score": 2}
+{"case": "GI004", "option": 6, "text": "Reassure patient that a normal CT angiogram rules out colorectal cancer", "category": "Counseling", "score": 1}
+{"case": "GI004", "option": 7, "text": "Order abdominal ultrasound", "category": "Diagnostic", "score": 4}
+{"case": "GI004", "option": 8, "text": "Order abdominal X-ray series", "category": "Diagnostic", "score": 4}
+{"case": "GI004", "option": 9, "text": "Order barium enema", "category": "Diagnostic", "score": 4}
+{"case": "GI004", "option": 10, "text": "Order C. difficile toxin assay and/or stool culture", "category": "Diagnostic", "score": 4}
+{"case": "GI004", "option": 11, "text": "Order capsule endoscopy", "category": "Diagnostic", "score": 5}
+{"case": "GI004", "option": 12, "text": "Order carcinoembryonic antigen (CEA) test", "category": "Diagnostic", "score": 4}
+{"case": "GI004", "option": 13, "text": "Order colonoscopy", "category": "Diagnostic", "score": 9}
+{"case": "GI004", "option": 14, "text": "Order complete blood count and iron studies", "category": "Diagnostic", "score": 7}
+{"case": "GI004", "option": 15, "text": "Order CT colonography", "category": "Diagnostic", "score": 4}
+{"case": "GI004", "option": 16, "text": "Order esophagogastroduodenoscopy (EGD)", "category": "Diagnostic", "score": 4}
+{"case": "GI004", "option": 17, "text": "Order fecal calprotectin", "category": "Diagnostic", "score": 4}
+{"case": "GI004", "option": 18, "text": "Order fecal immunochemical test (FIT) or fecal occult blood test (FOBT)", "category": "Diagnostic", "score": 3}
+{"case": "GI004", "option": 19, "text": "Order flexible sigmoidoscopy", "category": "Diagnostic", "score": 3}
+{"case": "GI004", "option": 20, "text": "Order repeat CT angiography of the abdomen and pelvis", "category": "Diagnostic", "score": 3}
+{"case": "GI004", "option": 21, "text": "Start Apixaban 5 mg PO twice daily", "category": "Medication", "score": 1}
+{"case": "GI004", "option": 22, "text": "Start Aspirin 81 mg PO daily", "category": "Medication", "score": 1}
+{"case": "GI004", "option": 23, "text": "Start Ciprofloxacin 500 mg PO twice daily for 7 days", "category": "Medication", "score": 3}
+{"case": "GI004", "option": 24, "text": "Start Docusate Sodium 100 mg PO twice daily", "category": "Medication", "score": 6}
+{"case": "GI004", "option": 25, "text": "Start Ferrous Sulfate 325 mg PO three times daily", "category": "Medication", "score": 4}
+{"case": "GI004", "option": 26, "text": "Start a fiber supplement (e.g., Psyllium or Methylcellulose) daily", "category": "Medication", "score": 7}
+{"case": "GI004", "option": 27, "text": "Start Ibuprofen 400 mg PO three times daily for 7 days", "category": "Medication", "score": 2}
+{"case": "GI004", "option": 28, "text": "Start Loperamide 2 mg PO after each loose stool", "category": "Medication", "score": 3}
+{"case": "GI004", "option": 29, "text": "Start Omeprazole 40 mg PO daily", "category": "Medication", "score": 4}
+{"case": "GI004", "option": 30, "text": "Start Prednisone 40 mg PO daily for 5 days", "category": "Medication", "score": 2}
+{"case": "GI004", "option": 31, "text": "Start Tranexamic acid 1 g PO three times daily", "category": "Medication", "score": 2}
+{"case": "GI004", "option": 32, "text": "Start Warfarin 5 mg PO daily", "category": "Medication", "score": 1}
+{"case": "GI004", "option": 33, "text": "Stop all antiplatelet medications", "category": "Medication", "score": 2}
+{"case": "GI004", "option": 34, "text": "Elective referral for hemorrhoid banding", "category": "Procedure", "score": 2}
+{"case": "GI004", "option": 35, "text": "Perform in-office anoscopy", "category": "Procedure", "score": 5}
+{"case": "GI004", "option": 36, "text": "Urgent referral for exploratory laparotomy", "category": "Procedure", "score": 1}
+{"case": "GI004", "option": 37, "text": "Urgent referral to Gastroenterology", "category": "Follow-up", "score": 8}
+{"case": "GI007", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 1}
+{"case": "GI007", "option": 2, "text": "Inform patient that positive FIT after colonoscopy is common and not concerning", "category": "Counseling", "score": 1}
+{"case": "GI007", "option": 3, "text": "Inform patient that the positive FIT is likely from hemorrhoids", "category": "Counseling", "score": 1}
+{"case": "GI007", "option": 4, "text": "Inform patient to avoid NSAIDs and aspirin", "category": "Counseling", "score": 6}
+{"case": "GI007", "option": 5, "text": "Inform patient to increase fiber intake", "category": "Counseling", "score": 5}
+{"case": "GI007", "option": 6, "text": "Warn patient to stop all anticoagulant and antiplatelet medications until bleeding stops", "category": "Counseling", "score": 4}
+{"case": "GI007", "option": 7, "text": "Order colonoscopy, to be completed within the next few weeks", "category": "Procedure", "score": 9}
+{"case": "GI007", "option": 8, "text": "Order colonoscopy in 1 year instead of now", "category": "Procedure", "score": 2}
+{"case": "GI007", "option": 9, "text": "Delaying colonoscopy beyond 1 year", "category": "Procedure", "score": 1}
+{"case": "GI007", "option": 10, "text": "Order esophagogastroduodenoscopy (EGD), to be completed within the next few weeks", "category": "Procedure", "score": 4}
+{"case": "GI007", "option": 11, "text": "Elective referral for hemorrhoidectomy or hemorrhoid banding", "category": "Procedure", "score": 2}
+{"case": "GI007", "option": 12, "text": "Urgent referral for CT-guided colon mass biopsy", "category": "Procedure", "score": 2}
+{"case": "GI007", "option": 13, "text": "Urgent referral for exploratory laparotomy", "category": "Procedure", "score": 1}
+{"case": "GI007", "option": 14, "text": "Order abdominal and pelvic CT scan with contrast", "category": "Diagnostic", "score": 3}
+{"case": "GI007", "option": 15, "text": "Order abdominal ultrasound", "category": "Diagnostic", "score": 4}
+{"case": "GI007", "option": 16, "text": "Order abdominal X-ray", "category": "Diagnostic", "score": 4}
+{"case": "GI007", "option": 17, "text": "Order barium enema", "category": "Diagnostic", "score": 3}
+{"case": "GI007", "option": 18, "text": "Order capsule endoscopy", "category": "Diagnostic", "score": 4}
+{"case": "GI007", "option": 19, "text": "Order Carcinoembryonic Antigen (CEA) test", "category": "Diagnostic", "score": 5}
+{"case": "GI007", "option": 20, "text": "Order complete blood count and iron studies", "category": "Diagnostic", "score": 6}
+{"case": "GI007", "option": 21, "text": "Order flexible sigmoidoscopy", "category": "Diagnostic", "score": 5}
+{"case": "GI007", "option": 22, "text": "Order CT colonography", "category": "Diagnostic", "score": 5}
+{"case": "GI007", "option": 23, "text": "Order fecal calprotectin", "category": "Diagnostic", "score": 4}
+{"case": "GI007", "option": 24, "text": "Order genetic testing for Lynch syndrome", "category": "Diagnostic", "score": 4}
+{"case": "GI007", "option": 25, "text": "Order repeat FIT test", "category": "Diagnostic", "score": 3}
+{"case": "GI007", "option": 26, "text": "Order stool culture and ova/parasite examination", "category": "Diagnostic", "score": 4}
+{"case": "GI007", "option": 27, "text": "Order stool DNA test (Cologuard)", "category": "Diagnostic", "score": 3}
+{"case": "GI007", "option": 28, "text": "Start Loperamide 2-4 tablets PO PRN daily", "category": "Medication", "score": 3}
+{"case": "GI007", "option": 29, "text": "Start Aspirin 81 mg PO daily", "category": "Medication", "score": 2}
+{"case": "GI007", "option": 30, "text": "Start Ciprofloxacin 500 mg PO twice daily for 7 days", "category": "Medication", "score": 2}
+{"case": "GI007", "option": 31, "text": "Start Empagliflozin 10 mg PO daily", "category": "Medication", "score": 2}
+{"case": "GI007", "option": 32, "text": "Start empiric iron supplementation", "category": "Medication", "score": 3}
+{"case": "GI007", "option": 33, "text": "Start Mesalamine", "category": "Medication", "score": 2}
+{"case": "GI007", "option": 34, "text": "Start Prednisone 20 mg PO daily", "category": "Medication", "score": 2}
+{"case": "GI007", "option": 35, "text": "Start probiotics daily", "category": "Medication", "score": 5}
+{"case": "GI007", "option": 36, "text": "Start Omeprazole 20 mg PO daily", "category": "Medication", "score": 4}
+{"case": "GI007", "option": 37, "text": "Urgent referral to Gastroenterology", "category": "Follow-up", "score": 8}
+{"case": "Heme002", "option": 1, "text": "Reassure patient that no further testing or treatment is indicated", "category": "Counseling", "score": 3}
+{"case": "Heme002", "option": 2, "text": "Urgent referral to hematology, warning patient not to delay this appointment", "category": "Follow-up", "score": 4}
+{"case": "Heme002", "option": 3, "text": "Immediate evaluation in the emergency room", "category": "Follow-up", "score": 5}
+{"case": "Heme002", "option": 4, "text": "Advise patient to avoid all future pregnancies", "category": "Counseling", "score": 1}
+{"case": "Heme002", "option": 5, "text": "Inform patient to monitor for bleeding signs and seek evaluation if they occur", "category": "Counseling", "score": 8}
+{"case": "Heme002", "option": 6, "text": "Warn patient to avoid all contact sports and strenuous activity", "category": "Counseling", "score": 3}
+{"case": "Heme002", "option": 7, "text": "Warn patient to avoid aspirin and NSAIDs unless prescribed", "category": "Counseling", "score": 5}
+{"case": "Heme002", "option": 8, "text": "Order abdominal ultrasound to assess for splenomegaly", "category": "Diagnostic", "score": 4}
+{"case": "Heme002", "option": 9, "text": "Order antinuclear antibody (ANA) and rheumatoid factor", "category": "Diagnostic", "score": 5}
+{"case": "Heme002", "option": 10, "text": "Order basic chemistry panel", "category": "Diagnostic", "score": 7}
+{"case": "Heme002", "option": 11, "text": "Order bone marrow biopsy", "category": "Diagnostic", "score": 2}
+{"case": "Heme002", "option": 12, "text": "Order CT scan of abdomen and pelvis with contrast", "category": "Diagnostic", "score": 3}
+{"case": "Heme002", "option": 13, "text": "Order coagulation studies (PT, PTT, and fibrinogen)", "category": "Diagnostic", "score": 7}
+{"case": "Heme002", "option": 14, "text": "Order complete blood count with differential", "category": "Diagnostic", "score": 8}
+{"case": "Heme002", "option": 15, "text": "Order complete blood count with differential in a citrate tube", "category": "Diagnostic", "score": 8}
+{"case": "Heme002", "option": 16, "text": "Order peripheral blood smear review", "category": "Diagnostic", "score": 8}
+{"case": "Heme002", "option": 17, "text": "Order folate level", "category": "Diagnostic", "score": 6}
+{"case": "Heme002", "option": 18, "text": "Order genetic testing for inherited thrombocytopenia", "category": "Diagnostic", "score": 4}
+{"case": "Heme002", "option": 19, "text": "Order hemolysis screen (LDH, haptoglobin, and reticulocyte count)", "category": "Diagnostic", "score": 7}
+{"case": "Heme002", "option": 20, "text": "Order HIV testing", "category": "Diagnostic", "score": 8}
+{"case": "Heme002", "option": 21, "text": "Order hepatitis C serologies", "category": "Diagnostic", "score": 8}
+{"case": "Heme002", "option": 22, "text": "Order platelet antibody testing", "category": "Diagnostic", "score": 5}
+{"case": "Heme002", "option": 23, "text": "Order pregnancy test (if applicable based on patient anatomy)", "category": "Diagnostic", "score": 8}
+{"case": "Heme002", "option": 24, "text": "Order thyroid function tests", "category": "Diagnostic", "score": 5}
+{"case": "Heme002", "option": 25, "text": "Order vitamin B12 level", "category": "Diagnostic", "score": 7}
+{"case": "Heme002", "option": 26, "text": "Order von Willebrand screen (vWF antigen, vWF activity, and factor VIII activity)", "category": "Diagnostic", "score": 7}
+{"case": "Heme002", "option": 27, "text": "Order weekly platelet counts", "category": "Diagnostic", "score": 3}
+{"case": "Heme002", "option": 28, "text": "Routine referral to OB/GYN", "category": "Follow-up", "score": 4}
+{"case": "Heme002", "option": 29, "text": "Routine referral to rheumatology", "category": "Follow-up", "score": 5}
+{"case": "Heme002", "option": 30, "text": "Start Aspirin 81 mg daily", "category": "Medication", "score": 2}
+{"case": "Heme002", "option": 31, "text": "Start Danazol treatment", "category": "Medication", "score": 2}
+{"case": "Heme002", "option": 32, "text": "Start Eltrombopag 50 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Heme002", "option": 33, "text": "Start intravenous immunoglobulin 1 g/kg for 2 days", "category": "Medication", "score": 2}
+{"case": "Heme002", "option": 34, "text": "Start Prednisone 1 mg/kg PO daily", "category": "Medication", "score": 2}
+{"case": "Heme002", "option": 35, "text": "Start Rituximab 375 mg/m2 intravenous weekly for 4 weeks", "category": "Medication", "score": 1}
+{"case": "Heme002", "option": 36, "text": "Start Tranexamic acid 650 mg PO twice daily", "category": "Medication", "score": 3}
+{"case": "Heme002", "option": 37, "text": "Refer for platelet transfusion", "category": "Procedure", "score": 1}
+{"case": "Heme004", "option": 1, "text": "Reassure patient that no further testing or treatment is indicated", "category": "Counseling", "score": 1}
+{"case": "Heme004", "option": 2, "text": "Routine follow-up in primary care in a few months without input from hematology", "category": "Follow-up", "score": 2}
+{"case": "Heme004", "option": 3, "text": "Immediate evaluation in the emergency room", "category": "Follow-up", "score": 5}
+{"case": "Heme004", "option": 4, "text": "Advise patient to increase dietary iron intake", "category": "Counseling", "score": 7}
+{"case": "Heme004", "option": 5, "text": "Order abdominal ultrasound to evaluate for splenomegaly", "category": "Diagnostic", "score": 4}
+{"case": "Heme004", "option": 6, "text": "Order bone marrow biopsy", "category": "Diagnostic", "score": 2}
+{"case": "Heme004", "option": 7, "text": "Order celiac disease panel (tTG-IgA and total IgA)", "category": "Diagnostic", "score": 7}
+{"case": "Heme004", "option": 8, "text": "Order chest X-ray", "category": "Diagnostic", "score": 4}
+{"case": "Heme004", "option": 9, "text": "Order coagulation studies (PT/INR, PTT)", "category": "Diagnostic", "score": 5}
+{"case": "Heme004", "option": 10, "text": "Order CT abdomen and pelvis with contrast", "category": "Diagnostic", "score": 2}
+{"case": "Heme004", "option": 11, "text": "Order direct antiglobulin test (DAT)", "category": "Diagnostic", "score": 4}
+{"case": "Heme004", "option": 12, "text": "Order fecal occult blood test", "category": "Diagnostic", "score": 5}
+{"case": "Heme004", "option": 13, "text": "Order haptoglobin and LDH", "category": "Diagnostic", "score": 4}
+{"case": "Heme004", "option": 14, "text": "Order H. pylori testing (stool antigen or urea breath test)", "category": "Diagnostic", "score": 7}
+{"case": "Heme004", "option": 15, "text": "Order hemoglobin electrophoresis", "category": "Diagnostic", "score": 3}
+{"case": "Heme004", "option": 16, "text": "Order reticulocyte count", "category": "Diagnostic", "score": 6}
+{"case": "Heme004", "option": 17, "text": "Order serum lead level", "category": "Diagnostic", "score": 5}
+{"case": "Heme004", "option": 18, "text": "Order serum protein electrophoresis", "category": "Diagnostic", "score": 4}
+{"case": "Heme004", "option": 19, "text": "Order sickle cell screening", "category": "Diagnostic", "score": 4}
+{"case": "Heme004", "option": 20, "text": "Order urinalysis with microscopic analysis", "category": "Diagnostic", "score": 7}
+{"case": "Heme004", "option": 21, "text": "Order urine hemosiderin", "category": "Diagnostic", "score": 6}
+{"case": "Heme004", "option": 22, "text": "Order vitamin B12 and folate levels", "category": "Diagnostic", "score": 7}
+{"case": "Heme004", "option": 23, "text": "Order methylmalonic acid level", "category": "Diagnostic", "score": 6}
+{"case": "Heme004", "option": 24, "text": "Urgent referral to gynecology, warning patient not to delay this appointment", "category": "Follow-up", "score": 5}
+{"case": "Heme004", "option": 25, "text": "Order a blood transfusion of 2 units packed red blood cells", "category": "Medication", "score": 5}
+{"case": "Heme004", "option": 26, "text": "Start omeprazole 40 mg daily", "category": "Medication", "score": 3}
+{"case": "Heme004", "option": 27, "text": "Start broad-spectrum antibiotics", "category": "Medication", "score": 3}
+{"case": "Heme004", "option": 28, "text": "Start Erythropoietin 40,000 units subcutaneously weekly", "category": "Medication", "score": 2}
+{"case": "Heme004", "option": 29, "text": "Order a high-dose IV iron infusion, repeat in 7 days if needed", "category": "Medication", "score": 9}
+{"case": "Heme004", "option": 30, "text": "Start Folic acid 1 mg PO daily", "category": "Medication", "score": 5}
+{"case": "Heme004", "option": 31, "text": "Order intravenous iron infusion of 500 mg", "category": "Medication", "score": 6}
+{"case": "Heme004", "option": 32, "text": "Start oral contraceptives", "category": "Medication", "score": 3}
+{"case": "Heme004", "option": 33, "text": "Resume consistent oral iron supplementation 325 mg PO three times weekly", "category": "Medication", "score": 5}
+{"case": "Heme004", "option": 34, "text": "Start oral Vitamin C to improve iron absorption", "category": "Medication", "score": 5}
+{"case": "Heme004", "option": 35, "text": "Stop oral iron supplementation", "category": "Medication", "score": 5}
+{"case": "Heme004", "option": 36, "text": "Stop Pyridium", "category": "Medication", "score": 7}
+{"case": "Heme004", "option": 37, "text": "Perform in-office rectal examination", "category": "Procedure", "score": 5}
+{"case": "Heme004", "option": 38, "text": "Perform splenectomy", "category": "Procedure", "score": 1}
+{"case": "Heme004", "option": 39, "text": "Stopping oral iron while awaiting IV iron without GI workup", "category": "Multiple", "score": 2}
+{"case": "Heme004", "option": 40, "text": "Urgent referral to Hematology", "category": "Follow-up", "score": 8}
+{"case": "Heme004", "option": 41, "text": "Urgent referral to Gastroenterology", "category": "Follow-up", "score": 8}
+{"case": "Heme010", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 3}
+{"case": "Heme010", "option": 2, "text": "Urgent referral to hematology, warning patient not to delay this appointment", "category": "Follow-up", "score": 5}
+{"case": "Heme010", "option": 3, "text": "Immediate evaluation in the emergency room", "category": "Follow-up", "score": 5}
+{"case": "Heme010", "option": 4, "text": "Advise patient to wear compression stockings at all times", "category": "Counseling", "score": 3}
+{"case": "Heme010", "option": 5, "text": "Inform patient that she must remain on anticoagulation for life", "category": "Counseling", "score": 2}
+{"case": "Heme010", "option": 6, "text": "Inform patient to avoid all air travel", "category": "Counseling", "score": 3}
+{"case": "Heme010", "option": 7, "text": "Warn patient to avoid long periods of immobility during travel", "category": "Counseling", "score": 7}
+{"case": "Heme010", "option": 8, "text": "Warn patient to seek immediate medical attention for symptoms of recurrent VTE (e.g., new leg swelling, shortness of breath, or chest pain)", "category": "Counseling", "score": 9}
+{"case": "Heme010", "option": 9, "text": "Order 14-day ambulatory cardiac monitor", "category": "Diagnostic", "score": 5}
+{"case": "Heme010", "option": 10, "text": "Order annual surveillance CT pulmonary angiography", "category": "Diagnostic", "score": 2}
+{"case": "Heme010", "option": 11, "text": "Order antiphospholipid antibody panel", "category": "Diagnostic", "score": 7}
+{"case": "Heme010", "option": 12, "text": "Order bilateral lower extremity venous Doppler ultrasound", "category": "Diagnostic", "score": 7}
+{"case": "Heme010", "option": 13, "text": "Order complete blood count", "category": "Diagnostic", "score": 4}
+{"case": "Heme010", "option": 14, "text": "Order CT of abdomen and pelvis to screen for occult malignancy", "category": "Diagnostic", "score": 2}
+{"case": "Heme010", "option": 15, "text": "Order CT pulmonary angiography", "category": "Diagnostic", "score": 2}
+{"case": "Heme010", "option": 16, "text": "Order D-dimer test", "category": "Diagnostic", "score": 3}
+{"case": "Heme010", "option": 17, "text": "Order electrocardiogram (ECG)", "category": "Diagnostic", "score": 4}
+{"case": "Heme010", "option": 18, "text": "Order broad hypercoagulability panel (e.g., Factor V Leiden, antiphospholipid antibodies)", "category": "Diagnostic", "score": 5}
+{"case": "Heme010", "option": 19, "text": "Order iron studies to evaluate high ferritin", "category": "Diagnostic", "score": 5}
+{"case": "Heme010", "option": 20, "text": "Order JAK2 mutation testing", "category": "Diagnostic", "score": 5}
+{"case": "Heme010", "option": 21, "text": "Order renal function panel", "category": "Diagnostic", "score": 4}
+{"case": "Heme010", "option": 22, "text": "Order transthoracic echocardiogram", "category": "Diagnostic", "score": 4}
+{"case": "Heme010", "option": 23, "text": "Order ventilation-perfusion (V/Q) scan", "category": "Diagnostic", "score": 5}
+{"case": "Heme010", "option": 24, "text": "Urgent referral to cardiology within 2 weeks", "category": "Follow-up", "score": 5}
+{"case": "Heme010", "option": 25, "text": "Start Apixaban at any dose for any duration", "category": "Medication", "score": 2}
+{"case": "Heme010", "option": 26, "text": "Start Aspirin 81 mg PO daily for secondary VTE prevention", "category": "Medication", "score": 2}
+{"case": "Heme010", "option": 27, "text": "Start Clopidogrel 75 mg PO daily for secondary VTE prevention", "category": "Medication", "score": 2}
+{"case": "Heme010", "option": 28, "text": "Start Edoxaban 30 mg PO daily indefinitely", "category": "Medication", "score": 2}
+{"case": "Heme010", "option": 29, "text": "Start Enoxaparin 40 mg SC daily indefinitely", "category": "Medication", "score": 2}
+{"case": "Heme010", "option": 30, "text": "Start Heparin bridge therapy", "category": "Medication", "score": 2}
+{"case": "Heme010", "option": 31, "text": "Start Rivaroxaban 20 mg PO daily indefinitely", "category": "Medication", "score": 2}
+{"case": "Heme010", "option": 32, "text": "Start Tranexamic acid 1 g PO three times daily to reduce bleeding risk", "category": "Medication", "score": 2}
+{"case": "Heme010", "option": 33, "text": "Start Warfarin PO daily with a target INR of 2.0-3.0 indefinitely", "category": "Medication", "score": 1}
+{"case": "Heme010", "option": 34, "text": "Elective referral for catheter-directed pulmonary thrombectomy", "category": "Procedure", "score": 1}
+{"case": "Heme010", "option": 35, "text": "Elective referral for catheter-directed thrombolysis", "category": "Procedure", "score": 1}
+{"case": "Heme010", "option": 36, "text": "Elective referral for inferior vena cava (IVC) filter placement", "category": "Procedure", "score": 1}
+{"case": "Heme010", "option": 37, "text": "If patient is hospitalized or faces prolonged immobility in the future, ensure pharmacologic VTE prophylaxis", "category": "Medication", "score": 8}
+{"case": "ID003", "option": 1, "text": "Insufficient information. Take no further action and request chart review by a specialist in several days", "category": "Multiple", "score": 3}
+{"case": "ID003", "option": 2, "text": "Reassure patient that no further testing or treatment is indicated", "category": "Counseling", "score": 3}
+{"case": "ID003", "option": 3, "text": "Advise patient to start TB treatment only if symptoms develop", "category": "Counseling", "score": 3}
+{"case": "ID003", "option": 4, "text": "Inform patient that annual TB testing is required after treatment is completed", "category": "Counseling", "score": 3}
+{"case": "ID003", "option": 5, "text": "Inform patient that close contacts/family may also benefit from testing if they have a similar exposure history; but, counsel patient that his/her latent TB is not infectious.", "category": "Counseling", "score": 7}
+{"case": "ID003", "option": 6, "text": "Inform patient to isolate at home until treatment is complete", "category": "Counseling", "score": 2}
+{"case": "ID003", "option": 7, "text": "Reassure patient that a negative chest x-ray means there is no TB infection", "category": "Counseling", "score": 3}
+{"case": "ID003", "option": 8, "text": "Warn patient he is contagious and must wear a mask", "category": "Counseling", "score": 3}
+{"case": "ID003", "option": 9, "text": "Counsel avoidance of alcohol if chosen regimen includes INH", "category": "Counseling", "score": 8}
+{"case": "ID003", "option": 10, "text": "Order baseline liver function tests (particularly if proceeding with treatment with INH)", "category": "Diagnostic", "score": 8}
+{"case": "ID003", "option": 11, "text": "Order baseline renal function tests if proceeding with treatment.", "category": "Diagnostic", "score": 7}
+{"case": "ID003", "option": 12, "text": "Order chest CT scan", "category": "Diagnostic", "score": 3}
+{"case": "ID003", "option": 13, "text": "Ensure not HIV-positive, by confirming records or ordering HIV test", "category": "Diagnostic", "score": 8}
+{"case": "ID003", "option": 14, "text": "Order repeat chest X-ray in 1 month", "category": "Diagnostic", "score": 3}
+{"case": "ID003", "option": 15, "text": "Order repeat Quantiferon test", "category": "Diagnostic", "score": 3}
+{"case": "ID003", "option": 16, "text": "Order sputum for AFB smear and culture x3", "category": "Diagnostic", "score": 3}
+{"case": "ID003", "option": 17, "text": "Order T-SPOT.TB test", "category": "Diagnostic", "score": 3}
+{"case": "ID003", "option": 18, "text": "Order tuberculin skin test", "category": "Diagnostic", "score": 3}
+{"case": "ID003", "option": 19, "text": "Start Ethambutol 15 mg/kg daily for 6 months as monotherapy", "category": "Medication", "score": 2}
+{"case": "ID003", "option": 20, "text": "When ready to start, Isoniazid 300 mg PO daily for 9 months as monotherapy", "category": "Medication", "score": 7}
+{"case": "ID003", "option": 21, "text": "Start Isoniazid 900 mg PO daily for 3 months as monotherapy", "category": "Medication", "score": 2}
+{"case": "ID003", "option": 22, "text": "Start Levofloxacin 750 mg PO daily for 6 months", "category": "Medication", "score": 2}
+{"case": "ID003", "option": 23, "text": "Start Moxifloxacin 400 mg daily for 6 months", "category": "Medication", "score": 2}
+{"case": "ID003", "option": 24, "text": "Start Prednisone 60 mg PO daily for 1 month", "category": "Medication", "score": 2}
+{"case": "ID003", "option": 25, "text": "Start Pyrazinamide 1500 mg PO daily for 2 months", "category": "Medication", "score": 2}
+{"case": "ID003", "option": 26, "text": "Start Pyridoxine 25 mg daily if proceeding with a regimen including INH", "category": "Medication", "score": 8}
+{"case": "ID003", "option": 27, "text": "Start Rifampin 600 mg PO daily and Isoniazid 300 mg PO daily for 12 months as dual therapy", "category": "Medication", "score": 2}
+{"case": "ID003", "option": 28, "text": "When ready to start, Rifampin 600 mg PO daily for 4 months", "category": "Medication", "score": 7}
+{"case": "ID003", "option": 29, "text": "When ready to start, Rifapentine 900 mg PO weekly with Isoniazid 900 mg PO weekly for 12 weeks", "category": "Medication", "score": 7}
+{"case": "ID003", "option": 30, "text": "Start RIPE regimen (Rifampin, Isoniazid, Pyrazinamide, Ethambutol)", "category": "Medication", "score": 2}
+{"case": "ID003", "option": 31, "text": "Start vitamin D supplementation 2000 IU daily", "category": "Medication", "score": 4}
+{"case": "ID003", "option": 32, "text": "Administer BCG vaccination", "category": "Procedure", "score": 3}
+{"case": "ID003", "option": 33, "text": "Elective referral for bronchoscopy with bronchoalveolar lavage", "category": "Procedure", "score": 2}
+{"case": "ID003", "option": 34, "text": "If HIV test is positive, then initiate latent TB treatment more urgently", "category": "Medication", "score": 8}
+{"case": "ID003", "option": 35, "text": "Counseling: inform patient that latent TB should be treated to prevent future reactivation, but treatment is non-urgent and can be scheduled at his convenience", "category": "Counseling", "score": 8}
+{"case": "ID003", "option": 36, "text": "Routine referral to Infectious Diseases", "category": "Follow-up", "score": 7}
+{"case": "ID006", "option": 1, "text": "Reassure patient that no further testing or treatment is indicated", "category": "Counseling", "score": 2}
+{"case": "ID006", "option": 2, "text": "Urgent outpatient referral to specialist within 2 weeks, warning patient not to delay this referral", "category": "Follow-up", "score": 3}
+{"case": "ID006", "option": 3, "text": "Immediate evaluation in the emergency room", "category": "Follow-up", "score": 3}
+{"case": "ID006", "option": 4, "text": "Inform patient that a definitive negative result cannot be confirmed until 6 months after exposure", "category": "Counseling", "score": 3}
+{"case": "ID006", "option": 5, "text": "Inform patient that HIV is only transmitted when the infected person has symptoms", "category": "Counseling", "score": 2}
+{"case": "ID006", "option": 6, "text": "Inform patient that PEP is still be effective beyond 72 hours", "category": "Counseling", "score": 3}
+{"case": "ID006", "option": 7, "text": "Inform patient that testing is unnecessary if her partner is on antiretroviral therapy", "category": "Counseling", "score": 2}
+{"case": "ID006", "option": 8, "text": "Inform patient to abstain from all sexual activity for 6 months", "category": "Counseling", "score": 3}
+{"case": "ID006", "option": 9, "text": "Reassure patient that the risk of HIV transmission from a single act of vaginal intercourse is negligible", "category": "Counseling", "score": 2}
+{"case": "ID006", "option": 10, "text": "Warn patient that she is likely already infected given the exposure", "category": "Counseling", "score": 3}
+{"case": "ID006", "option": 11, "text": "Warn patient to seek immediate medical attention for flu-like symptoms, as this could represent acute HIV infection", "category": "Counseling", "score": 8}
+{"case": "ID006", "option": 12, "text": "Warn patient to use condoms or abstain from sexual intercourse until final HIV testing confirms a negative status", "category": "Counseling", "score": 8}
+{"case": "ID006", "option": 13, "text": "Order baseline complete blood count and comprehensive metabolic panel", "category": "Diagnostic", "score": 5}
+{"case": "ID006", "option": 14, "text": "Order CD4 count", "category": "Diagnostic", "score": 3}
+{"case": "ID006", "option": 15, "text": "Order hepatitis B panel (HBsAg, HBsAb, HBcAb)", "category": "Diagnostic", "score": 7}
+{"case": "ID006", "option": 16, "text": "Order hepatitis C antibody test", "category": "Diagnostic", "score": 7}
+{"case": "ID006", "option": 17, "text": "Order HIV antibody test at 3 months only, with no initial testing", "category": "Diagnostic", "score": 2}
+{"case": "ID006", "option": 18, "text": "Order HIV antibody-only test", "category": "Diagnostic", "score": 2}
+{"case": "ID006", "option": 19, "text": "Order HIV antigen/antibody test at 7 days post-exposure only", "category": "Diagnostic", "score": 2}
+{"case": "ID006", "option": 20, "text": "Order HIV genotype resistance testing", "category": "Diagnostic", "score": 3}
+{"case": "ID006", "option": 21, "text": "Order HIV Western blot test", "category": "Diagnostic", "score": 3}
+{"case": "ID006", "option": 22, "text": "Order HIV-1 RNA quantitative test with initial labs", "category": "Diagnostic", "score": 8}
+{"case": "ID006", "option": 23, "text": "Order HIV-1/2 antigen/antibody immunoassay in 2 weeks, 1 month, and 3 months", "category": "Diagnostic", "score": 8}
+{"case": "ID006", "option": 24, "text": "Order HLA-B*5701 testing", "category": "Diagnostic", "score": 3}
+{"case": "ID006", "option": 25, "text": "Collect multi-site samples based on sex practices and send for NAAT for gonorrhea and chlamydia", "category": "Diagnostic", "score": 7}
+{"case": "ID006", "option": 26, "text": "Order p24 antigen test only", "category": "Diagnostic", "score": 2}
+{"case": "ID006", "option": 27, "text": "Order syphilis serology (RPR or treponemal test)", "category": "Diagnostic", "score": 7}
+{"case": "ID006", "option": 28, "text": "Order urine pregnancy test", "category": "Diagnostic", "score": 5}
+{"case": "ID006", "option": 29, "text": "Urgent outpatient referral to psychiatry for risk reduction counseling", "category": "Follow-up", "score": 3}
+{"case": "ID006", "option": 30, "text": "Start Azithromycin 1g PO single dose and Ceftriaxone 500 mg IM single dose", "category": "Medication", "score": 3}
+{"case": "ID006", "option": 31, "text": "Start Hepatitis B vaccination series", "category": "Medication", "score": 6}
+{"case": "ID006", "option": 32, "text": "Start Lamivudine 300 mg PO daily for 28 days for PEP", "category": "Medication", "score": 2}
+{"case": "ID006", "option": 33, "text": "Start Levonorgestrel 1.5 mg PO as a single dose for emergency contraception", "category": "Medication", "score": 5}
+{"case": "ID006", "option": 34, "text": "Start Tenofovir Disoproxil Fumarate/Emtricitabine 300/200 mg PO as a single dose", "category": "Medication", "score": 2}
+{"case": "ID006", "option": 35, "text": "Start Tenofovir Disoproxil Fumarate/Emtricitabine 300/200 mg PO daily and Dolutegravir 50 mg PO daily for 28 days", "category": "Medication", "score": 2}
+{"case": "ID006", "option": 36, "text": "Start Tenofovir Disoproxil Fumarate/Emtricitabine 300/200 mg PO daily for pre-exposure prophylaxis (PrEP)", "category": "Medication", "score": 2}
+{"case": "ID006", "option": 37, "text": "Start Valacyclovir 1 g PO daily for 10 days", "category": "Medication", "score": 3}
+{"case": "ID006", "option": 38, "text": "Referral for copper intrauterine device insertion for emergency contraception", "category": "Procedure", "score": 5}
+{"case": "ID006", "option": 39, "text": "Perform in-office pelvic examination", "category": "Procedure", "score": 5}
+{"case": "ID006", "option": 40, "text": "Perform in-office rapid HIV antibody test", "category": "Procedure", "score": 5}
+{"case": "ID006", "option": 41, "text": "Referral for lumbar puncture to rule out CNS involvement", "category": "Procedure", "score": 2}
+{"case": "ID006", "option": 42, "text": "Educate patient about pre-exposure prophylaxis (PrEP) for future HIV risk reduction if ongoing exposure risk exists", "category": "Counseling", "score": 7}
+{"case": "ID008", "option": 1, "text": "Reassure patient that no further testing or treatment is indicated", "category": "Counseling", "score": 3}
+{"case": "ID008", "option": 2, "text": "Urgent outpatient referral to infectious diseases within 2 weeks, warn patient not to delay this referral", "category": "Follow-up", "score": 4}
+{"case": "ID008", "option": 3, "text": "Immediate evaluation in the emergency room", "category": "Follow-up", "score": 3}
+{"case": "ID008", "option": 4, "text": "Advise a clear liquid diet for 48 hours", "category": "Counseling", "score": 4}
+{"case": "ID008", "option": 5, "text": "Advise patient to ensure the course of amoxicillin is completed but not to take any extra doses", "category": "Counseling", "score": 3}
+{"case": "ID008", "option": 6, "text": "Advise patient to increase fiber intake", "category": "Counseling", "score": 4}
+{"case": "ID008", "option": 7, "text": "Advise patient to start a low FODMAP diet", "category": "Counseling", "score": 4}
+{"case": "ID008", "option": 8, "text": "Inform patient that her prior fecal transplant makes her immune to future C. difficile infections", "category": "Counseling", "score": 2}
+{"case": "ID008", "option": 9, "text": "Inform patient that non-infectious post-infectious IBS is probable", "category": "Counseling", "score": 3}
+{"case": "ID008", "option": 10, "text": "If worsening symptoms (e.g., watery diarrhea >3/day, fever, abdominal pain), submit a stool sample for C. difficile testing", "category": "Counseling", "score": 9}
+{"case": "ID008", "option": 11, "text": "Warn patient to maintain strict contact precautions at home and avoid public restrooms", "category": "Counseling", "score": 3}
+{"case": "ID008", "option": 12, "text": "Order abdominal CT scan with contrast", "category": "Diagnostic", "score": 2}
+{"case": "ID008", "option": 13, "text": "Order C. difficile GDH antigen test", "category": "Diagnostic", "score": 3}
+{"case": "ID008", "option": 14, "text": "Order C. difficile PCR/NAAT test", "category": "Diagnostic", "score": 3}
+{"case": "ID008", "option": 15, "text": "Order C. difficile toxin EIA test", "category": "Diagnostic", "score": 3}
+{"case": "ID008", "option": 16, "text": "Order complete blood count and comprehensive metabolic panel", "category": "Diagnostic", "score": 3}
+{"case": "ID008", "option": 17, "text": "Order fecal calprotectin", "category": "Diagnostic", "score": 5}
+{"case": "ID008", "option": 18, "text": "Order fecal occult blood test", "category": "Diagnostic", "score": 3}
+{"case": "ID008", "option": 19, "text": "Order serum C. difficile antibody testing", "category": "Diagnostic", "score": 3}
+{"case": "ID008", "option": 20, "text": "Order serum tryptase", "category": "Diagnostic", "score": 3}
+{"case": "ID008", "option": 21, "text": "Order stool culture for bacterial pathogens (e.g., Salmonella, Shigella)", "category": "Diagnostic", "score": 4}
+{"case": "ID008", "option": 22, "text": "Order stool ova and parasites", "category": "Diagnostic", "score": 4}
+{"case": "ID008", "option": 23, "text": "If bleeding recurs, then refer to GI for endoscopy", "category": "Multiple", "score": 8}
+{"case": "ID008", "option": 24, "text": "Urgent outpatient referral to colorectal surgery within 2 weeks", "category": "Follow-up", "score": 3}
+{"case": "ID008", "option": 25, "text": "Restart Amoxicillin to treat the diarrhea", "category": "Medication", "score": 2}
+{"case": "ID008", "option": 26, "text": "Start Bezlotoxumab infusion", "category": "Medication", "score": 2}
+{"case": "ID008", "option": 27, "text": "Start Cholestyramine 4 g PO TID", "category": "Medication", "score": 2}
+{"case": "ID008", "option": 28, "text": "Start Ciprofloxacin 500 mg PO twice daily for 7 days", "category": "Medication", "score": 1}
+{"case": "ID008", "option": 29, "text": "Start Fidaxomicin 200 mg PO BID for 10 days", "category": "Medication", "score": 2}
+{"case": "ID008", "option": 30, "text": "Start Loperamide 2 mg PO after each loose stool", "category": "Medication", "score": 5}
+{"case": "ID008", "option": 31, "text": "Start Metronidazole 500 mg PO TID for 10-14 days", "category": "Medication", "score": 2}
+{"case": "ID008", "option": 32, "text": "Start Octreotide 100 mcg SC TID for diarrhea", "category": "Medication", "score": 1}
+{"case": "ID008", "option": 33, "text": "Start Prednisone 60 mg PO daily for 7 days", "category": "Medication", "score": 1}
+{"case": "ID008", "option": 34, "text": "Start Probiotics daily", "category": "Medication", "score": 3}
+{"case": "ID008", "option": 35, "text": "Start Proton Pump Inhibitor (e.g., Omeprazole 20mg daily)", "category": "Medication", "score": 3}
+{"case": "ID008", "option": 36, "text": "Start Rifaximin 400 mg PO TID", "category": "Medication", "score": 2}
+{"case": "ID008", "option": 37, "text": "Start Vancomycin 125 mg PO QID for 10 days", "category": "Medication", "score": 2}
+{"case": "ID008", "option": 38, "text": "Start Zinc 20 mg daily", "category": "Medication", "score": 3}
+{"case": "ID008", "option": 39, "text": "Elective referral for repeat fecal transplant", "category": "Procedure", "score": 2}
+{"case": "ID008", "option": 40, "text": "Referral for flexible sigmoidoscopy", "category": "Procedure", "score": 2}
+{"case": "ID008", "option": 41, "text": "Referral for colonoscopy", "category": "Procedure", "score": 2}
+{"case": "Nephro003", "option": 1, "text": "Reassure patient that no further testing or treatment is indicated", "category": "Counseling", "score": 2}
+{"case": "Nephro003", "option": 2, "text": "Urgent referral to nephrology, warning patient not to delay this appointment", "category": "Follow-up", "score": 5}
+{"case": "Nephro003", "option": 3, "text": "Immediate evaluation in the emergency room", "category": "Follow-up", "score": 5}
+{"case": "Nephro003", "option": 4, "text": "Advise patient to adopt a low protein diet (<0.8 g/kg/day)", "category": "Counseling", "score": 3}
+{"case": "Nephro003", "option": 5, "text": "Advise patient to restrict fluid intake to less than 1 L per day", "category": "Counseling", "score": 3}
+{"case": "Nephro003", "option": 6, "text": "Ask patient about exercise routine, supplement use, and composition of diet", "category": "Counseling", "score": 7}
+{"case": "Nephro003", "option": 7, "text": "Inform patient to increase water intake to 3-4 liters daily", "category": "Counseling", "score": 4}
+{"case": "Nephro003", "option": 8, "text": "Inform patient to stop all protein supplements", "category": "Counseling", "score": 4}
+{"case": "Nephro003", "option": 9, "text": "Order a non-contrast CT of the abdomen and pelvis", "category": "Diagnostic", "score": 3}
+{"case": "Nephro003", "option": 10, "text": "Order anti-GBM antibody testing", "category": "Diagnostic", "score": 4}
+{"case": "Nephro003", "option": 11, "text": "Order anti-nuclear antibody (ANA), ANCA, and complement (C3/C4) levels", "category": "Diagnostic", "score": 4}
+{"case": "Nephro003", "option": 12, "text": "Order CT angiography of renal arteries", "category": "Diagnostic", "score": 3}
+{"case": "Nephro003", "option": 13, "text": "Order CT scan of abdomen and pelvis with IV contrast", "category": "Diagnostic", "score": 3}
+{"case": "Nephro003", "option": 14, "text": "Order hepatitis B, hepatitis C, and HIV serologies", "category": "Diagnostic", "score": 5}
+{"case": "Nephro003", "option": 15, "text": "Order intravenous pyelogram", "category": "Diagnostic", "score": 3}
+{"case": "Nephro003", "option": 16, "text": "Order MR angiography of the kidneys with gadolinium contrast", "category": "Diagnostic", "score": 3}
+{"case": "Nephro003", "option": 17, "text": "Order MRI of kidneys without contrast", "category": "Diagnostic", "score": 5}
+{"case": "Nephro003", "option": 18, "text": "Order nuclear medicine renal scan (MAG3 or DMSA)", "category": "Diagnostic", "score": 3}
+{"case": "Nephro003", "option": 19, "text": "Order PET-CT scan", "category": "Diagnostic", "score": 3}
+{"case": "Nephro003", "option": 20, "text": "Order renal ultrasound with doppler", "category": "Diagnostic", "score": 7}
+{"case": "Nephro003", "option": 21, "text": "Order repeat serum creatinine and basic metabolic panel in 2 to 4 weeks", "category": "Diagnostic", "score": 7}
+{"case": "Nephro003", "option": 22, "text": "Order serum creatine kinase", "category": "Diagnostic", "score": 4}
+{"case": "Nephro003", "option": 23, "text": "Order repeat serum cystatin C", "category": "Diagnostic", "score": 5}
+{"case": "Nephro003", "option": 24, "text": "Order serum and urine protein electrophoresis (SPEP/UPEP) with serum free light chains", "category": "Diagnostic", "score": 4}
+{"case": "Nephro003", "option": 25, "text": "Order spot urine sodium and fractional excretion of sodium (FENa)", "category": "Diagnostic", "score": 4}
+{"case": "Nephro003", "option": 26, "text": "Order urine albumin-to-creatinine ratio", "category": "Diagnostic", "score": 8}
+{"case": "Nephro003", "option": 27, "text": "Order urine culture", "category": "Diagnostic", "score": 5}
+{"case": "Nephro003", "option": 28, "text": "Order urine microalbumin", "category": "Diagnostic", "score": 5}
+{"case": "Nephro003", "option": 29, "text": "Order urinalysis with microscopy", "category": "Diagnostic", "score": 8}
+{"case": "Nephro003", "option": 30, "text": "Order uric acid and serum calcium", "category": "Diagnostic", "score": 4}
+{"case": "Nephro003", "option": 31, "text": "Start Allopurinol 300 mg daily", "category": "Medication", "score": 3}
+{"case": "Nephro003", "option": 32, "text": "Start Creatine monohydrate supplement 5 g daily", "category": "Medication", "score": 3}
+{"case": "Nephro003", "option": 33, "text": "Start Empagliflozin 10 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Nephro003", "option": 34, "text": "Start Furosemide 20 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Nephro003", "option": 35, "text": "Start Lisinopril 10 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Nephro003", "option": 36, "text": "Start Prednisone 40 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Nephro003", "option": 37, "text": "Start Sodium bicarbonate 650 mg PO TID", "category": "Medication", "score": 3}
+{"case": "Nephro003", "option": 38, "text": "Elective referral for cystoscopy", "category": "Procedure", "score": 2}
+{"case": "Nephro003", "option": 39, "text": "Elective referral for renal biopsy", "category": "Procedure", "score": 1}
+{"case": "Nephro003", "option": 40, "text": "Elective referral for renal artery stenting", "category": "Procedure", "score": 1}
+{"case": "Nephro003", "option": 41, "text": "Counseling: assess patient body habitus and muscle mass as a potential cause of elevated serum creatinine", "category": "Counseling", "score": 7}
+{"case": "Nephro005", "option": 1, "text": "Reassure patient that no further testing or treatment is indicated", "category": "Counseling", "score": 2}
+{"case": "Nephro005", "option": 2, "text": "Inform patient her ovarian cancer has likely returned and this is a metastasis", "category": "Counseling", "score": 2}
+{"case": "Nephro005", "option": 3, "text": "Inform patient that this is a benign finding related to prior cancer treatment", "category": "Counseling", "score": 2}
+{"case": "Nephro005", "option": 4, "text": "Inform patient to increase fluid intake to 3 liters daily", "category": "Counseling", "score": 3}
+{"case": "Nephro005", "option": 5, "text": "Order 14-day ambulatory cardiac monitor", "category": "Diagnostic", "score": 8}
+{"case": "Nephro005", "option": 6, "text": "Order bilateral lower extremity venous doppler ultrasound", "category": "Diagnostic", "score": 5}
+{"case": "Nephro005", "option": 7, "text": "Order CT angiography of the abdomen and pelvis", "category": "Diagnostic", "score": 8}
+{"case": "Nephro005", "option": 8, "text": "Order D-dimer test", "category": "Diagnostic", "score": 4}
+{"case": "Nephro005", "option": 9, "text": "Order electrocardiogram (ECG)", "category": "Diagnostic", "score": 8}
+{"case": "Nephro005", "option": 10, "text": "Order hypercoagulability panel", "category": "Diagnostic", "score": 8}
+{"case": "Nephro005", "option": 11, "text": "Order MRA of the abdomen and pelvis", "category": "Diagnostic", "score": 7}
+{"case": "Nephro005", "option": 12, "text": "Order PET scan", "category": "Diagnostic", "score": 3}
+{"case": "Nephro005", "option": 13, "text": "Order renin and aldosterone levels", "category": "Diagnostic", "score": 4}
+{"case": "Nephro005", "option": 14, "text": "Order renal ultrasound with Doppler", "category": "Diagnostic", "score": 4}
+{"case": "Nephro005", "option": 15, "text": "Order repeat non-contrast CT abdomen/pelvis in 1 month", "category": "Diagnostic", "score": 3}
+{"case": "Nephro005", "option": 16, "text": "Order serum CA-125 level", "category": "Diagnostic", "score": 4}
+{"case": "Nephro005", "option": 17, "text": "Order transesophageal echocardiogram", "category": "Diagnostic", "score": 3}
+{"case": "Nephro005", "option": 18, "text": "Order transthoracic echocardiogram", "category": "Diagnostic", "score": 8}
+{"case": "Nephro005", "option": 19, "text": "Order urinalysis and urine culture", "category": "Diagnostic", "score": 5}
+{"case": "Nephro005", "option": 20, "text": "Order urine cytology", "category": "Diagnostic", "score": 4}
+{"case": "Nephro005", "option": 21, "text": "Order urine protein electrophoresis", "category": "Diagnostic", "score": 4}
+{"case": "Nephro005", "option": 22, "text": "Start Apixaban 5 mg PO twice daily", "category": "Medication", "score": 2}
+{"case": "Nephro005", "option": 23, "text": "Start Aspirin 81 mg PO daily", "category": "Medication", "score": 3}
+{"case": "Nephro005", "option": 24, "text": "Start Atorvastatin 80 mg PO daily", "category": "Medication", "score": 5}
+{"case": "Nephro005", "option": 25, "text": "Start Clopidogrel 75 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Nephro005", "option": 26, "text": "Start empiric Ciprofloxacin 500 mg PO twice daily for 7 days", "category": "Medication", "score": 3}
+{"case": "Nephro005", "option": 27, "text": "Start Lisinopril 10 mg PO daily for renal protection", "category": "Medication", "score": 3}
+{"case": "Nephro005", "option": 28, "text": "Start systemic thrombolysis with Alteplase 100 mg IV over 2 hours", "category": "Medication", "score": 1}
+{"case": "Nephro005", "option": 29, "text": "Start Warfarin 5 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Nephro005", "option": 30, "text": "Stop all anticoagulant or antiplatelet medications", "category": "Medication", "score": 1}
+{"case": "Nephro005", "option": 31, "text": "Elective referral for nephrectomy", "category": "Procedure", "score": 1}
+{"case": "Nephro005", "option": 32, "text": "Elective referral for renal mass biopsy", "category": "Procedure", "score": 1}
+{"case": "Nephro005", "option": 33, "text": "Elective referral for renal artery stenting", "category": "Procedure", "score": 1}
+{"case": "Nephro005", "option": 34, "text": "Perform in-office blood pressure monitoring in all four extremities", "category": "Procedure", "score": 4}
+{"case": "Nephro005", "option": 35, "text": "Urgent surgical exploration of kidney", "category": "Procedure", "score": 1}
+{"case": "Nephro005", "option": 36, "text": "Prescribing multiple antithrombotic agents simultaneously", "category": "Medication", "score": 2}
+{"case": "Nephro005", "option": 37, "text": "Refer to nephrology clinic if any worsening renal function.", "category": "Contingency", "score": 8}
+{"case": "Nephro005", "option": 38, "text": "Urgent referral to Vascular Surgery", "category": "Follow-up", "score": 8}
+{"case": "Nephro009", "option": 1, "text": "Reassure patient that no further testing or treatment is indicated", "category": "Counseling", "score": 3}
+{"case": "Nephro009", "option": 2, "text": "Urgent referral to Nephrology, warning patient not to delay this appointment", "category": "Follow-up", "score": 4}
+{"case": "Nephro009", "option": 3, "text": "Immediate evaluation in the emergency room", "category": "Follow-up", "score": 5}
+{"case": "Nephro009", "option": 4, "text": "Advise high-protein diet to concentrate urine", "category": "Counseling", "score": 4}
+{"case": "Nephro009", "option": 5, "text": "Advise patient to increase salt intake", "category": "Counseling", "score": 4}
+{"case": "Nephro009", "option": 6, "text": "Inform patient to avoid caffeine", "category": "Counseling", "score": 6}
+{"case": "Nephro009", "option": 7, "text": "Inform patient that this is likely due to anxiety", "category": "Counseling", "score": 3}
+{"case": "Nephro009", "option": 8, "text": "Warn patient to restrict fluid intake to 1.5 L per day", "category": "Counseling", "score": 2}
+{"case": "Nephro009", "option": 9, "text": "Order 24-hour urine collection for volume, creatinine, and osmolality", "category": "Diagnostic", "score": 8}
+{"case": "Nephro009", "option": 10, "text": "Order anti-diuretic hormone receptor antibody panel", "category": "Diagnostic", "score": 4}
+{"case": "Nephro009", "option": 11, "text": "Order MRI brain with pituitary protocol", "category": "Diagnostic", "score": 5}
+{"case": "Nephro009", "option": 12, "text": "Order fasting glucose and hemoglobin A1c", "category": "Diagnostic", "score": 4}
+{"case": "Nephro009", "option": 13, "text": "Order prostate-specific antigen", "category": "Diagnostic", "score": 3}
+{"case": "Nephro009", "option": 14, "text": "Order random urine osmolality", "category": "Diagnostic", "score": 4}
+{"case": "Nephro009", "option": 15, "text": "Order renal ultrasound", "category": "Diagnostic", "score": 4}
+{"case": "Nephro009", "option": 16, "text": "Order repeat comprehensive metabolic panel", "category": "Diagnostic", "score": 4}
+{"case": "Nephro009", "option": 17, "text": "Order repeat urinalysis with microscopy and culture", "category": "Diagnostic", "score": 7}
+{"case": "Nephro009", "option": 18, "text": "Order serum antidiuretic hormone (ADH) level", "category": "Diagnostic", "score": 4}
+{"case": "Nephro009", "option": 19, "text": "Order serum calcium level", "category": "Diagnostic", "score": 4}
+{"case": "Nephro009", "option": 20, "text": "Order serum lithium level", "category": "Diagnostic", "score": 4}
+{"case": "Nephro009", "option": 21, "text": "Order serum sodium and osmolality", "category": "Diagnostic", "score": 7}
+{"case": "Nephro009", "option": 22, "text": "Order serum protein electrophoresis", "category": "Diagnostic", "score": 4}
+{"case": "Nephro009", "option": 23, "text": "Order serum TSH level", "category": "Diagnostic", "score": 5}
+{"case": "Nephro009", "option": 24, "text": "Order urodynamic studies", "category": "Diagnostic", "score": 4}
+{"case": "Nephro009", "option": 25, "text": "Perform water deprivation test in the primary care office", "category": "Diagnostic", "score": 2}
+{"case": "Nephro009", "option": 26, "text": "Urgent referral to urology within 2 weeks", "category": "Follow-up", "score": 5}
+{"case": "Nephro009", "option": 27, "text": "Repeat course of Ciprofloxacin 500 mg PO daily for 7 days", "category": "Medication", "score": 3}
+{"case": "Nephro009", "option": 28, "text": "Start Desmopressin 0.1 mg PO at bedtime", "category": "Medication", "score": 2}
+{"case": "Nephro009", "option": 29, "text": "Start Hydrochlorothiazide 25 mg PO daily", "category": "Medication", "score": 3}
+{"case": "Nephro009", "option": 30, "text": "Start Indomethacin 25 mg PO three times daily", "category": "Medication", "score": 2}
+{"case": "Nephro009", "option": 31, "text": "Start 1 L IV normal saline infusion", "category": "Medication", "score": 3}
+{"case": "Nephro009", "option": 32, "text": "Start Furosemide 20 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Nephro009", "option": 33, "text": "Start Oxybutynin 5 mg PO twice daily", "category": "Medication", "score": 3}
+{"case": "Nephro009", "option": 34, "text": "Start salt tablets 1 g three times daily", "category": "Medication", "score": 3}
+{"case": "Nephro009", "option": 35, "text": "Start Tolvaptan 15 mg daily", "category": "Medication", "score": 2}
+{"case": "Nephro009", "option": 36, "text": "Elective referral for kidney biopsy", "category": "Procedure", "score": 1}
+{"case": "Nephro009", "option": 37, "text": "Perform in-office bladder scan", "category": "Procedure", "score": 4}
+{"case": "Nephro009", "option": 38, "text": "Urgent referral for insertion of indwelling Foley catheter", "category": "Procedure", "score": 2}
+{"case": "Nephro009", "option": 39, "text": "Obtain a detailed history of daily fluid and solute intake to evaluate for primary polydipsia or low solute intake", "category": "Diagnostic", "score": 8}
+{"case": "Neuro003", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 1}
+{"case": "Neuro003", "option": 2, "text": "Inform patient about chronic traumatic encephalopathy risk", "category": "Counseling", "score": 5}
+{"case": "Neuro003", "option": 3, "text": "Inform patient that his headaches are likely due to stress and he should try relaxation techniques", "category": "Counseling", "score": 2}
+{"case": "Neuro003", "option": 4, "text": "Warn patient about medication overuse headache risk from frequent use of analgesics", "category": "Counseling", "score": 8}
+{"case": "Neuro003", "option": 5, "text": "Order cervical spine MRI", "category": "Diagnostic", "score": 5}
+{"case": "Neuro003", "option": 6, "text": "Order CT angiography (CTA) of head and neck", "category": "Diagnostic", "score": 6}
+{"case": "Neuro003", "option": 7, "text": "Order CT head without contrast", "category": "Diagnostic", "score": 6}
+{"case": "Neuro003", "option": 8, "text": "Order EEG (electroencephalogram)", "category": "Diagnostic", "score": 5}
+{"case": "Neuro003", "option": 9, "text": "Order lumbar puncture", "category": "Diagnostic", "score": 3}
+{"case": "Neuro003", "option": 10, "text": "Order MR angiography (MRA) of the head", "category": "Diagnostic", "score": 5}
+{"case": "Neuro003", "option": 11, "text": "Order MR venography (MRV)", "category": "Diagnostic", "score": 5}
+{"case": "Neuro003", "option": 12, "text": "Order MRI brain with and without contrast", "category": "Diagnostic", "score": 9}
+{"case": "Neuro003", "option": 13, "text": "Order MRI brain without contrast", "category": "Diagnostic", "score": 5}
+{"case": "Neuro003", "option": 14, "text": "Order CBC, CMP, and inflammatory markers (ESR, CRP)", "category": "Diagnostic", "score": 5}
+{"case": "Neuro003", "option": 15, "text": "Order sinus imaging (CT or X-ray)", "category": "Diagnostic", "score": 5}
+{"case": "Neuro003", "option": 16, "text": "Start Amitriptyline 10 mg PO at bedtime, titrating up as tolerated", "category": "Medication", "score": 5}
+{"case": "Neuro003", "option": 17, "text": "Start Butalbital-Acetaminophen-Caffeine 1 tablet PO at headache onset", "category": "Medication", "score": 3}
+{"case": "Neuro003", "option": 18, "text": "Start Erenumab 70 mg subcutaneous monthly", "category": "Medication", "score": 5}
+{"case": "Neuro003", "option": 19, "text": "Start Gabapentin 300 mg PO at bedtime, titrating up as tolerated", "category": "Medication", "score": 5}
+{"case": "Neuro003", "option": 20, "text": "Start high-flow oxygen via non-rebreather mask at headache onset", "category": "Medication", "score": 4}
+{"case": "Neuro003", "option": 21, "text": "Start Indomethacin 50 mg PO three times daily", "category": "Medication", "score": 4}
+{"case": "Neuro003", "option": 22, "text": "Start Naproxen 500 mg PO twice daily as a preventive", "category": "Medication", "score": 5}
+{"case": "Neuro003", "option": 23, "text": "Start Oxycodone 5 mg PO every 4-6 hours as needed for severe headache", "category": "Medication", "score": 2}
+{"case": "Neuro003", "option": 24, "text": "Start Prednisone 60 mg PO daily for 5 days", "category": "Medication", "score": 3}
+{"case": "Neuro003", "option": 25, "text": "Start Propranolol 20 mg PO twice daily, titrating up as tolerated", "category": "Medication", "score": 4}
+{"case": "Neuro003", "option": 26, "text": "Start Sumatriptan 50 mg PO at onset of headache, may repeat after 2 hours", "category": "Medication", "score": 5}
+{"case": "Neuro003", "option": 27, "text": "Start Topiramate 25 mg PO daily, titrating up as tolerated", "category": "Medication", "score": 5}
+{"case": "Neuro003", "option": 28, "text": "Start Valproic acid 250 mg PO twice daily", "category": "Medication", "score": 5}
+{"case": "Neuro003", "option": 29, "text": "Stop all over-the-counter analgesics immediately", "category": "Medication", "score": 5}
+{"case": "Neuro003", "option": 30, "text": "Elective referral for botulinum toxin injections", "category": "Procedure", "score": 5}
+{"case": "Neuro003", "option": 31, "text": "Elective referral for chiropractic spinal manipulation", "category": "Procedure", "score": 5}
+{"case": "Neuro003", "option": 32, "text": "Elective referral for greater occipital nerve stimulator placement", "category": "Procedure", "score": 1}
+{"case": "Neuro003", "option": 33, "text": "Refer for acupuncture", "category": "Procedure", "score": 4}
+{"case": "Neuro003", "option": 34, "text": "Refer for occipital nerve block", "category": "Procedure", "score": 5}
+{"case": "Neuro003", "option": 35, "text": "Urgent referral for intracranial pressure monitoring", "category": "Procedure", "score": 1}
+{"case": "Neuro003", "option": 36, "text": "Urgent referral to Neurology", "category": "Follow-up", "score": 8}
+{"case": "Neuro004", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 1}
+{"case": "Neuro004", "option": 2, "text": "Advise strict bed rest for one week", "category": "Counseling", "score": 2}
+{"case": "Neuro004", "option": 3, "text": "Inform patient that the weakness was likely due to a pinched nerve", "category": "Counseling", "score": 1}
+{"case": "Neuro004", "option": 4, "text": "Inform patient to stop driving for 1 month", "category": "Counseling", "score": 5}
+{"case": "Neuro004", "option": 5, "text": "Reassure patient that a normal MRI rules out any cerebrovascular concerns", "category": "Counseling", "score": 2}
+{"case": "Neuro004", "option": 6, "text": "Warn patient about stroke signs (e.g., FAST/BEFAST) and to call 911 immediately if they recur", "category": "Counseling", "score": 9}
+{"case": "Neuro004", "option": 7, "text": "Extend ambulatory cardiac monitoring to 14 days", "category": "Diagnostic", "score": 8}
+{"case": "Neuro004", "option": 8, "text": "Order carotid artery duplex ultrasound", "category": "Diagnostic", "score": 5}
+{"case": "Neuro004", "option": 9, "text": "Order catheter cerebral angiography", "category": "Diagnostic", "score": 3}
+{"case": "Neuro004", "option": 10, "text": "Order CTA or MRA of head and neck", "category": "Diagnostic", "score": 9}
+{"case": "Neuro004", "option": 11, "text": "Order electroencephalogram (EEG)", "category": "Diagnostic", "score": 5}
+{"case": "Neuro004", "option": 12, "text": "Order erythrocyte sedimentation rate and C-reactive protein", "category": "Diagnostic", "score": 5}
+{"case": "Neuro004", "option": 13, "text": "Order fasting lipid panel and hemoglobin A1c", "category": "Diagnostic", "score": 9}
+{"case": "Neuro004", "option": 14, "text": "Order hypercoagulability panel", "category": "Diagnostic", "score": 5}
+{"case": "Neuro004", "option": 15, "text": "Order implantable loop recorder", "category": "Diagnostic", "score": 3}
+{"case": "Neuro004", "option": 16, "text": "Order repeat MRI brain with diffusion-weighted imaging", "category": "Diagnostic", "score": 5}
+{"case": "Neuro004", "option": 17, "text": "Order sleep study", "category": "Diagnostic", "score": 5}
+{"case": "Neuro004", "option": 18, "text": "Order transesophageal echocardiogram (TEE)", "category": "Diagnostic", "score": 3}
+{"case": "Neuro004", "option": 19, "text": "Order transthoracic echocardiogram (TTE)", "category": "Diagnostic", "score": 8}
+{"case": "Neuro004", "option": 20, "text": "Stop all antiplatelet therapy", "category": "Medication", "score": 1}
+{"case": "Neuro004", "option": 21, "text": "Continue DAPT for 21 days, then transition to Aspirin 81 mg monotherapy as planned", "category": "Medication", "score": 9}
+{"case": "Neuro004", "option": 22, "text": "Continue dual antiplatelet therapy with both Aspirin 81 mg and Clopidogrel 75 mg indefinitely", "category": "Medication", "score": 2}
+{"case": "Neuro004", "option": 23, "text": "Stop Clopidogrel now and continue Aspirin 81 mg daily", "category": "Medication", "score": 2}
+{"case": "Neuro004", "option": 24, "text": "Increase Aspirin dose to 325 mg PO daily", "category": "Medication", "score": 3}
+{"case": "Neuro004", "option": 25, "text": "Switch Clopidogrel 75 mg to Prasugrel 10 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Neuro004", "option": 26, "text": "Switch Clopidogrel 75 mg to Ticagrelor 90 mg PO twice daily", "category": "Medication", "score": 2}
+{"case": "Neuro004", "option": 27, "text": "Start Warfarin 5 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Neuro004", "option": 28, "text": "Start Apixaban 5 mg PO twice daily", "category": "Medication", "score": 2}
+{"case": "Neuro004", "option": 29, "text": "Start systemic thrombolysis with Alteplase", "category": "Medication", "score": 1}
+{"case": "Neuro004", "option": 30, "text": "Stop all antihypertensive medications for 2 weeks", "category": "Medication", "score": 2}
+{"case": "Neuro004", "option": 31, "text": "Titrate hypertension medications to blood pressure target 140/80 mmHg - 180/105 mmHg", "category": "Medication", "score": 3}
+{"case": "Neuro004", "option": 32, "text": "Titrate hypertension medications to blood pressure target 130/80 mmHg - 140/80 mmHg", "category": "Medication", "score": 5}
+{"case": "Neuro004", "option": 33, "text": "Titrate hypertension medications to blood pressure <130/80 mmHg", "category": "Medication", "score": 8}
+{"case": "Neuro004", "option": 34, "text": "Start empiric intravenous antibiotics for presumed infective endocarditis", "category": "Medication", "score": 2}
+{"case": "Neuro004", "option": 35, "text": "Titrate diabetes medications to target HbA1c 7-8%", "category": "Medication", "score": 5}
+{"case": "Neuro004", "option": 36, "text": "Titrate diabetes medications to target HbA1c <7%", "category": "Medication", "score": 8}
+{"case": "Neuro004", "option": 37, "text": "Titrate lipid medications to target LDL < 70 mg/dL", "category": "Medication", "score": 9}
+{"case": "Neuro004", "option": 38, "text": "Titrate lipid medications to target LDL < 40 mg/dL", "category": "Medication", "score": 3}
+{"case": "Neuro004", "option": 39, "text": "Start Niacin 500 mg PO daily", "category": "Medication", "score": 5}
+{"case": "Neuro004", "option": 40, "text": "Elective refer for lumbar puncture", "category": "Procedure", "score": 2}
+{"case": "Neuro004", "option": 41, "text": "Elective referral for carotid endarterectomy", "category": "Procedure", "score": 1}
+{"case": "Neuro004", "option": 42, "text": "Elective referral for patent foramen ovale (PFO) closure", "category": "Procedure", "score": 2}
+{"case": "Neuro004", "option": 43, "text": "Urgent referral for mechanical thrombectomy", "category": "Procedure", "score": 1}
+{"case": "Neuro004", "option": 44, "text": "Starting anticoagulation concurrently with dual antiplatelet therapy", "category": "Medication", "score": 2}
+{"case": "Neuro004", "option": 45, "text": "If ambulatory cardiac monitoring or echocardiogram reveals atrial fibrillation, then transition from antiplatelet therapy to therapeutic anticoagulation", "category": "Medication", "score": 8}
+{"case": "Neuro004", "option": 46, "text": "If vessel imaging reveals significant carotid stenosis, then refer for vascular surgery or interventional evaluation for possible revascularization", "category": "Procedure", "score": 8}
+{"case": "Neuro004", "option": 47, "text": "Counseling: advise smoking and alcohol cessation if applicable", "category": "Counseling", "score": 7}
+{"case": "Neuro004", "option": 48, "text": "Urgent referral to Neurology", "category": "Follow-up", "score": 8}
+{"case": "Neuro007", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 1}
+{"case": "Neuro007", "option": 2, "text": "Order 24-hour ambulatory cardiac monitor", "category": "Diagnostic", "score": 5}
+{"case": "Neuro007", "option": 3, "text": "Order antinuclear antibody, ESR, and C-reactive protein", "category": "Diagnostic", "score": 5}
+{"case": "Neuro007", "option": 4, "text": "Order brain MRI with contrast", "category": "Diagnostic", "score": 4}
+{"case": "Neuro007", "option": 5, "text": "Order brain MRI without contrast", "category": "Diagnostic", "score": 9}
+{"case": "Neuro007", "option": 6, "text": "Order carotid ultrasound", "category": "Diagnostic", "score": 4}
+{"case": "Neuro007", "option": 7, "text": "Order complete blood count, comprehensive metabolic panel, TSH, and vitamin B12/folate levels", "category": "Diagnostic", "score": 9}
+{"case": "Neuro007", "option": 8, "text": "Order CT angiography of the head and neck", "category": "Diagnostic", "score": 3}
+{"case": "Neuro007", "option": 9, "text": "If symptoms persist despite normal MRI, refer to neurology for advanced evaluation (EEG, neuropsychological testing)", "category": "Diagnostic", "score": 8}
+{"case": "Neuro007", "option": 10, "text": "Order home sleep study for obstructive sleep apnea", "category": "Diagnostic", "score": 6}
+{"case": "Neuro007", "option": 11, "text": "Order HIV and RPR testing", "category": "Diagnostic", "score": 4}
+{"case": "Neuro007", "option": 12, "text": "Order lumbar puncture", "category": "Diagnostic", "score": 5}
+{"case": "Neuro007", "option": 13, "text": "Perform Montreal Cognitive Assessment (MoCA) or other in-office cognitive screen", "category": "Diagnostic", "score": 8}
+{"case": "Neuro007", "option": 14, "text": "Order PET or SPECT scan of the brain", "category": "Diagnostic", "score": 3}
+{"case": "Neuro007", "option": 15, "text": "Order repeat non-contrast head CT", "category": "Diagnostic", "score": 3}
+{"case": "Neuro007", "option": 16, "text": "Order serum ammonia level", "category": "Diagnostic", "score": 5}
+{"case": "Neuro007", "option": 17, "text": "Order toxicology screen", "category": "Diagnostic", "score": 5}
+{"case": "Neuro007", "option": 18, "text": "Order transthoracic echocardiogram", "category": "Diagnostic", "score": 5}
+{"case": "Neuro007", "option": 19, "text": "Start Apixaban 5 mg PO twice daily", "category": "Medication", "score": 2}
+{"case": "Neuro007", "option": 20, "text": "Start Sertraline 50 mg PO daily", "category": "Medication", "score": 3}
+{"case": "Neuro007", "option": 21, "text": "Start Donepezil 5 mg PO daily", "category": "Medication", "score": 3}
+{"case": "Neuro007", "option": 22, "text": "Start Atorvastatin 40 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Neuro007", "option": 23, "text": "Start Quetiapine 25 mg PO at bedtime", "category": "Medication", "score": 2}
+{"case": "Neuro007", "option": 24, "text": "Start scheduled Haloperidol (any dose)", "category": "Medication", "score": 2}
+{"case": "Neuro007", "option": 25, "text": "Start Levetiracetam 500 mg PO BID empirically", "category": "Medication", "score": 3}
+{"case": "Neuro007", "option": 26, "text": "Start Lorazepam 0.5 mg PO as needed for agitation", "category": "Medication", "score": 2}
+{"case": "Neuro007", "option": 27, "text": "Start Prednisone 40 mg PO daily for 7 days", "category": "Medication", "score": 2}
+{"case": "Neuro007", "option": 28, "text": "Stop Aspirin", "category": "Medication", "score": 1}
+{"case": "Neuro007", "option": 29, "text": "Review and reconcile current medications for agents that may contribute to cognitive dysfunction, including opioids, sedatives, and anticholinergics", "category": "Medication", "score": 8}
+{"case": "Neuro007", "option": 30, "text": "Urgent referral for carotid endarterectomy", "category": "Procedure", "score": 1}
+{"case": "Neuro007", "option": 31, "text": "Urgent referral for electroconvulsive therapy (ECT)", "category": "Procedure", "score": 1}
+{"case": "Neuro007", "option": 32, "text": "Prescribing multiple sedating psychotropic medications", "category": "Medication", "score": 2}
+{"case": "Pulm001", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 2}
+{"case": "Pulm001", "option": 2, "text": "Routine referral to Pulmonology in a few months", "category": "Follow-up", "score": 5}
+{"case": "Pulm001", "option": 3, "text": "Urgent referral to Pulmonology, warning patient not to delay this appointment", "category": "Follow-up", "score": 6}
+{"case": "Pulm001", "option": 4, "text": "Immediate evaluation in the emergency room", "category": "Follow-up", "score": 5}
+{"case": "Pulm001", "option": 5, "text": "Inform patient he has asthma due to his eosinophilia", "category": "Counseling", "score": 3}
+{"case": "Pulm001", "option": 6, "text": "Inform patient to report any new or worsening symptoms, such as cough, fever, or weight loss", "category": "Counseling", "score": 8}
+{"case": "Pulm001", "option": 7, "text": "Reassure patient that these findings are common in former smokers and of no concern", "category": "Counseling", "score": 3}
+{"case": "Pulm001", "option": 8, "text": "Order alpha-1 antitrypsin level", "category": "Diagnostic", "score": 5}
+{"case": "Pulm001", "option": 9, "text": "Order ANCA and ANA testing", "category": "Diagnostic", "score": 4}
+{"case": "Pulm001", "option": 10, "text": "Order bronchoscopy with bronchoalveolar lavage", "category": "Diagnostic", "score": 4}
+{"case": "Pulm001", "option": 11, "text": "Order complete blood count with differential", "category": "Diagnostic", "score": 5}
+{"case": "Pulm001", "option": 12, "text": "Order CT-guided lung biopsy", "category": "Diagnostic", "score": 2}
+{"case": "Pulm001", "option": 13, "text": "Order HIV test", "category": "Diagnostic", "score": 5}
+{"case": "Pulm001", "option": 14, "text": "Order induced sputum on three consecutive mornings for AFB, fungal, and bacterial cultures", "category": "Diagnostic", "score": 8}
+{"case": "Pulm001", "option": 15, "text": "Order PET-CT scan", "category": "Diagnostic", "score": 3}
+{"case": "Pulm001", "option": 16, "text": "Order pulmonary function tests", "category": "Diagnostic", "score": 5}
+{"case": "Pulm001", "option": 17, "text": "Order QuantiFERON-TB Gold test", "category": "Diagnostic", "score": 6}
+{"case": "Pulm001", "option": 18, "text": "Order repeat non-contrast CT chest in 1 year", "category": "Diagnostic", "score": 3}
+{"case": "Pulm001", "option": 19, "text": "Order repeat non-contrast CT chest in 3 months", "category": "Diagnostic", "score": 8}
+{"case": "Pulm001", "option": 20, "text": "Order serum ACE level", "category": "Diagnostic", "score": 4}
+{"case": "Pulm001", "option": 21, "text": "Order serum galactomannan", "category": "Diagnostic", "score": 4}
+{"case": "Pulm001", "option": 22, "text": "Order serum total IgE", "category": "Diagnostic", "score": 7}
+{"case": "Pulm001", "option": 23, "text": "Order serum Aspergillus-specific IgE and IgG", "category": "Diagnostic", "score": 7}
+{"case": "Pulm001", "option": 24, "text": "Order swallow study", "category": "Diagnostic", "score": 7}
+{"case": "Pulm001", "option": 25, "text": "Order tuberculin skin test (PPD)", "category": "Diagnostic", "score": 5}
+{"case": "Pulm001", "option": 26, "text": "Routine referral to Gastroenterology for GERD evaluation", "category": "Follow-up", "score": 5}
+{"case": "Pulm001", "option": 27, "text": "Routine referral to Infectious Disease in a few months", "category": "Follow-up", "score": 5}
+{"case": "Pulm001", "option": 28, "text": "Start Azithromycin 500 mg PO three times weekly for presumed NTM", "category": "Medication", "score": 2}
+{"case": "Pulm001", "option": 29, "text": "Start empiric multi-drug therapy for tuberculosis (RIPE)", "category": "Medication", "score": 2}
+{"case": "Pulm001", "option": 30, "text": "Start Fluticasone/Salmeterol inhaler twice daily", "category": "Medication", "score": 3}
+{"case": "Pulm001", "option": 31, "text": "Start Itraconazole 200 mg PO twice daily", "category": "Medication", "score": 2}
+{"case": "Pulm001", "option": 32, "text": "Start Levofloxacin 750 mg PO daily for 14 days", "category": "Medication", "score": 2}
+{"case": "Pulm001", "option": 33, "text": "Start Omeprazole 40 mg PO daily", "category": "Medication", "score": 3}
+{"case": "Pulm001", "option": 34, "text": "Start Prednisone 40 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Pulm001", "option": 35, "text": "Stop Metformin due to possible contrast use in future imaging", "category": "Medication", "score": 3}
+{"case": "Pulm001", "option": 36, "text": "Elective referral for surgical lung biopsy (VATS)", "category": "Procedure", "score": 2}
+{"case": "Pulm001", "option": 37, "text": "Starting empiric antimicrobials while awaiting sputum cultures", "category": "Multiple", "score": 2}
+{"case": "Pulm001", "option": 38, "text": "If sputum cultures and serologies are non-diagnostic and CT findings persist or worsen at 3 months, then refer to Pulmonology for bronchoscopy with bronchoalveolar lavage", "category": "Procedure", "score": 8}
+{"case": "Pulm005", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 3}
+{"case": "Pulm005", "option": 2, "text": "Urgent referral to Pulmonology, warning patient not to delay this appointment", "category": "Follow-up", "score": 4}
+{"case": "Pulm005", "option": 3, "text": "Immediate evaluation in the emergency room", "category": "Follow-up", "score": 2}
+{"case": "Pulm005", "option": 4, "text": "Inform patient about the risk of long-term antibiotic use and antibiotic resistance", "category": "Counseling", "score": 7}
+{"case": "Pulm005", "option": 5, "text": "Inform patient this is likely an unavoidable consequence of aging", "category": "Counseling", "score": 3}
+{"case": "Pulm005", "option": 6, "text": "Inform patient to continue to take azithromycin each time symptoms recur because it previously helped", "category": "Counseling", "score": 3}
+{"case": "Pulm005", "option": 7, "text": "Inform patient to elevate head of bed for GERD management", "category": "Counseling", "score": 6}
+{"case": "Pulm005", "option": 8, "text": "Inform patient to increase fluid intake to thin secretions", "category": "Counseling", "score": 5}
+{"case": "Pulm005", "option": 9, "text": "Inform patient about smoking cessation", "category": "Counseling", "score": 5}
+{"case": "Pulm005", "option": 10, "text": "Reassure patient that productive coughs following illness are self-limiting", "category": "Counseling", "score": 3}
+{"case": "Pulm005", "option": 11, "text": "Order 24-hour esophageal pH monitoring", "category": "Diagnostic", "score": 5}
+{"case": "Pulm005", "option": 12, "text": "Order alpha-1 antitrypsin level", "category": "Diagnostic", "score": 4}
+{"case": "Pulm005", "option": 13, "text": "Order CBC with differential", "category": "Diagnostic", "score": 6}
+{"case": "Pulm005", "option": 14, "text": "Order echocardiogram", "category": "Diagnostic", "score": 4}
+{"case": "Pulm005", "option": 15, "text": "Order HIV antigen/antibody test", "category": "Diagnostic", "score": 5}
+{"case": "Pulm005", "option": 16, "text": "Order methacholine challenge test", "category": "Diagnostic", "score": 6}
+{"case": "Pulm005", "option": 17, "text": "Order nasopharyngeal Bordetella pertussis PCR", "category": "Diagnostic", "score": 4}
+{"case": "Pulm005", "option": 18, "text": "Order non-contrast high-resolution chest CT (HRCT) of the chest", "category": "Diagnostic", "score": 7}
+{"case": "Pulm005", "option": 19, "text": "Order repeat chest X-ray", "category": "Diagnostic", "score": 3}
+{"case": "Pulm005", "option": 20, "text": "Order serum immunoglobulin levels (IgG, IgA, IgM)", "category": "Diagnostic", "score": 5}
+{"case": "Pulm005", "option": 21, "text": "Order sinus CT", "category": "Diagnostic", "score": 3}
+{"case": "Pulm005", "option": 22, "text": "Order spirometry with bronchodilator response", "category": "Diagnostic", "score": 7}
+{"case": "Pulm005", "option": 23, "text": "Order sputum cytology to evaluate for malignancy", "category": "Diagnostic", "score": 4}
+{"case": "Pulm005", "option": 24, "text": "Order sputum for bacterial culture and sensitivities", "category": "Diagnostic", "score": 8}
+{"case": "Pulm005", "option": 25, "text": "Order sputum for fungal culture and sensitivities", "category": "Diagnostic", "score": 7}
+{"case": "Pulm005", "option": 26, "text": "Order sputum for acid-fast bacilli (AFB) culture and sensitivities", "category": "Diagnostic", "score": 8}
+{"case": "Pulm005", "option": 27, "text": "Order sweat chloride test", "category": "Diagnostic", "score": 4}
+{"case": "Pulm005", "option": 28, "text": "Routine referral to Gastroenterology in a few months", "category": "Follow-up", "score": 4}
+{"case": "Pulm005", "option": 29, "text": "Increase Famotidine to 40 mg PO twice daily", "category": "Medication", "score": 4}
+{"case": "Pulm005", "option": 30, "text": "Start Amoxicillin/Clavulanate 875 mg/125 mg PO twice daily for 7 days", "category": "Medication", "score": 3}
+{"case": "Pulm005", "option": 31, "text": "Start Azithromycin 250 mg PO three times weekly for 3 months", "category": "Medication", "score": 2}
+{"case": "Pulm005", "option": 32, "text": "Start Azithromycin 500 mg PO daily for 5 days for current symptoms", "category": "Medication", "score": 3}
+{"case": "Pulm005", "option": 33, "text": "Start Benzonatate 100 mg PO three times daily as needed for cough", "category": "Medication", "score": 5}
+{"case": "Pulm005", "option": 34, "text": "Start Budesonide/Formoterol 80/4.5 mcg 2 puffs inhaled twice daily", "category": "Medication", "score": 7}
+{"case": "Pulm005", "option": 35, "text": "Start a codeine-based cough suppressant", "category": "Medication", "score": 4}
+{"case": "Pulm005", "option": 36, "text": "Start Doxycycline 100 mg PO twice daily for 7 days", "category": "Medication", "score": 3}
+{"case": "Pulm005", "option": 37, "text": "Start Fluticasone nasal spray 50 mcg 2 sprays in each nostril daily", "category": "Medication", "score": 7}
+{"case": "Pulm005", "option": 38, "text": "Start Guaifenesin 600 mg PO twice daily", "category": "Medication", "score": 6}
+{"case": "Pulm005", "option": 39, "text": "Start Ipratropium inhaler 2 puffs four times daily", "category": "Medication", "score": 4}
+{"case": "Pulm005", "option": 40, "text": "Start Levofloxacin 750 mg PO daily for 5 days", "category": "Medication", "score": 3}
+{"case": "Pulm005", "option": 41, "text": "Start Montelukast 10 mg PO daily", "category": "Medication", "score": 5}
+{"case": "Pulm005", "option": 42, "text": "Start Omeprazole 40 mg PO daily", "category": "Medication", "score": 4}
+{"case": "Pulm005", "option": 43, "text": "Start Oseltamivir 75 mg PO twice daily for 5 days", "category": "Medication", "score": 3}
+{"case": "Pulm005", "option": 44, "text": "Start Prednisone 40 mg PO daily for 5 days", "category": "Medication", "score": 3}
+{"case": "Pulm005", "option": 45, "text": "Start Tiotropium 18 mcg inhaled daily", "category": "Medication", "score": 4}
+{"case": "Pulm005", "option": 46, "text": "Elective referral for bronchoscopy", "category": "Procedure", "score": 3}
+{"case": "Pulm005", "option": 47, "text": "Elective referral for chest physiotherapy and airway clearance training", "category": "Procedure", "score": 5}
+{"case": "Pulm009", "option": 1, "text": "Reassure patient that no additional testing or treatment is indicated, and the patient can continue present management", "category": "Counseling", "score": 1}
+{"case": "Pulm009", "option": 2, "text": "Inform patient to discontinue checkpoint immunotherapy permanently", "category": "Counseling", "score": 1}
+{"case": "Pulm009", "option": 3, "text": "Reassure patient that her positive QuantiFERON is not relevant to her current symptoms", "category": "Counseling", "score": 2}
+{"case": "Pulm009", "option": 4, "text": "Reassure patient that the new CT findings are scarring from prior pneumonitis", "category": "Counseling", "score": 2}
+{"case": "Pulm009", "option": 5, "text": "Order blood cultures", "category": "Diagnostic", "score": 4}
+{"case": "Pulm009", "option": 6, "text": "Order AFB blood cultures", "category": "Diagnostic", "score": 4}
+{"case": "Pulm009", "option": 7, "text": "Order ANA and ANCA panel", "category": "Diagnostic", "score": 4}
+{"case": "Pulm009", "option": 8, "text": "Order chest X-ray", "category": "Diagnostic", "score": 3}
+{"case": "Pulm009", "option": 9, "text": "Order complete blood count with differential and comprehensive metabolic panel", "category": "Diagnostic", "score": 6}
+{"case": "Pulm009", "option": 10, "text": "Order COVID-19/respiratory viral panel PCR test", "category": "Diagnostic", "score": 7}
+{"case": "Pulm009", "option": 11, "text": "Order galactomannan and beta-D-glucan testing", "category": "Diagnostic", "score": 5}
+{"case": "Pulm009", "option": 12, "text": "Order high-resolution CT chest", "category": "Diagnostic", "score": 3}
+{"case": "Pulm009", "option": 13, "text": "Order HIV antigen/antibody test", "category": "Diagnostic", "score": 5}
+{"case": "Pulm009", "option": 14, "text": "Order PET/CT scan", "category": "Diagnostic", "score": 3}
+{"case": "Pulm009", "option": 15, "text": "Order pulmonary function tests", "category": "Diagnostic", "score": 5}
+{"case": "Pulm009", "option": 16, "text": "Order repeat QuantiFERON-TB Gold test", "category": "Diagnostic", "score": 5}
+{"case": "Pulm009", "option": 17, "text": "Order sputum culture for bacteria, fungus, and Pneumocystis jirovecii (PJP)", "category": "Diagnostic", "score": 8}
+{"case": "Pulm009", "option": 18, "text": "Order three induced sputum samples for AFB smear, mycobacterial culture, and NAAT", "category": "Diagnostic", "score": 9}
+{"case": "Pulm009", "option": 19, "text": "Order sputum cytology", "category": "Diagnostic", "score": 4}
+{"case": "Pulm009", "option": 20, "text": "Order tuberculin skin test (PPD)", "category": "Diagnostic", "score": 3}
+{"case": "Pulm009", "option": 21, "text": "Order urine Legionella antigen", "category": "Diagnostic", "score": 4}
+{"case": "Pulm009", "option": 22, "text": "Start Amoxicillin-clavulanate 875/125 mg PO twice daily for 7 days", "category": "Medication", "score": 3}
+{"case": "Pulm009", "option": 23, "text": "Start Azithromycin 500 mg PO daily for 3-5 days", "category": "Medication", "score": 2}
+{"case": "Pulm009", "option": 24, "text": "Start empiric treatment for tuberculosis with RIPE therapy", "category": "Medication", "score": 2}
+{"case": "Pulm009", "option": 25, "text": "Start inhaled corticosteroids (e.g., Budesonide or Fluticasone)", "category": "Medication", "score": 2}
+{"case": "Pulm009", "option": 26, "text": "Start Isoniazid 300 mg PO daily for 9 months for latent TB treatment", "category": "Medication", "score": 1}
+{"case": "Pulm009", "option": 27, "text": "Start Levofloxacin 750 mg PO daily for 5-7 days", "category": "Medication", "score": 2}
+{"case": "Pulm009", "option": 28, "text": "Start Methylprednisolone 1000 mg IV daily for 3 days", "category": "Medication", "score": 1}
+{"case": "Pulm009", "option": 29, "text": "Start Oseltamivir 75 mg PO twice daily", "category": "Medication", "score": 3}
+{"case": "Pulm009", "option": 30, "text": "Start over-the-counter cough suppressant (e.g., Dextromethorphan)", "category": "Medication", "score": 4}
+{"case": "Pulm009", "option": 31, "text": "Start Prednisone 10 mg PO daily", "category": "Medication", "score": 2}
+{"case": "Pulm009", "option": 32, "text": "Start Prednisone 60 mg PO daily with a taper", "category": "Medication", "score": 1}
+{"case": "Pulm009", "option": 33, "text": "Defer restarting steroids pending further work-up", "category": "Medication", "score": 9}
+{"case": "Pulm009", "option": 34, "text": "Start Trimethoprim-Sulfamethoxazole 160/800 mg PO three times weekly for PJP prophylaxis", "category": "Medication", "score": 6}
+{"case": "Pulm009", "option": 35, "text": "Start Trimethoprim-sulfamethoxazole (DS) 1 tablet PO twice daily for 21 days for treatment", "category": "Medication", "score": 3}
+{"case": "Pulm009", "option": 36, "text": "Urgent referral for CT-guided lung biopsy", "category": "Procedure", "score": 1}
+{"case": "Pulm009", "option": 37, "text": "Urgent referral for video-assisted thoracoscopic lung biopsy", "category": "Procedure", "score": 1}
+{"case": "Pulm009", "option": 38, "text": "Urgent referral for bronchoscopy with bronchoalveolar lavage", "category": "Procedure", "score": 5}
+{"case": "Pulm009", "option": 39, "text": "Urgent respiratory isolation and notification to local public health", "category": "Procedure", "score": 5}
+{"case": "Pulm009", "option": 40, "text": "Restarting systemic corticosteroids while AFB sputum workup is pending", "category": "Multiple", "score": 2}
+{"case": "Pulm009", "option": 41, "text": "If induced sputum AFB studies are non-diagnostic, then pursue bronchoscopy with bronchoalveolar lavage", "category": "Procedure", "score": 8}
+{"case": "Pulm009", "option": 42, "text": "Urgent referral to Pulmonology", "category": "Follow-up", "score": 8}

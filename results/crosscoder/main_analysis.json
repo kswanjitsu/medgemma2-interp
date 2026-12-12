@@ -1,0 +1,333 @@
+{
+ "holdout_sequences": 2000,
+ "holdout_tokens": 2046000,
+ "fvu": {
+  "gemma": 0.3066509962081909,
+  "medgemma": 0.28928741812705994
+ },
+ "l0": 64.32698387096774,
+ "groups": {
+  "no_match_in_other_seed": 13369,
+  "rare": 16624,
+  "shared": 2774,
+  "gemma_only": 1
+ },
+ "dead": [
+  0.024688720703125,
+  0.024688720703125
+ ],
+ "quality_ok": false,
+ "h4": null,
+ "warfarin": [
+  {
+   "feature": 29535,
+   "gap": 0.25782671570777893,
+   "group": "shared",
+   "share": 0.5144464373588562,
+   "peak": 8.342918395996094,
+   "top_tokens": [
+    " GS",
+    " ANC",
+    " SCR",
+    " MIC",
+    " SCR"
+   ]
+  },
+  {
+   "feature": 24122,
+   "gap": 0.18841978907585144,
+   "group": "shared",
+   "share": 0.4667275547981262,
+   "peak": 7.323960781097412,
+   "top_tokens": [
+    " any",
+    " and",
+    " both",
+    " of",
+    " it"
+   ]
+  },
+  {
+   "feature": 26211,
+   "gap": 0.12709461152553558,
+   "group": "shared",
+   "share": 0.5165520310401917,
+   "peak": 10.973344802856445,
+   "top_tokens": [
+    " microprocessor",
+    " Kia",
+    " Slick",
+    " firstname",
+    " firstname"
+   ]
+  },
+  {
+   "feature": 361,
+   "gap": 0.11635836958885193,
+   "group": "shared",
+   "share": 0.497671514749527,
+   "peak": 23.134113311767578,
+   "top_tokens": [
+    " MCA",
+    " MCA",
+    " diabetes",
+    " (",
+    "8"
+   ]
+  },
+  {
+   "feature": 4019,
+   "gap": 0.1146918535232544,
+   "group": "shared",
+   "share": 0.5189318656921387,
+   "peak": 10.87755012512207,
+   "top_tokens": [
+    "\n",
+    "\n",
+    "\n",
+    "\n",
+    " ("
+   ]
+  },
+  {
+   "feature": 4283,
+   "gap": 0.08993986248970032,
+   "group": "shared",
+   "share": 0.5058118104934692,
+   "peak": 11.46135425567627,
+   "top_tokens": [
+    " of",
+    " of",
+    " of",
+    " for",
+    " for"
+   ]
+  },
+  {
+   "feature": 19980,
+   "gap": 0.08921980857849121,
+   "group": "shared",
+   "share": 0.11230768263339996,
+   "peak": 28.820907592773438,
+   "top_tokens": [
+    " the",
+    " the",
+    " the",
+    " the",
+    ","
+   ]
+  },
+  {
+   "feature": 14224,
+   "gap": 0.08717572689056396,
+   "group": "shared",
+   "share": 0.5069515705108643,
+   "peak": 19.148151397705078,
+   "top_tokens": [
+    ".",
+    ".",
+    ".",
+    ".",
+    "."
+   ]
+  },
+  {
+   "feature": 26160,
+   "gap": 0.08314985781908035,
+   "group": "shared",
+   "share": 0.49750927090644836,
+   "peak": 14.515835762023926,
+   "top_tokens": [
+    "Title",
+    "Location",
+    "Title",
+    "Description",
+    ":"
+   ]
+  },
+  {
+   "feature": 13160,
+   "gap": 0.08095960319042206,
+   "group": "shared",
+   "share": 0.8928260207176208,
+   "peak": 9.65510368347168,
+   "top_tokens": [
+    " of",
+    " (",
+    " Hij",
+    "NS",
+    " been"
+   ]
+  },
+  {
+   "feature": 6222,
+   "gap": 0.08079533278942108,
+   "group": "shared",
+   "share": 0.4773903489112854,
+   "peak": 15.11391830444336,
+   "top_tokens": [
+    " still",
+    " occur",
+    " prevent",
+    " stay",
+    " continued"
+   ]
+  },
+  {
+   "feature": 16433,
+   "gap": 0.0735587328672409,
+   "group": "shared",
+   "share": 0.4733511805534363,
+   "peak": 10.274163246154785,
+   "top_tokens": [
+    "(",
+    "EV",
+    "ogenes",
+    "S",
+    "oxide"
+   ]
+  },
+  {
+   "feature": 32392,
+   "gap": 0.07300823926925659,
+   "group": "shared",
+   "share": 0.4919697046279907,
+   "peak": 22.667871475219727,
+   "top_tokens": [
+    "at",
+    " players",
+    " levels",
+    " chemical",
+    "kg"
+   ]
+  },
+  {
+   "feature": 2631,
+   "gap": 0.06983208656311035,
+   "group": "shared",
+   "share": 0.5142123103141785,
+   "peak": 9.014309883117676,
+   "top_tokens": [
+    " in",
+    " in",
+    " in",
+    " in",
+    " in"
+   ]
+  },
+  {
+   "feature": 31728,
+   "gap": 0.06955400109291077,
+   "group": "shared",
+   "share": 0.5188324451446533,
+   "peak": 11.312566757202148,
+   "top_tokens": [
+    " atrial",
+    " cholesterol",
+    " food",
+    " Wholesale",
+    " Baby"
+   ]
+  },
+  {
+   "feature": 15018,
+   "gap": 0.06681257486343384,
+   "group": "shared",
+   "share": 0.492692768573761,
+   "peak": 10.845067977905273,
+   "top_tokens": [
+    "),",
+    "-",
+    ",",
+    " and",
+    "."
+   ]
+  },
+  {
+   "feature": 21522,
+   "gap": 0.06305474042892456,
+   "group": "shared",
+   "share": 0.514191210269928,
+   "peak": 8.682849884033203,
+   "top_tokens": [
+    " could",
+    " will",
+    " will",
+    " could",
+    " will"
+   ]
+  },
+  {
+   "feature": 2164,
+   "gap": 0.057484179735183716,
+   "group": "shared",
+   "share": 0.5042584538459778,
+   "peak": 11.2424955368042,
+   "top_tokens": [
+    "7",
+    " Website",
+    "1",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "feature": 30263,
+   "gap": 0.05618584156036377,
+   "group": "shared",
+   "share": 0.10598398745059967,
+   "peak": 9.089045524597168,
+   "top_tokens": [
+    " this",
+    " a",
+    " of",
+    " first",
+    " have"
+   ]
+  },
+  {
+   "feature": 12640,
+   "gap": 0.05563798546791077,
+   "group": "shared",
+   "share": 0.5102642178535461,
+   "peak": 10.874354362487793,
+   "top_tokens": [
+    "TOR",
+    "ol",
+    "affinity",
+    "illin",
+    "ges"
+   ]
+  }
+ ],
+ "control_feature": 30625,
+ "formulas": {
+  "main": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "both": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "gap": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

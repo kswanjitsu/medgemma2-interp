@@ -1,0 +1,21 @@
+gemma {"generation_config": {"do_sample": true, "temperature": 1.0, "top_p": 0.95, "top_k": 64}, "eos_token_id": [1, 106, 50], "revision": null, "max_new_tokens": 16384, "thinking": true, "transformers": "5.26.0", "torch": "2.11.0+cu128", "gpu": "NVIDIA GeForce RTX 3090"}
+gemma_plain: 1/5, 2844 tokens, 455.1 s, ok
+gemma_plain: 2/5, 2162 tokens, 343.1 s, ok
+gemma_plain: 3/5, 1197 tokens, 190.6 s, ok
+gemma_plain: 4/5, 638 tokens, 104.7 s, ok
+gemma_plain: 5/5, 503 tokens, 80.8 s, ok
+gemma_with_gemma: 1/5, 2364 tokens, 375.7 s, ok
+gemma_with_gemma: 2/5, 2233 tokens, 352.6 s, ok
+gemma_with_gemma: 3/5, 1628 tokens, 258.3 s, ok
+gemma_with_gemma: 4/5, 579 tokens, 94.6 s, ok
+gemma_with_gemma: 5/5, 535 tokens, 84.7 s, ok
+gemma_with_medgemma: 1/5, 1889 tokens, 299.7 s, ok
+gemma_with_medgemma: 2/5, 1869 tokens, 298.2 s, ok
+gemma_with_medgemma: 3/5, 1498 tokens, 237.2 s, ok
+gemma_with_medgemma: 4/5, 471 tokens, 77.3 s, ok
+gemma_with_medgemma: 5/5, 556 tokens, 89.8 s, ok
+gemma_greedy: 1/5, 1402 tokens, 220.5 s, ok
+gemma_greedy: 2/5, 2064 tokens, 325.5 s, ok
+gemma_greedy: 3/5, 1261 tokens, 197.0 s, ok
+gemma_greedy: 4/5, 620 tokens, 99.9 s, ok
+gemma_greedy: 5/5, 473 tokens, 74.3 s, ok

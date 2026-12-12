@@ -1,0 +1,77 @@
+
+gemma_only feature 21266: MedGemma share 0.09, match 0.96, refit ratio 0.01, active on 6504 tokens
+    17.96  ' dry needling and exercise therapy. The patient was completely pain free and fully functional at the end of' [[ the]] ' sixth session, which was'
+    17.64  ' suppressed low-frequency gamma oscillations were distinct. Third, an all-sensor analysis was performed to clarify' [[ the]] ' distribution of the 4'
+    17.56  ' IR) and oxygen saturation could be linearized by the ratio calculation. We thought, that nonlinear problem could' [[ be]] ' solved by using nonlinear analyses'
+    17.56  '430\u2009nm and had a particle size distribution of about 130�' [[�]] '�nm with an average'
+    17.43  'one, one of the three major naturally occurring estrogens, has a significant correlation with the incidence of post' [[-]] 'menopausal breast cancer. However'
+
+shared feature 27549: MedGemma share 0.52, match 0.85, refit ratio 0.90, active on 2310 tokens
+     8.77  '1 Gallery\ntaco power head wiring diagram\nhoneywell 4000485' [[0]] ' 001 wiring'
+     8.33  't help but get attached yourself...\nAnnoying bag changing!\n|Vax V-0' [[2]] '6CC Match Rapide'
+     8.24  ' Similar to Electrolux ZAS1000A\nElectrolux Z304' [[2]] 'AZ Velocity - Fantastic Su'
+     8.23  'Products Similar to Electrolux ZAS1000A\nElectrolux Z30' [[4]] '2AZ Velocity - Fantastic'
+     8.22  ' clean a load of hassle? Make life easier with the fantastic Electrolux ZAS100' [[0]] 'A Bagless Vacuum Cleaner'
+
+shared feature 26491: MedGemma share 0.50, match 0.71, refit ratio 0.98, active on 9154 tokens
+    12.25  '1417 (νC═C of TCA ring) and 1314 cm' [[–]] '1 (a shifted ν'
+    11.29  '&Go and TST showed very good test-retest agreement (ICC=0.87' [[-]] '0.95)'
+    10.97  'Board Length: 695 mm (together)\nBoard Width: 170 mm' [[ to]] ' 200 mm'
+    10.87  ' to that in the proximal pulmonary vessels during an entire cardiac cycle (r=0.667' [[ to]] ' 1.00'
+    10.76  'positive cancer (defined by amplification of 17q23, 11q13' [[-]] '14 or 8'
+
+shared feature 20570: MedGemma share 0.49, match 0.71, refit ratio 0.96, active on 23762 tokens
+     6.87  ', both acids induce an ROS production. The blockage of autophagy with wortmannin is responsible for a' [[ decrease]] ' of mitochondrial membrane potential ('
+     6.74  '-7i-5p treatment on the same HCC cells, whereas TSP1 neutralizing antibody treatment significantly' [[ attenuated]] ' these effects. Notably,'
+     6.25  ' that MEFA 7.2 remains intact in the presence of NS3NS4a PI and' [[ preserves]] ' the epitopes present in ME'
+     6.22  'IA1 induces tau misfolding and stimulates neurodegeneration. Pharmacological interventions that prevent SG formation also' [[ inhibit]] ' tau pathophysiology. These studies'
+     6.18  ' base. In addition, in the pontine base, accumulation of CD68-positive macrophages laden' [[ with]] ' periodic acid-Schiff'
+
+shared feature 16433: MedGemma share 0.47, match 0.82, refit ratio 0.89, active on 26913 tokens
+    10.27  '7 +/- 0.04 mmHg/mul in young mice. The mechanism for the DHEA' [[(]] 'S)-induced changes in'
+     9.43  ' protections were accompanied by a tendency to prevent hypomyelination. Cerebral inflammation remained unaffected by the MSC-' [[EV]] ' treatment. Our data demonstrate'
+     8.98  ' to suggest a relationship between consumption of chicken and listeriosis, the presence of L. monocyt' [[ogenes]] ' on 23%'
+     8.89  ' +/- 0.04 mmHg/mul in young mice. The mechanism for the DHEA(' [[S]] ')-induced changes in diastolic'
+     8.46  '. Respiratory cancer mortality was analyzed further by time period of first employment and maximum lifetime exposure to arsenic tri' [[oxide]] '. When exposure was estimated'
+
+shared feature 8635: MedGemma share 0.50, match 0.75, refit ratio 0.94, active on 8951 tokens
+    15.90  ' and re-grasp skills on high bar allows coaches and scientists to develop safe and effective training programmes.' [[ The]] ' aim of this study was'
+    14.50  ' to being environmentally friendly and ecologically acceptable, starch-based materials are inexpensive, readily available and renewable.' [[ The]] ' capability of starch, therefore'
+    14.45  ' in pregnant (P) and non-pregnant (NP) cows during the peri-implantation period.' [[ To]] ' study these changes, blood'
+    13.96  ' received wide attention due to their structural diversity, strong quantum confinement, and associated excellent photoluminescence properties.' [[ A]] ' reversible and tunable luminescence would'
+    13.92  ' the best way to help decision makers to identify and choose the most adequate alternatives among other possible ones.' [[ The]] ' System of Environmental-Economic'
+
+shared feature 1423: MedGemma share 0.51, match 0.72, refit ratio 0.95, active on 1327 tokens
+    16.16  ' sweet. Mind you the vanilla I used is really strong, so that may be part of it.[/' [[QUOTE]] ']\nI thought they'
+    14.76  ' href= http://www.high-replica-watches.com>Swiss Replica Watches</a></' [[b]] '> of the bezel is'
+    14.12  ' 1954 1955 1956 1957' [[ )]] '\nListing Expired for'
+    13.79  ' I hadn’t known since I was a teen started to bleed out onto the internet. [/tweet' [[this]] ']\nI was home'
+    13.10  ", but it's not growing as fast as we want it to grow.\n(END VIDEO" [[ CLIP]] ')\nBURNETT:'
+
+shared feature 471: MedGemma share 0.52, match 0.83, refit ratio 0.92, active on 8685 tokens
+    17.83  ' and secobarbital were slightly less than 2-fold more potent than the R-(+)-is' [[omers]] ', but both isomers produced'
+    17.21  ' social support proposed by Weiss (1974). Kin were found to be more effective providers than' [[ non]] 'kin of some aspects of'
+    17.06  ' (2D-SF-COS) indicated that the protein-like fraction gave faster responses than the' [[ ful]] 'vic-like fraction during'
+    16.77  ', forward switching (L1-to-L2) activated a more widespread neural network than backward' [[ switching]] ' (L2-to'
+    16.60  ' kidney function and examined oxidative stress parameters. In conclusion, thymol was more effective nephroprotective than' [[ car]] 'vacrol. Moreover,'
+
+shared feature 9800: MedGemma share 0.51, match 0.72, refit ratio 0.96, active on 14702 tokens
+     8.82  'orek couldn\'t help but reflect on what she touted as the "best week of her high school' [[ volleyball]] ' career."\n"The'
+     8.55  '000 (US$150,000) BMW M3 to and from' [[ tennis]] ' training. However, the'
+     8.54  ' Low Country Intercollegiate on Sunday at Moss Creek Plantation.\nMarch 24, 20' [[1]] '2\n'
+     8.47  ' fans.\nThe Masters Tournament will once again see the top golfers in the world play the most famous' [[ golf]] ' course – Augusta National.'
+     8.39  ' and illness have sidelined the remainder of the Golden Eagle squad.\nApril 7, 20' [[1]] '2\nGolden Eagles at'
+
+shared feature 5687: MedGemma share 0.51, match 0.84, refit ratio 0.92, active on 9470 tokens
+    17.10  ' associated with payroll preparation, government regulation, tax reporting, and other human resource management matters was begin-' [[ning]] ' to consume too much of'
+    14.94  ' Acomys c. dimidiatus (9.4%). The overall positive IHA reac-' [[tion]] ' was 11/'
+    13.92  ' four months. But the Biden Administration says the company will have only a few million doses available immediatel' [[Y]] ', if it is granted'
+    13.85  'News & Events:\nwww.thamnophis.com - The Thamnophis Commun' [[idy]] ' Portal\n[ Follow Ups'
+    13.57  'aryl coenzyme A (HMG- CoA) reductase inhibitors, have emerged as the predominant preventive strat' [[ egy]] ' to tackle the worldwide stroke'
+
+shared feature 2473: MedGemma share 0.50, match 0.79, refit ratio 0.99, active on 17053 tokens
+    14.04  'former offers image quality comparable to the state-of-the-art spatiotemporal beamformer while' [[ reducing]] ' the sampling rate and runtime'
+    13.73  ' big enough to hold some of the largest (and most capable) video cards on the market, but' [[ still]] ' quite a bit smaller than'
+    13.69  '”.\nThis HEIF system makes the photographs that users take on their iPhone occupy much less, without' [[ losing]] ' so much image quality.'
+    13.22  ' conservative options fail.\n\nHealthcare institutions and policymakers are searching for system-wide approaches to reduce costs while' [[ maintaining]] ' quality and improving patient outcomes'
+    13.06  ' DMC algorithm, and its variants, to control responses faster than one-half the process response time while' [[ remaining]] ' well conditioned.\n\nImprovements'

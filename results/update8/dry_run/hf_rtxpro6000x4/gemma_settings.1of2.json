@@ -1,0 +1,31 @@
+{
+ "generation_config": {
+  "do_sample": true,
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 64
+ },
+ "eos_token_id": [
+  1,
+  106,
+  50
+ ],
+ "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+ "medcalc": "58fc3de568bfc53a68f32327e58f60dc6eaa17f8",
+ "max_new_tokens": 16384,
+ "max_new_tokens_greedy": 8192,
+ "thinking": true,
+ "batch": 20,
+ "part": "1/2",
+ "limit": 5,
+ "pad": true,
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "driver": "620.73.04",
+ "image": "pytorch/pytorch:2.11.0-cuda12.8-cudnn9-runtime",
+ "flavor": "rtx-pro-6000x4",
+ "torch": "2.11.0+cu128",
+ "transformers": "5.26.0",
+ "numpy": "2.5.5",
+ "python": "3.12.3",
+ "system": "Linux-6.12.115-140.210.amzn2023.x86_64-x86_64-with-glibc2.39"
+}

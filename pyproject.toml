@@ -1,0 +1,20 @@
+[project]
+name = "mgi"
+version = "0.1.0"
+description = "What medical tuning changed inside MedGemma 2, compared with Gemma 4"
+requires-python = ">=3.11"
+# torch is installed separately by setup.ps1 so you get the CUDA build.
+dependencies = ["transformers==5.26.0", "accelerate>=1.16", "datasets>=5.2", "safetensors", "pyyaml", "numpy"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

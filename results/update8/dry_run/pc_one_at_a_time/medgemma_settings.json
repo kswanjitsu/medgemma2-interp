@@ -1,0 +1,19 @@
+{
+ "generation_config": {
+  "do_sample": true,
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 64
+ },
+ "eos_token_id": [
+  1,
+  106,
+  50
+ ],
+ "revision": null,
+ "max_new_tokens": 16384,
+ "thinking": true,
+ "transformers": "5.26.0",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 5080"
+}

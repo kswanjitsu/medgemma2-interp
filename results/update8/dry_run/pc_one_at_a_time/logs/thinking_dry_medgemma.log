@@ -1,0 +1,11 @@
+medgemma {"generation_config": {"do_sample": true, "temperature": 1.0, "top_p": 0.95, "top_k": 64}, "eos_token_id": [1, 106, 50], "revision": null, "max_new_tokens": 16384, "thinking": true, "transformers": "5.26.0", "torch": "2.11.0+cu128", "gpu": "NVIDIA GeForce RTX 5080"}
+medgemma_plain: 1/5, 11138 tokens, 1697.3 s, ok
+medgemma_plain: 2/5, 6186 tokens, 938.0 s, ok
+medgemma_plain: 3/5, 8767 tokens, 1330.9 s, ok
+medgemma_plain: 4/5, 718 tokens, 111.5 s, ok
+medgemma_plain: 5/5, 910 tokens, 136.1 s, ok
+medgemma_greedy: 1/5, 16384 tokens, 1952.3 s, cut_off
+medgemma_greedy: 2/5, 16384 tokens, 1959.5 s, cut_off
+medgemma_greedy: 3/5, 16384 tokens, 2004.8 s, cut_off
+medgemma_greedy: 4/5, 16384 tokens, 1961.5 s, cut_off
+medgemma_greedy: 5/5, 16384 tokens, 2219.2 s, cut_off

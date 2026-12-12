@@ -1,0 +1,10 @@
+gemma medcalc_direct: 4/5, 45.0 s per item
+gemma medcalc_direct: 5/5, 46.0 s per item
+gemma medcalc_worked_example: 4/5, 33.5 s per item
+gemma medcalc_worked_example: 5/5, 39.6 s per item
+gemma medcalc_calculator: 4/5, 18.5 s per item
+gemma medcalc_calculator: 5/5, 16.6 s per item
+gemma gsm8k: 4/5, 22.0 s per item
+gemma gsm8k: 5/5, 26.7 s per item
+gemma medqa: 4/5, 32.1 s per item
+gemma medqa: 5/5, 60.1 s per item

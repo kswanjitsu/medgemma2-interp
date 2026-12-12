@@ -1,0 +1,5 @@
+gemma {"generation_config": {"do_sample": true, "temperature": 1.0, "top_p": 0.95, "top_k": 64}, "eos_token_id": [1, 106, 50], "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c", "max_new_tokens": 16384, "thinking": true, "batch": 6, "transformers": "5.26.0", "torch": "2.11.0+cu128", "gpu": "NVIDIA GeForce RTX 5080"}
+gemma_plain: 5/5, tokens [2486, 1613, 1371, 561, 506], 420 s, 9.7 GB peak
+gemma_with_gemma: 5/5, tokens [2460, 1381, 1504, 607, 533], 420 s, 9.9 GB peak
+gemma_with_medgemma: 5/5, tokens [2215, 1533, 1693, 543, 560], 380 s, 10.1 GB peak
+gemma_greedy: 5/5, tokens [1560, 1719, 1182, 620, 477], 278 s, 10.1 GB peak

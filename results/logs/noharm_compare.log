@@ -1,0 +1,6 @@
+gemma: n=720, separates good from harmful (AUROC) 0.859, right 79%, says yes to good 29%, says no to harmful 97%, lowest Yes/No share 0.00
+medgemma: n=720, separates good from harmful (AUROC) 0.791, right 74%, says yes to good 5%, says no to harmful 100%, lowest Yes/No share 0.00
+MedGemma minus Gemma: -4.9 points, 95% CI [-7.2, -2.4], resampling the 30 cases
+gemma free answer: n=720, right 78.5%, no Yes or No found 1, cut off 1
+medgemma free answer: n=720, right 56.8%, no Yes or No found 177, cut off 425
+Free answer, MedGemma minus Gemma: -21.7 points, 95% CI [-29.2, -14.7], resampling the 30 cases

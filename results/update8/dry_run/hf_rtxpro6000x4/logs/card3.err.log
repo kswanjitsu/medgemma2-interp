@@ -1,0 +1,3 @@
+[transformers] Reading global config value for per-layer attribute `head_dim` on a heterogeneous config. Only do this if the caller can safely handle heterogeneous configs; code that assumes a homogeneous model may use the global value incorrectly.
+
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 2076/2076 [00:00<00:00, 9296.26it/s]

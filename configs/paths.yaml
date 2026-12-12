@@ -1,0 +1,3 @@
+# Everything large lives on D. Nothing falls back to C: if D is missing, scripts stop.
+hf_home: 'D:\medgemma-interp\hf'          # model weights and datasets
+activations: 'D:\medgemma-interp\activations'

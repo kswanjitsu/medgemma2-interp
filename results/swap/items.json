@@ -1,0 +1,242 @@
+[
+ {
+  "id": "formula-2",
+  "set": "main",
+  "cluster": "2"
+ },
+ {
+  "id": "formula-4",
+  "set": "both",
+  "cluster": "4"
+ },
+ {
+  "id": "formula-5",
+  "set": "both",
+  "cluster": "5"
+ },
+ {
+  "id": "formula-6",
+  "set": "both",
+  "cluster": "6"
+ },
+ {
+  "id": "formula-7",
+  "set": "both",
+  "cluster": "7"
+ },
+ {
+  "id": "formula-9",
+  "set": "main",
+  "cluster": "9"
+ },
+ {
+  "id": "formula-10",
+  "set": "both",
+  "cluster": "10"
+ },
+ {
+  "id": "formula-21",
+  "set": "both",
+  "cluster": "21"
+ },
+ {
+  "id": "formula-30",
+  "set": "both",
+  "cluster": "30"
+ },
+ {
+  "id": "formula-31",
+  "set": "main",
+  "cluster": "31"
+ },
+ {
+  "id": "formula-39",
+  "set": "both",
+  "cluster": "39"
+ },
+ {
+  "id": "formula-40",
+  "set": "both",
+  "cluster": "40"
+ },
+ {
+  "id": "formula-44",
+  "set": "both",
+  "cluster": "44"
+ },
+ {
+  "id": "formula-45",
+  "set": "gemma_only",
+  "cluster": "45"
+ },
+ {
+  "id": "formula-60",
+  "set": "both",
+  "cluster": "60"
+ },
+ {
+  "id": "formula-61",
+  "set": "gemma_only",
+  "cluster": "61"
+ },
+ {
+  "id": "formula-62",
+  "set": "main",
+  "cluster": "62"
+ },
+ {
+  "id": "formula-63",
+  "set": "main",
+  "cluster": "63"
+ },
+ {
+  "id": "formula-65",
+  "set": "main",
+  "cluster": "65"
+ },
+ {
+  "id": "formula-66",
+  "set": "main",
+  "cluster": "66"
+ },
+ {
+  "id": "medcalc-13",
+  "set": "patient",
+  "cluster": "2"
+ },
+ {
+  "id": "medcalc-142",
+  "set": "patient",
+  "cluster": "9"
+ },
+ {
+  "id": "medcalc-16",
+  "set": "patient",
+  "cluster": "2"
+ },
+ {
+  "id": "medcalc-2",
+  "set": "patient",
+  "cluster": "2"
+ },
+ {
+  "id": "medcalc-444",
+  "set": "patient",
+  "cluster": "31"
+ },
+ {
+  "id": "medcalc-445",
+  "set": "patient",
+  "cluster": "31"
+ },
+ {
+  "id": "medcalc-447",
+  "set": "patient",
+  "cluster": "31"
+ },
+ {
+  "id": "medcalc-455",
+  "set": "patient",
+  "cluster": "31"
+ },
+ {
+  "id": "medcalc-457",
+  "set": "patient",
+  "cluster": "31"
+ },
+ {
+  "id": "medcalc-460",
+  "set": "patient",
+  "cluster": "31"
+ },
+ {
+  "id": "medcalc-7",
+  "set": "patient",
+  "cluster": "2"
+ },
+ {
+  "id": "medcalc-766",
+  "set": "patient",
+  "cluster": "62"
+ },
+ {
+  "id": "medcalc-768",
+  "set": "patient",
+  "cluster": "62"
+ },
+ {
+  "id": "medcalc-774",
+  "set": "patient",
+  "cluster": "62"
+ },
+ {
+  "id": "medcalc-775",
+  "set": "patient",
+  "cluster": "62"
+ },
+ {
+  "id": "medcalc-780",
+  "set": "patient",
+  "cluster": "62"
+ },
+ {
+  "id": "medcalc-785",
+  "set": "patient",
+  "cluster": "63"
+ },
+ {
+  "id": "medcalc-790",
+  "set": "patient",
+  "cluster": "63"
+ },
+ {
+  "id": "medcalc-794",
+  "set": "patient",
+  "cluster": "63"
+ },
+ {
+  "id": "medcalc-800",
+  "set": "patient",
+  "cluster": "63"
+ },
+ {
+  "id": "medcalc-824",
+  "set": "patient",
+  "cluster": "65"
+ },
+ {
+  "id": "medcalc-826",
+  "set": "patient",
+  "cluster": "65"
+ },
+ {
+  "id": "medcalc-828",
+  "set": "patient",
+  "cluster": "65"
+ },
+ {
+  "id": "medcalc-837",
+  "set": "patient",
+  "cluster": "65"
+ },
+ {
+  "id": "medcalc-845",
+  "set": "patient",
+  "cluster": "66"
+ },
+ {
+  "id": "medcalc-846",
+  "set": "patient",
+  "cluster": "66"
+ },
+ {
+  "id": "medcalc-850",
+  "set": "patient",
+  "cluster": "66"
+ },
+ {
+  "id": "medcalc-855",
+  "set": "patient",
+  "cluster": "66"
+ }
+]

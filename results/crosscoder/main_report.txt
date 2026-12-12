@@ -1,0 +1,26 @@
+Held out: 2000 sequences, 2046000 tokens. Variance unexplained: {'gemma': 0.3066509962081909, 'medgemma': 0.28928741812705994}. Features active per token: 64.3
+Features silent over the last 2000000 training tokens, per seed: [0.024688720703125, 0.024688720703125]
+Quality bar (variance unexplained under 0.3 for both models, silent features under 10% in both seeds): NOT met. H4 below is not a confirmatory result.
+
+Features in each group:
+  gemma_only: 1
+  no_match_in_other_seed: 13369
+  rare: 16624
+  shared: 2774
+
+H4: share of each group's activation mass on PubMed sequences (half of all tokens are PubMed)
+  Not testable: fewer than 10 features in a group.
+
+Warfarin (exploratory): features that fire more on the anticoagulation passages
+  feature 29535 shared         gap 0.258  top tokens [' GS', ' ANC', ' SCR', ' MIC', ' SCR']
+  feature 24122 shared         gap 0.188  top tokens [' any', ' and', ' both', ' of', ' it']
+  feature 26211 shared         gap 0.127  top tokens [' microprocessor', ' Kia', ' Slick', ' firstname', ' firstname']
+  feature   361 shared         gap 0.116  top tokens [' MCA', ' MCA', ' diabetes', ' (', '8']
+  feature  4019 shared         gap 0.115  top tokens ['\n', '\n', '\n', '\n', ' (']
+  feature  4283 shared         gap 0.090  top tokens [' of', ' of', ' of', ' for', ' for']
+  feature 19980 shared         gap 0.089  top tokens [' the', ' the', ' the', ' the', ',']
+  feature 14224 shared         gap 0.087  top tokens ['.', '.', '.', '.', '.']
+  feature 26160 shared         gap 0.083  top tokens ['Title', 'Location', 'Title', 'Description', ':']
+  feature 13160 shared         gap 0.081  top tokens [' of', ' (', ' Hij', 'NS', ' been']
+
+Formulas (exploratory): MedGemma only share of activation mass, 7 formulas only MedGemma knew minus 11 both knew: +0.0000 [+0.0000, +0.0000]

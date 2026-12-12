@@ -1,0 +1,29 @@
+# gpu is matched against the card's name, so slot order does not matter.
+gemma:
+  repo: google/gemma-4-E4B-it
+  mode: single
+  gpu: '3090'
+  size_gb: 16
+medgemma:
+  repo: google/medgemma-2-E4B-it
+  mode: single
+  gpu: '5080'
+  size_gb: 16
+gemma_base:            # only for weight_diff.py: was MedGemma tuned from base or instruct?
+  repo: google/gemma-4-E4B
+  mode: single
+  gpu: '3090'
+  size_gb: 16
+
+# 26B: one model at a time, split across every card, the rest in system RAM.
+# max_memory_gb applies to EACH matching card, so a second 3090 is used with no edit.
+gemma_26b:
+  repo: google/gemma-4-26B-A4B-it
+  mode: split
+  max_memory_gb: {'5080': 12, '3090': 20, cpu: 90}
+  size_gb: 52
+medgemma_26b:
+  repo: google/medgemma-2-26B-A4B-it
+  mode: split
+  max_memory_gb: {'5080': 12, '3090': 20, cpu: 90}
+  size_gb: 52

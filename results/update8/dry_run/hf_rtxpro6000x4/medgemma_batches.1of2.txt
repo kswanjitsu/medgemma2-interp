@@ -1,0 +1,2 @@
+{"run": "medgemma_plain.1of2", "ids": ["medcalc-30", "medcalc-71"], "rows": 20, "tokens": [10780, 3458], "steps": 10780, "seconds": 503, "steps_per_second": 21.43, "peak_gb": 13.2, "out_of_memory_splits": []}
+{"run": "medgemma_greedy.1of2", "ids": ["medcalc-30", "medcalc-71"], "rows": 20, "tokens": [8192, 8192], "steps": 8192, "seconds": 334, "steps_per_second": 24.49, "peak_gb": 12.7, "out_of_memory_splits": []}

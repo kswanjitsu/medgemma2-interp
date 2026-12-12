@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the preprint."
+title: "medgemma-interp: what medical tuning changed inside MedGemma 2, compared with Gemma 4"
+type: software
+authors:
+  - family-names: Swanson
+    given-names: Karl
+license: MIT
+url: "https://osf.io/e9zcf"
+date-released: "2026-12-12"
+preferred-citation:
+  type: article
+  title: "Recalled formulas cause most of the advantage of MedGemma 2 over Gemma 4 on clinical calculation: a preregistered intervention study"
+  authors:
+    - family-names: Swanson
+      given-names: Karl
+  year: 2026
+  journal: "arXiv preprint"
+  # Placeholder. Replace with the arXiv id once it is assigned.
+  identifiers:
+    - type: other
+      value: "arXiv:XXXX.XXXXX"
+      description: "arXiv id, not yet assigned"

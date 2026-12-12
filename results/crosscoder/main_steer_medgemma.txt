@@ -1,0 +1,8 @@
+medgemma: feature 29535 (shared), push length 12.4 per multiple
+Each cell: answers (of 6) that name warfarin / use an anticoagulation word / use a clotting word / are broken. Feature vs random.
+  no change: 0/0/1/0
+  x2: 0/0/1/0 vs 0/0/0/0
+  x4: 0/0/0/6 vs 0/0/0/0
+  x8: 0/0/0/6 vs 0/0/0/1
+  x16: 0/0/0/6 vs 0/0/0/6
+  No setting gave a readable headache answer about warfarin, anticoagulation or clotting.

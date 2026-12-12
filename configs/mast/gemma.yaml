@@ -1,0 +1,4 @@
+model:
+  name: gemma-4-e4b
+  platform: openrouter
+  model_id: google/gemma-4-e4b-it

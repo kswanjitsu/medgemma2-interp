@@ -1,0 +1,4 @@
+model:
+  name: medgemma-2-e4b
+  platform: openrouter
+  model_id: google/medgemma-2-e4b-it

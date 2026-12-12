@@ -1,0 +1,26 @@
+Thinking on, temperature 1.0, top-p 0.95, top-k 64, up to 16,384 new tokens. Cut off and unreadable answers count as wrong.
+                                n  % right    cut off  unreadable  loops  median tokens
+gemma_plain                   300     38.7          0           8      0           1212
+medgemma_plain                300     55.3          0           0      0           6432
+gemma_with_gemma              300     30.7          0          12      0           1350
+gemma_with_medgemma           300     48.3          0           2      0           1380
+
+Registered. Differences in points, 95% interval, 10,000 resamples of calculators
+H5: MedGemma minus Gemma, plain                      +16.7   [+7.5, +26.1]
+H6: Gemma, MedGemma's formulas minus its own         +17.7   [+8.1, +27.8]
+Each is supported if its interval is above zero.
+
+Descriptive. Plain, % right when only answers that finished within the limit count
+                                2,048 tokens    4,096 tokens    8,192 tokens
+gemma                                   38.7            38.7            38.7
+medgemma                                 6.3            19.0            47.0
+
+Exploratory. First 20 plain questions. Greedy decoding with up to 8,192 tokens, against sampling (up to 16,384) on the same questions
+                                n  % right    cut off  unreadable  loops  median tokens
+gemma greedy                   20     35.0          0           1      0           1161
+gemma sampled                  20     30.0          0           1      0           1199
+medgemma greedy                20      0.0         20           0     17           8192
+medgemma sampled               20     70.0          0           0      0           6833
+A loop is a cut off answer whose last 100 characters appear at least 4 times in its last 4,000 (thinking included).
+
+Batches: 68. Batches split after running out of memory: 0.
